@@ -1,0 +1,8 @@
+# This is a data deposit, so it has to check out byte for byte on every platform.
+#
+# Git converts line endings by default, and on Windows core.autocrlf rewrites every text file on
+# checkout. A CSV that arrives with CRLF no longer hashes to the file the archive was built from or
+# the file the notebooks assert their numbers against, and a reader comparing a checkout with the
+# Zenodo archive would find every table different. Declaring everything non-text turns the
+# conversion off for the whole tree, in both directions, whatever the cloner has configured.
+* -text

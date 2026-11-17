@@ -1,0 +1,84 @@
+********************************************************************************
+MEME - Motif discovery tool
+********************************************************************************
+MEME version 5.5.9 (Release date: Fri Nov 21 15:33:51 2025 -0800)
+
+For further information on how to interpret these results please access https://meme-suite.org/meme.
+To get a copy of the MEME Suite software please access https://meme-suite.org.
+
+********************************************************************************
+
+
+********************************************************************************
+REFERENCE
+********************************************************************************
+If you use this program in your research, please cite:
+
+Timothy L. Bailey and Charles Elkan,
+"Fitting a mixture model by expectation maximization to
+discover motifs in biopolymers",
+Proceedings of the Second International Conference on Intelligent Systems
+for Molecular Biology, pp. 28-36, AAAI Press, Menlo Park, California, 1994.
+********************************************************************************
+
+
+********************************************************************************
+TRAINING SET
+********************************************************************************
+PRIMARY SEQUENCES= upstream/19.fasta
+CONTROL SEQUENCES= --none--
+ALPHABET= ACGT
+Sequence name            Weight Length  Sequence name            Weight Length  
+-------------            ------ ------  -------------            ------ ------  
+TU1ZLK-1002              1.0000    600  TU1ZLK-1032              1.0000    600  
+TU1ZLK-1076              1.0000    600  TU1ZLK-1140              1.0000    600  
+TU1ZLK-1309              1.0000    600  TU1ZLK-1371              1.0000    600  
+TU1ZLK-1373              1.0000    600  TU1ZLK-1374              1.0000    600  
+TU1ZLK-1441              1.0000    600  TU1ZLK-1462              1.0000    600  
+TU1ZLK-1471              1.0000    600  TU1ZLK-1519              1.0000    600  
+TU1ZLK-1521              1.0000    600  TU1ZLK-1543              1.0000    600  
+TU1ZLK-163               1.0000    600  TU1ZLK-1633              1.0000    600  
+TU1ZLK-1818              1.0000    600  TU1ZLK-1994              1.0000    600  
+TU1ZLK-2214              1.0000    600  TU1ZLK-2284              1.0000    600  
+TU1ZLK-2442              1.0000    600  TU1ZLK-2443              1.0000    600  
+TU1ZLK-2444              1.0000    600  TU1ZLK-2568              1.0000    600  
+TU1ZLK-2581              1.0000    600  TU1ZLK-2582              1.0000    600  
+TU1ZLK-3075              1.0000    600  TU1ZLK-3083              1.0000    600  
+TU1ZLK-3156              1.0000    600  TU1ZLK-733               1.0000    600  
+TU1ZLK-850               1.0000    600  
+********************************************************************************
+
+********************************************************************************
+COMMAND LINE SUMMARY
+********************************************************************************
+This information can also be useful in the event you wish to report a
+problem with the MEME software.
+
+command: meme upstream/19.fasta -dna -revcomp -mod zoops -nmotifs 5 -minw 6 -maxw 40 -evt 0.001 -nostatus -oc meme/19
+model:  mod=         zoops    nmotifs=      1000    evt=         0.001
+objective function:           em=       E-value of product of p-values
+                              starts=   E-value of product of p-values
+strands: + -
+width:  minw=            6    maxw=           40
+nsites: minsites=        2    maxsites=       31    wnsites=       0.8
+theta:  spmap=         uni    spfuzz=        0.5
+em:     prior=   dirichlet    b=            0.01    maxiter=        50
+        distance=    1e-05
+trim:   wg=             11    ws=              1    endgaps=       yes
+data:   n=           18600    N=              31
+sample: seed=            0    hsfrac=          0
+        searchsize=  18600    norand=         no    csites=       1000
+Letter frequencies in dataset:
+A 0.286 C 0.214 G 0.214 T 0.286 
+Background letter frequencies (from file dataset with add-one prior applied):
+A 0.286 C 0.214 G 0.214 T 0.286 
+Background model order: 0
+********************************************************************************
+
+********************************************************************************
+Stopped because the next motif E-value > 1.00e-03.
+********************************************************************************
+
+CPU: DESKTOP-OMD76K8
+
+********************************************************************************

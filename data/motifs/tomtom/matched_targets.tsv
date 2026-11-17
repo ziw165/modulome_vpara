@@ -1,0 +1,5 @@
+target_id	target_name	source_database	component
+EXPREG_00000e20	Zur_P.protegens	collectf.meme	6
+MX000223	PurR	prodoric_2021.9.meme	24
+EXPREG_000008b0	Fur_V.cholerae	collectf.meme	28
+MX000132	FliA	tomtom/fliA_MX000132.meme	55

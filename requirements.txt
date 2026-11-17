@@ -1,0 +1,19 @@
+# The environment the published decomposition was computed in, as measured on 2026-11-15.
+# Python 3.10.12. PyModulon pins an older NumPy and pandas than current releases, and the
+# dimensionality scan and the threshold procedure call it, so the versions below are the ones
+# the paper's numbers come from.
+numpy==1.23.5
+pandas==1.5.3
+scipy==1.9.3
+scikit-learn==1.0.2
+matplotlib==3.5.3
+pymodulon==0.2.1
+tqdm==4.68.2
+statsmodels==0.14.6
+seaborn==0.13.2
+adjustText==1.4.0
+openpyxl==3.1.5
+
+# External tools, not installable from PyPI. Versions are stated in the notebook that calls each.
+#   MEME Suite 5.5.9   MEME, Tomtom, FIMO
+#   BLAST+             TBLASTN

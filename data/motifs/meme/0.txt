@@ -1,0 +1,74 @@
+********************************************************************************
+MEME - Motif discovery tool
+********************************************************************************
+MEME version 5.5.9 (Release date: Fri Nov 21 15:33:51 2025 -0800)
+
+For further information on how to interpret these results please access https://meme-suite.org/meme.
+To get a copy of the MEME Suite software please access https://meme-suite.org.
+
+********************************************************************************
+
+
+********************************************************************************
+REFERENCE
+********************************************************************************
+If you use this program in your research, please cite:
+
+Timothy L. Bailey and Charles Elkan,
+"Fitting a mixture model by expectation maximization to
+discover motifs in biopolymers",
+Proceedings of the Second International Conference on Intelligent Systems
+for Molecular Biology, pp. 28-36, AAAI Press, Menlo Park, California, 1994.
+********************************************************************************
+
+
+********************************************************************************
+TRAINING SET
+********************************************************************************
+PRIMARY SEQUENCES= upstream/0.fasta
+CONTROL SEQUENCES= --none--
+ALPHABET= ACGT
+Sequence name            Weight Length  Sequence name            Weight Length  
+-------------            ------ ------  -------------            ------ ------  
+TU1ZLK-1090              1.0000    600  TU1ZLK-1541              1.0000    600  
+TU1ZLK-1677              1.0000    600  TU1ZLK-1738              1.0000    600  
+TU1ZLK-2058              1.0000    600  TU1ZLK-2305              1.0000    600  
+TU1ZLK-2342              1.0000    600  TU1ZLK-294               1.0000    600  
+TU1ZLK-3218              1.0000    600  TU1ZLK-3231              1.0000    600  
+TU1ZLK-477               1.0000    600  TU1ZLK-58                1.0000    600  
+********************************************************************************
+
+********************************************************************************
+COMMAND LINE SUMMARY
+********************************************************************************
+This information can also be useful in the event you wish to report a
+problem with the MEME software.
+
+command: meme upstream/0.fasta -dna -revcomp -mod zoops -nmotifs 5 -minw 6 -maxw 40 -evt 0.001 -nostatus -oc meme/0
+model:  mod=         zoops    nmotifs=      1000    evt=         0.001
+objective function:           em=       E-value of product of p-values
+                              starts=   E-value of product of p-values
+strands: + -
+width:  minw=            6    maxw=           40
+nsites: minsites=        2    maxsites=       12    wnsites=       0.8
+theta:  spmap=         uni    spfuzz=        0.5
+em:     prior=   dirichlet    b=            0.01    maxiter=        50
+        distance=    1e-05
+trim:   wg=             11    ws=              1    endgaps=       yes
+data:   n=            7200    N=              12
+sample: seed=            0    hsfrac=          0
+        searchsize=   7200    norand=         no    csites=       1000
+Letter frequencies in dataset:
+A 0.296 C 0.204 G 0.204 T 0.296 
+Background letter frequencies (from file dataset with add-one prior applied):
+A 0.296 C 0.204 G 0.204 T 0.296 
+Background model order: 0
+********************************************************************************
+
+********************************************************************************
+Stopped because the next motif E-value > 1.00e-03.
+********************************************************************************
+
+CPU: DESKTOP-OMD76K8
+
+********************************************************************************

@@ -1,0 +1,107 @@
+project	condition	n	cls	is_reference
+Litsea cubeba essential oil	Litsea cubeba essential oil	3	antimicrobial	False
+benzyl isothiocyanate	benzyl isothiocyanate	3	antimicrobial	False
+biofilm and floating with baicalin	baicalin Biofilm	2	antimicrobial	False
+biofilm and floating with baicalin	baicalin Floating	2	antimicrobial	False
+curcumin or epigallocatechin gallate	EGCG4	2	antimicrobial	False
+curcumin or epigallocatechin gallate	JHS	3	antimicrobial	False
+p-anisaldehyde	PAA	3	antimicrobial	False
+bile	bile	2	bile	False
+bile salts (sodium taurocholate)	sodium taurocholate	3	bile	False
+Ca2+ RIMD2210633	WT	3	control	True
+EnvZ	wt	2	control	True
+Litsea cubeba essential oil	WT	3	control	True
+LtrA (important for biofilm)	WT	3	control	True
+QS regulator AphA	WT	3	control	True
+T3SS1 host infection:hela	HeLa - 0 Hr	2	control	True
+T3SS1 host infection:hela	wt	2	control	True
+VP0877, VP1993 and VPA0388 regulons	wt	3	control	True
+VPA0358	wt	2	control	True
+VpaChn25_0734	wt	3	control	True
+Zn limitation	wt	3	control	True
+ZntR	WT	3	control	True
+benzyl isothiocyanate	wt	3	control	True
+bile	wt	2	control	True
+bile salts (sodium taurocholate)	WT	3	control	True
+biofilm and floating with baicalin	WT Biofilm	2	control	True
+biofilm and floating with baicalin	WT Floating	2	control	True
+biofilm and free-floating	wt	3	control	True
+biofilm formation	WT	3	control	True
+biofilm formation stages	6h	3	control	True
+bipyridine	WT	3	control	True
+cadC	wt	2	control	True
+co-cultured with Hela cells	WT	2	control	True
+copper	WT	3	control	True
+crab1	Control_Crab	2	control	True
+curcumin or epigallocatechin gallate	WT	3	control	True
+host Infect C.elegans	V12	3	control	True
+manganese toxicity	WT	3	control	True
+p-anisaldehyde	wt	3	control	True
+pulsed light	wt	3	control	True
+qseC	wt	3	control	True
+rpoN	wt	3	control	True
+streptomycin resistance strain compare	wt	2	control	True
+temperature	37 C	2	control	True
+temperature (tdh+)	0d	3	control	True
+temperature (trh +)	0d	3	control	True
+times	8h	2	control	True
+vp0058	wt	3	control	True
+vpa0041	wt	3	control	True
+wrinkly and smooth phenotypes	wrinkly	3	control	True
+EnvZ	mut envZ	2	genetic	False
+LtrA (important for biofilm)	mut VPA0519	3	genetic	False
+QS regulator AphA	mut AphA	3	genetic	False
+QS regulator AphA	mut ToxR	3	genetic	False
+QS regulator AphA	mut VPA0607	3	genetic	False
+T3SS1 host infection:hela	ExsA	2	genetic	False
+T3SS1 host infection:hela	ExsD	2	genetic	False
+VP0877, VP1993 and VPA0388 regulons	mut VP0877	2	genetic	False
+VP0877, VP1993 and VPA0388 regulons	mut VP1993	2	genetic	False
+VP0877, VP1993 and VPA0388 regulons	mut VPA0388	3	genetic	False
+VPA0358	mut VPA0358	2	genetic	False
+VpaChn25_0734	del VpaChn25_0734	3	genetic	False
+ZntR	del zntR	3	genetic	False
+bile salts (sodium taurocholate)	mut VPA1682	3	genetic	False
+biofilm formation	opaR	3	genetic	False
+biofilm formation	qsvR	3	genetic	False
+biofilm formation	qsvRopaR	3	genetic	False
+biofilm formation	vpa0593	3	genetic	False
+biofilm formation	vpa0961	3	genetic	False
+qseC	mut qseC	3	genetic	False
+rpoN	delt-rpoN	3	genetic	False
+vp0058	del vp0058	3	genetic	False
+vpa0041	del vpa0041	3	genetic	False
+T3SS1 host infection:hela	HeLa - 2 Hr	2	host or surface	False
+T3SS1 host infection:hela	HeLa - 3 Hr	2	host or surface	False
+T3SS1 host infection:hela	HeLa - 4 Hr	2	host or surface	False
+T3SS1 host infection:hela	HeLa - 6 Hr	2	host or surface	False
+T3SS1 host infection:hela	HeLa - 8 Hr	2	host or surface	False
+biofilm and free-floating	biofilm	3	host or surface	False
+co-cultured with Hela cells	co-cultured with Hela cells	2	host or surface	False
+crab1	Contact_Crab	2	host or surface	False
+host Infect C.elegans	V24	3	host or surface	False
+host Infect C.elegans	V36	3	host or surface	False
+host Infect C.elegans	V48	2	host or surface	False
+wrinkly and smooth phenotypes	smooth	3	host or surface	False
+T3SS1 host infection:hela	DMEM	2	medium or nutrient	False
+bile salts (sodium taurocholate)	NH4Cl	3	medium or nutrient	False
+cadC	ph5.5	2	medium or nutrient	False
+Ca2+ RIMD2210633	WT-4 mM EGTA	3	metal or ion	False
+Ca2+ RIMD2210633	WT-4 mM calcium	3	metal or ion	False
+EnvZ	WT+DP	2	metal or ion	False
+Zn limitation	Zn limitation	3	metal or ion	False
+bipyridine	bipyridine	3	metal or ion	False
+copper	copper	3	metal or ion	False
+manganese toxicity	manganese	3	metal or ion	False
+biofilm formation stages	12h	3	physical or growth	False
+biofilm formation stages	24h	3	physical or growth	False
+biofilm formation stages	48h	3	physical or growth	False
+pulsed light	pulsed light	3	physical or growth	False
+temperature	15 C	2	physical or growth	False
+temperature (tdh+)	5d-10C	3	physical or growth	False
+temperature (tdh+)	5d-30C	2	physical or growth	False
+temperature (trh +)	5d-10C	3	physical or growth	False
+temperature (trh +)	5d-30C	3	physical or growth	False
+times	48h	2	physical or growth	False
+times	72h	2	physical or growth	False
+streptomycin resistance strain compare	streptomycin	3	strain	False

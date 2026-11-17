@@ -1,0 +1,460 @@
+unique_identifier,project_name,condition,full_name,cds_reads,pass_reads,median_corr,pass_global_corr,has_replicates,best_rep_r,pass_replicate_r,passed_qc
+DRX311631,bile,wt,bile:wt,58651840.98699999,True,0.6366980808323608,True,True,0.9788822243249913,True,True
+DRX311632,bile,wt,bile:wt,9340640.967999998,True,0.6333809863536495,True,True,0.9788822243249913,True,True
+DRX311633,bile,bile,bile:bile,10028887.991999999,True,0.6213748058144649,True,True,0.977803803826105,True,True
+DRX311634,bile,bile,bile:bile,45978797.979,True,0.6214049846357357,True,True,0.977803803826105,True,True
+ERX4146465,vp0058,wt,vp0058:wt,12114323.012,True,0.7179552790842556,True,True,0.9922845836303403,True,True
+ERX4146466,vp0058,wt,vp0058:wt,11069963.016,True,0.701210539492387,True,True,0.9850950533827851,True,True
+ERX4146467,vp0058,wt,vp0058:wt,10657049.973000001,True,0.7231545636941709,True,True,0.9922845836303403,True,True
+ERX4146468,vp0058,del vp0058,vp0058:del vp0058,11338887.996,True,0.721219626435382,True,True,0.9929907471995438,True,True
+ERX4146469,vp0058,del vp0058,vp0058:del vp0058,12094526.024,True,0.7202261244332353,True,True,0.9929907471995438,True,True
+ERX4146470,vp0058,del vp0058,vp0058:del vp0058,9843498.004999999,True,0.718830015994947,True,True,0.9924560897258341,True,True
+ERX4314101,vpa0041,wt,vpa0041:wt,6626399.99,True,0.6640199911827807,True,True,0.9757806956384069,True,True
+ERX4314102,vpa0041,wt,vpa0041:wt,9702902.002999999,True,0.6616062534649666,True,True,0.980148708053649,True,True
+ERX4314103,vpa0041,wt,vpa0041:wt,10053293.016999999,True,0.6734255214041258,True,True,0.980148708053649,True,True
+ERX4314104,vpa0041,del vpa0041,vpa0041:del vpa0041,6453737.999,True,0.6590270642167929,True,True,0.9881357152125141,True,True
+ERX4314105,vpa0041,del vpa0041,vpa0041:del vpa0041,7258199.971,True,0.6653117162391452,True,True,0.9905863460685491,True,True
+ERX4314106,vpa0041,del vpa0041,vpa0041:del vpa0041,5814758.016999999,True,0.6683143435126225,True,True,0.9905863460685491,True,True
+ERX4333949,cadC,wt,cadC:wt,4151017.003,True,0.7226193866083875,True,True,0.9847122331559627,True,True
+ERX4333950,cadC,wt,cadC:wt,4434896.012,True,0.7181924004167605,True,True,0.9847122331559627,True,True
+ERX4333951,cadC,ph5.5,cadC:ph5.5,5293652.004,True,0.7239291551404123,True,True,0.985725376128442,True,True
+ERX4333952,cadC,ph5.5,cadC:ph5.5,5685297.9969999995,True,0.7190796845373831,True,True,0.985725376128442,True,True
+ERX4333953,cadC,del cadC,cadC:del cadC,11060576.992,True,0.7126922967603009,True,True,0.9898019430495115,True,True
+ERX4333954,cadC,del cadC,cadC:del cadC,10897922.973000001,True,0.7142856955913552,True,True,0.9941780250274279,True,True
+ERX4333955,cadC,del cadC,cadC:del cadC,11778925.988000002,True,0.7139340736574807,True,True,0.9941780250274279,True,True
+ERX4593095,Nitrite/Nitrate,wt,Nitrite/Nitrate:wt,40783277.951000005,True,0.697645618132548,True,False,,False,False
+ERX4593096,Nitrite/Nitrate,Nitrite,Nitrite/Nitrate:Nitrite,7335147.0,True,0.6705519017279769,True,True,0.9941419341857745,True,True
+ERX4593097,Nitrite/Nitrate,Nitrite,Nitrite/Nitrate:Nitrite,8712183.014,True,0.6719026698856837,True,True,0.9941419341857745,True,True
+ERX4593098,Nitrite/Nitrate,Nitrate,Nitrite/Nitrate:Nitrate,8100259.981000001,True,0.6818576943433293,True,True,0.9938143329176549,True,True
+ERX4593099,Nitrite/Nitrate,Nitrate,Nitrite/Nitrate:Nitrate,9601419.992,True,0.6834262761717591,True,True,0.9938143329176549,True,True
+ERX4749054,EnvZ,mut envZ,EnvZ:mut envZ,8350141.034,True,0.5827391017594638,True,True,0.984578147081261,True,True
+ERX4749055,EnvZ,mut envZ,EnvZ:mut envZ,11723125.985999998,True,0.6274530267846753,True,True,0.984578147081261,True,True
+ERX4749056,EnvZ,wt,EnvZ:wt,6852958.961,True,0.5904836543890195,True,True,0.9794075647714973,True,True
+ERX4749057,EnvZ,wt,EnvZ:wt,12552050.013,True,0.6419964348442215,True,True,0.9794075647714973,True,True
+ERX4749058,EnvZ,WT+DP,EnvZ:WT+DP,5711527.002,True,0.6237751259829143,True,True,0.9879201369822915,True,True
+ERX4749059,EnvZ,WT+DP,EnvZ:WT+DP,4219291.987,True,0.627021519187719,True,True,0.9879201369822915,True,True
+ERX6796512,rpoN,delt-rpoN,rpoN:delt-rpoN,2565486.988,True,0.6923374969381654,True,True,0.9822642394224859,True,True
+ERX6796513,rpoN,delt-rpoN,rpoN:delt-rpoN,1958421.9849999999,True,0.6992627533855431,True,True,0.9814349121924183,True,True
+ERX6796514,rpoN,delt-rpoN,rpoN:delt-rpoN,2057428.983,True,0.6988804943610394,True,True,0.9822642394224859,True,True
+ERX6796515,rpoN,wt,rpoN:wt,2368294.993,True,0.7161231789115582,True,True,0.982512476665217,True,True
+ERX6796516,rpoN,wt,rpoN:wt,2551726.0020000003,True,0.7182476849266655,True,True,0.982512476665217,True,True
+ERX6796517,rpoN,wt,rpoN:wt,2225335.9960000003,True,0.712471668938953,True,True,0.9818756704346154,True,True
+SRX10530363,VPA0369,wt,VPA0369:wt,1404116.999,True,0.7201156962719033,True,False,,False,False
+SRX10530364,VPA0369,VPA0369,VPA0369:VPA0369,1023360.008,True,0.6862905429818809,True,False,,False,False
+SRX1074993,resveratrol1,resveratrol,resveratrol1:resveratrol,10386798.996,True,0.5686961967043984,True,False,,False,False
+SRX11030874,VpaChn25_0734,wt,VpaChn25_0734:wt,5449346.001000001,True,0.5863685280374477,True,True,0.9931805464334709,True,True
+SRX11030875,VpaChn25_0734,wt,VpaChn25_0734:wt,5131471.004000001,True,0.59405675964187,True,True,0.9931805464334709,True,True
+SRX11030876,VpaChn25_0734,wt,VpaChn25_0734:wt,5838543.978,True,0.595371591116702,True,True,0.9931248367430977,True,True
+SRX11030877,VpaChn25_0734,del VpaChn25_0734,VpaChn25_0734:del VpaChn25_0734,3763911.0039999997,True,0.5893744659433836,True,True,0.9947080017270707,True,True
+SRX11030878,VpaChn25_0734,del VpaChn25_0734,VpaChn25_0734:del VpaChn25_0734,4133138.989,True,0.5807516234719194,True,True,0.994619407056438,True,True
+SRX11030879,VpaChn25_0734,del VpaChn25_0734,VpaChn25_0734:del VpaChn25_0734,4739864.995,True,0.5891216144757038,True,True,0.9947080017270707,True,True
+SRX11030880,VpaChn25_0734,com,VpaChn25_0734:com,6728450.005,True,0.5786309774406369,True,False,,False,False
+SRX11030881,VpaChn25_0734,com,VpaChn25_0734:com,4155867.014,True,0.3139905420854915,False,False,,False,False
+SRX11030882,VpaChn25_0734,com,VpaChn25_0734:com,4061770.9919999996,True,0.3171700318821514,False,False,,False,False
+SRX11221870,LPS on drug resistance,WTLB,LPS on drug resistance:WTLB,7594128.981,True,0.6538302882999344,True,False,,False,False
+SRX11221871,LPS on drug resistance,WTPB,LPS on drug resistance:WTPB,11576397.0,True,0.6430489228037561,True,False,,False,False
+SRX1126044,resveratrol2,wt,resveratrol2:wt,6723914.998,True,0.5761102628553938,True,False,,False,False
+SRX1129579,resveratrol2,resveratrol,resveratrol2:resveratrol,10386798.986000001,True,0.5686960856256483,True,False,,False,False
+SRX11833300,ampicillin ,wt ,ampicillin :wt ,7594128.983000001,True,0.6538302864510904,True,False,,False,False
+SRX11833301,ampicillin,1x MIC ampicillin,ampicillin:1x MIC ampicillin,4727631.0,True,0.6112858114549963,True,False,,False,False
+SRX12408720,wild plant active compounds,wt ATCC 17802,wild plant active compounds:wt ATCC 17802,3297336.994,True,0.6322323163269978,True,False,,False,False
+SRX12408721,wild plant active compounds,wild plant active compounds ATCC 17802,wild plant active compounds:wild plant active compounds ATCC 17802,3218982.0,True,0.6415308043675649,True,False,,False,False
+SRX12408722,wild plant active compounds,wt B4-10,wild plant active compounds:wt B4-10,4569376.004,True,0.6376599423287335,True,False,,False,False
+SRX12408723,wild plant active compounds,wild plant active compounds B4-10,wild plant active compounds:wild plant active compounds B4-10,3734159.99,True,0.6198504637487555,True,False,,False,False
+SRX13243750,oregano essential oil,wt,oregano essential oil:wt,2304632.014,True,0.5471183605379616,True,True,0.9778113877421425,True,True
+SRX13243751,oregano essential oil,wt,oregano essential oil:wt,4040482.9960000003,True,0.6107262649610771,True,True,0.9932839039244663,True,True
+SRX13243752,oregano essential oil,wt,oregano essential oil:wt,6392726.0030000005,True,0.5996782184815266,True,True,0.9976014776057596,True,True
+SRX13243753,oregano essential oil,wt,oregano essential oil:wt,5414722.0030000005,True,0.6021062901871402,True,True,0.9976014776057596,True,True
+SRX13243754,oregano essential oil,oregano essential oil,oregano essential oil:oregano essential oil,1744626.9929999998,True,0.4104253050957287,False,False,,False,False
+SRX13243755,oregano essential oil,oregano essential oil,oregano essential oil:oregano essential oil,2105362.0039999997,True,0.514530373735764,True,False,,False,False
+SRX13243756,oregano essential oil,oregano essential oil,oregano essential oil:oregano essential oil,3393218.0,True,0.3443861402599994,False,False,,False,False
+SRX13273779,times,8h,times:8h,4134163.992,True,0.6155824473634969,True,True,0.9924920600793555,True,True
+SRX13273780,times,8h,times:8h,4056390.995,True,0.6188333416507698,True,True,0.9924920600793555,True,True
+SRX13273781,times,48h,times:48h,4233517.005000001,True,0.5885733540409284,True,True,0.9939496272060562,True,True
+SRX13273782,times,48h,times:48h,4744316.998,True,0.5973625617969133,True,True,0.9939496272060562,True,True
+SRX13273783,times,72h,times:72h,4086669.007,True,0.5997212460592588,True,True,0.9888248562889465,True,True
+SRX13273784,times,72h,times:72h,3648974.99,True,0.5934003738579803,True,True,0.9888248562889465,True,True
+SRX14808336,Ampicillin2 B2-28,wt,Ampicillin2 B2-28:wt,5510299.992,True,0.6019023487826711,True,False,,False,False
+SRX14808337,Ampicillin2 B2-28,Ampicillin,Ampicillin2 B2-28:Ampicillin,5614339.007999999,True,0.618609579790801,True,False,,False,False
+SRX14808338,kanamycin N9-20,wt,kanamycin N9-20:wt,4472948.002,True,0.6483786634060378,True,False,,False,False
+SRX14808339,kanamycin N9-20,kanamycin,kanamycin N9-20:kanamycin,4187381.001,True,0.6589822323224982,True,False,,False,False
+SRX14808340,Ca2+ N10-18,wt,Ca2+ N10-18:wt,4511583.001999999,True,0.638539711477264,True,False,,False,False
+SRX14808341,Ca2+ N10-18,Ca2,Ca2+ N10-18:Ca2,4860153.993000001,True,0.6431470272962715,True,False,,False,False
+SRX14808342,Streptomycin N2-5,wt,Streptomycin N2-5:wt,4267417.0,True,0.6556904046652925,True,False,,False,False
+SRX14808343,Streptomycin N2-5,Streptomycin,Streptomycin N2-5:Streptomycin,5119450.001,True,0.6512103206170443,True,False,,False,False
+SRX14867011,biofilm and floating state,wt,biofilm and floating state:wt,9797017.012,True,0.677055734112339,True,False,,False,False
+SRX14867012,biofilm and floating state,BF,biofilm and floating state:BF,12241863.975,True,0.6396170223535416,True,False,,False,False
+SRX14879236,Zn limitation,Zn limitation,Zn limitation:Zn limitation,20371867.005000003,True,0.6260736421647237,True,True,0.9916118111591439,True,True
+SRX14879237,Zn limitation,Zn limitation,Zn limitation:Zn limitation,21248909.003,True,0.6268007708769229,True,True,0.9912249681064359,True,True
+SRX14879238,Zn limitation,Zn limitation,Zn limitation:Zn limitation,16941195.994,True,0.6239575868139114,True,True,0.9916118111591439,True,True
+SRX14879239,Zn limitation,wt,Zn limitation:wt,6789837.995000001,True,0.6371137885711805,True,True,0.9938852443047868,True,True
+SRX14879240,Zn limitation,wt,Zn limitation:wt,21967147.998999998,True,0.6352707243421886,True,True,0.9938852443047868,True,True
+SRX14879241,Zn limitation,wt,Zn limitation:wt,16335656.996000001,True,0.6404418398001563,True,True,0.9928193774379998,True,True
+SRX15477352,biofilm and free-floating,wt,biofilm and free-floating:wt,2403501.001,True,0.681988206111974,True,True,0.9789562345485229,True,True
+SRX15477353,biofilm and free-floating,wt,biofilm and free-floating:wt,2001353.006,True,0.6835107425356621,True,True,0.9789562345485229,True,True
+SRX15477354,biofilm and free-floating,wt,biofilm and free-floating:wt,2286227.999,True,0.6702157060512335,True,True,0.9777451293458543,True,True
+SRX15477355,biofilm and free-floating,biofilm,biofilm and free-floating:biofilm,4923002.0,True,0.6580448442115356,True,True,0.9644967826839965,True,True
+SRX15477356,biofilm and free-floating,biofilm,biofilm and free-floating:biofilm,3108920.999,True,0.6454884422189491,True,True,0.9867951124051808,True,True
+SRX15477357,biofilm and free-floating,biofilm,biofilm and free-floating:biofilm,4216546.002,True,0.6421461614334297,True,True,0.9867951124051808,True,True
+SRX15487992,sequencing,wt,sequencing:wt,1819803.988,True,0.6353216228058557,True,True,0.985590661767148,True,True
+SRX15487993,sequencing,wt,sequencing:wt,2380088.005,True,0.6356230743144345,True,True,0.985590661767148,True,True
+SRX15487994,sequencing,wt,sequencing:wt,3048913.003,True,0.6084332340479512,True,True,0.951663846023915,True,True
+SRX15487995,sequencing,Sal,sequencing:Sal,2173488.0020000003,True,0.6475356830084513,True,True,0.9445958695409208,False,False
+SRX15487996,sequencing,Sal,sequencing:Sal,2743095.9869999997,True,0.6100625430304147,True,True,0.9816316150424487,True,True
+SRX15487997,sequencing,Sal,sequencing:Sal,2461805.003,True,0.6194421708780576,True,True,0.9816316150424487,True,True
+SRX15487998,sequencing,com,sequencing:com,2125065.001,True,0.5300473734346528,True,True,0.9250026166589754,False,False
+SRX15487999,sequencing,com,sequencing:com,2343961.005,True,0.6122318587440145,True,True,0.9904177538268837,True,True
+SRX15488000,sequencing,com,sequencing:com,2457402.991,True,0.6034620287631288,True,True,0.9904177538268837,True,True
+SRX16999967,wrinkly and smooth phenotypes,wrinkly,wrinkly and smooth phenotypes:wrinkly,6263585.001,True,0.6301973181829923,True,True,0.9811145102209572,True,True
+SRX16999968,wrinkly and smooth phenotypes,smooth,wrinkly and smooth phenotypes:smooth,7342254.974000001,True,0.6323481978123265,True,True,0.9887046739019334,True,True
+SRX16999969,wrinkly and smooth phenotypes,wrinkly,wrinkly and smooth phenotypes:wrinkly,6458989.017,True,0.6335565406347015,True,True,0.9811145102209572,True,True
+SRX16999970,wrinkly and smooth phenotypes,wrinkly,wrinkly and smooth phenotypes:wrinkly,7585119.0,True,0.6270382867934217,True,True,0.9747392184243364,True,True
+SRX16999971,wrinkly and smooth phenotypes,smooth,wrinkly and smooth phenotypes:smooth,6666048.979,True,0.623994449212014,True,True,0.9887046739019334,True,True
+SRX16999972,wrinkly and smooth phenotypes,smooth,wrinkly and smooth phenotypes:smooth,7719261.993,True,0.651501895735706,True,True,0.9721554515036792,True,True
+SRX17299862,biofilm formation stages,6h,biofilm formation stages:6h,6292521.004000001,True,0.620278666848554,True,True,0.9930080766665406,True,True
+SRX17299863,biofilm formation stages,12h,biofilm formation stages:12h,5137689.999,True,0.6085376813180177,True,True,0.9902547696571767,True,True
+SRX17299864,biofilm formation stages,24h,biofilm formation stages:24h,5540130.006,True,0.6075706482581963,True,True,0.991454601453384,True,True
+SRX17299865,biofilm formation stages,24h,biofilm formation stages:24h,5464799.994,True,0.6059554115479164,True,True,0.991454601453384,True,True
+SRX17299866,biofilm formation stages,24h,biofilm formation stages:24h,5409206.011,True,0.6075476710891251,True,True,0.9908111984725658,True,True
+SRX17299867,biofilm formation stages,48h,biofilm formation stages:48h,4785020.995,True,0.5935858002299469,True,True,0.9895168212807961,True,True
+SRX17299868,biofilm formation stages,6h,biofilm formation stages:6h,5837729.0139999995,True,0.6192966012618505,True,True,0.9930080766665406,True,True
+SRX17299869,biofilm formation stages,48h,biofilm formation stages:48h,4926910.005,True,0.6005335781083043,True,True,0.9895168212807961,True,True
+SRX17299870,biofilm formation stages,48h,biofilm formation stages:48h,4591754.984999999,True,0.5975815274768309,True,True,0.9881458778206541,True,True
+SRX17299871,biofilm formation stages,6h,biofilm formation stages:6h,5665787.001,True,0.6271691725483137,True,True,0.9916491177856833,True,True
+SRX17299872,biofilm formation stages,12h,biofilm formation stages:12h,5700043.026000001,True,0.6138676532293518,True,True,0.9923826913668723,True,True
+SRX17299873,biofilm formation stages,12h,biofilm formation stages:12h,5165862.005,True,0.6138046116795141,True,True,0.9923826913668723,True,True
+SRX1790932,biofilm and planktonic,Exponential phase ,biofilm and planktonic:Exponential phase ,6359162.994,True,0.6565832386822111,True,True,0.9272961765235991,False,False
+SRX1790945,biofilm and planktonic,Exponential phase ,biofilm and planktonic:Exponential phase ,5341252.989,True,0.6470855156064399,True,True,0.9272961765235991,False,False
+SRX1790946,biofilm and planktonic,Stationary phase ,biofilm and planktonic:Stationary phase ,5015657.004,True,0.6488095224902415,True,True,0.9636905713325947,True,True
+SRX1790947,biofilm and planktonic,Stationary phase ,biofilm and planktonic:Stationary phase ,5535437.987,True,0.6699702031554525,True,True,0.9636905713325947,True,True
+SRX1790948,biofilm and planktonic,Biofilm stage ,biofilm and planktonic:Biofilm stage ,5131223.0,True,0.620679893980763,True,True,0.9544477474476573,True,True
+SRX1790949,biofilm and planktonic,Biofilm stage ,biofilm and planktonic:Biofilm stage ,6343648.993000001,True,0.625324724971639,True,True,0.9544477474476573,True,True
+SRX18424876,plant extracts CC1,CC1 from P. kleiniana Wight et Arn.,plant extracts CC1:CC1 from P. kleiniana Wight et Arn.,4580195.0,True,0.593677993412887,True,False,,False,False
+SRX18424877,plant extracts CC1,wt,plant extracts CC1:wt,5247210.983000001,True,0.5893891618974949,True,False,,False,False
+SRX18424989,hypoxic,wt B1-21,hypoxic:wt B1-21,4267576.998,True,0.6565944495038858,True,False,,False,False
+SRX18424990,hypoxic,hypoxic B1-21,hypoxic:hypoxic B1-21,3084530.001,True,0.6016504634004533,True,False,,False,False
+SRX18424991,hypoxic,wt ATCC 17802,hypoxic:wt ATCC 17802,4436130.995,True,0.6520215805372221,True,False,,False,False
+SRX18424992,hypoxic,hypoxic ATCC 17802,hypoxic:hypoxic ATCC 17802,4663021.9969999995,True,0.5507331546472887,True,False,,False,False
+SRX18424993,hypoxic,wt B8-26,hypoxic:wt B8-26,3990973.9990000003,True,0.6554303515600319,True,False,,False,False
+SRX18424994,hypoxic,hypoxic B8-26,hypoxic:hypoxic B8-26,3430665.0020000003,True,0.5552375906447548,True,False,,False,False
+SRX18424995,hypoxic,wt N2-5,hypoxic:wt N2-5,3806525.009,True,0.6335130897078654,True,False,,False,False
+SRX18424996,hypoxic,hypoxic N2-5,hypoxic:hypoxic N2-5,3699330.999,True,0.6044549116030729,True,False,,False,False
+SRX18424997,hypoxic,wt L7-40,hypoxic:wt L7-40,2772685.0009999997,True,0.5717143006340237,True,False,,False,False
+SRX18765431,biofilm formation,WT,biofilm formation:WT,6173494.986,True,0.6221980028905185,True,True,0.9896764131013692,True,True
+SRX18765432,biofilm formation,qsvR,biofilm formation:qsvR,6058925.989,True,0.5982990987437564,True,True,0.9898394636557284,True,True
+SRX18765433,biofilm formation,opaR,biofilm formation:opaR,6822217.006999999,True,0.607558741460207,True,True,0.9922700620437784,True,True
+SRX18765434,biofilm formation,opaR,biofilm formation:opaR,5852048.984,True,0.6113694080048755,True,True,0.9916668129230942,True,True
+SRX18765435,biofilm formation,opaR,biofilm formation:opaR,6154497.01,True,0.6097671829234639,True,True,0.9922700620437784,True,True
+SRX18765436,biofilm formation,qsvRopaR,biofilm formation:qsvRopaR,5868926.99,True,0.5978395345046611,True,True,0.9910550563052736,True,True
+SRX18765437,biofilm formation,WT,biofilm formation:WT,6091048.013,True,0.6200567424387178,True,True,0.9896764131013692,True,True
+SRX18765438,biofilm formation,qsvRopaR,biofilm formation:qsvRopaR,5854623.988,True,0.5990091435950181,True,True,0.9910550563052736,True,True
+SRX18765439,biofilm formation,qsvRopaR,biofilm formation:qsvRopaR,6341468.004,True,0.6004620878848793,True,True,0.9897778307031231,True,True
+SRX18765440,biofilm formation,vpa0961,biofilm formation:vpa0961,6114506.006999999,True,0.6291457533428706,True,True,0.9889442276722042,True,True
+SRX18765441,biofilm formation,vpa0961,biofilm formation:vpa0961,6294559.978,True,0.6358448355801671,True,True,0.988729150515723,True,True
+SRX18765442,biofilm formation,vpa0961,biofilm formation:vpa0961,6246982.007999999,True,0.6314032458918483,True,True,0.9889442276722042,True,True
+SRX18765443,biofilm formation,vpa0593,biofilm formation:vpa0593,6474711.967,True,0.6242858365869418,True,True,0.9887545780295565,True,True
+SRX18765444,biofilm formation,vpa0593,biofilm formation:vpa0593,6598883.985,True,0.6239062612629935,True,True,0.9900325068793379,True,True
+SRX18765445,biofilm formation,vpa0593,biofilm formation:vpa0593,6422148.983000001,True,0.6304151245156233,True,True,0.9900325068793379,True,True
+SRX18765446,biofilm formation,WT,biofilm formation:WT,6453760.996,True,0.6196030535136787,True,True,0.9886625766360709,True,True
+SRX18765447,biofilm formation,qsvR,biofilm formation:qsvR,5556268.012,True,0.6017680091129064,True,True,0.988974150004411,True,True
+SRX18765448,biofilm formation,qsvR,biofilm formation:qsvR,5855455.988,True,0.5997508232180712,True,True,0.9898394636557284,True,True
+SRX18784591,Ca2+ RIMD2210633,WT-4 mM calcium,Ca2+ RIMD2210633:WT-4 mM calcium,5617345.983,True,0.6697500438249692,True,True,0.9911443296118311,True,True
+SRX18784592,Ca2+ RIMD2210633,WT-4 mM EGTA,Ca2+ RIMD2210633:WT-4 mM EGTA,5029613.009,True,0.659406237027294,True,True,0.9842808362262598,True,True
+SRX18784593,Ca2+ RIMD2210633,WT,Ca2+ RIMD2210633:WT,5939767.005000001,True,0.6688728605252241,True,True,0.9882090201403535,True,True
+SRX18784594,Ca2+ RIMD2210633,WT,Ca2+ RIMD2210633:WT,5194271.0030000005,True,0.6651719517680855,True,True,0.9884690405525247,True,True
+SRX18784595,Ca2+ RIMD2210633,WT,Ca2+ RIMD2210633:WT,5888081.998,True,0.6678021888587551,True,True,0.9884690405525247,True,True
+SRX18784596,Ca2+ RIMD2210633,WT-4 mM calcium,Ca2+ RIMD2210633:WT-4 mM calcium,5383362.007999999,True,0.6683701602960462,True,True,0.9911443296118311,True,True
+SRX18784597,Ca2+ RIMD2210633,WT-4 mM calcium,Ca2+ RIMD2210633:WT-4 mM calcium,6084091.993999999,True,0.6711948878867912,True,True,0.9907580093677216,True,True
+SRX18784598,Ca2+ RIMD2210633,WT-4 mM EGTA,Ca2+ RIMD2210633:WT-4 mM EGTA,5768088.9969999995,True,0.6627674308211793,True,True,0.985644097487956,True,True
+SRX18784599,Ca2+ RIMD2210633,WT-4 mM EGTA,Ca2+ RIMD2210633:WT-4 mM EGTA,4970113.017,True,0.6621238749159534,True,True,0.985644097487956,True,True
+SRX18799044,CpsQ regulon ,WT,CpsQ regulon :WT,7392084.009,True,0.6733207573073001,True,True,0.9433637732502167,False,False
+SRX18799045,CpsQ regulon ,WT,CpsQ regulon :WT,4661446.009,True,0.6976303976873902,True,True,0.9433637732502167,False,False
+SRX18799046,CpsQ regulon ,cpsQ,CpsQ regulon :cpsQ,4826135.021000001,True,0.6927842990910202,True,True,0.9865009464825487,True,True
+SRX18799047,CpsQ regulon ,cpsQ,CpsQ regulon :cpsQ,7062880.978,True,0.6957609120788887,True,True,0.9865009464825487,True,True
+SRX19297931,ampicillin3,wt,ampicillin3:wt,10573226.974,True,0.6743120567052054,True,False,,False,False
+SRX19297932,ampicillin3,AMP,ampicillin3:AMP,14260131.978999998,True,0.6749864131279848,True,False,,False,False
+SRX19511578,protophage gene cluster,WT,protophage gene cluster:WT,4597275.995999999,True,0.6374529306333983,True,False,,False,False
+SRX19511579,protophage gene cluster,del_0713_com,protophage gene cluster:del_0713_com,4757500.999,True,0.635956098928149,True,False,,False,False
+SRX19511580,protophage gene cluster,del_0714_com,protophage gene cluster:del_0714_com,4887656.993000001,True,0.6221673860276337,True,False,,False,False
+SRX19511581,protophage gene cluster,del_rs25055_com,protophage gene cluster:del_rs25055_com,4646362.0,True,0.6454211743722926,True,False,,False,False
+SRX19511582,protophage gene cluster,del_all_three_com,protophage gene cluster:del_all_three_com,4800228.998,True,0.6326287489295923,True,False,,False,False
+SRX19511583,protophage gene cluster,0713_del,protophage gene cluster:0713_del,4732935.002,True,0.6426931950650665,True,False,,False,False
+SRX19511584,protophage gene cluster,0714_del,protophage gene cluster:0714_del,4995598.997,True,0.6166376309246835,True,False,,False,False
+SRX19511585,protophage gene cluster,del_rs25055,protophage gene cluster:del_rs25055,5144316.9969999995,True,0.636331193486384,True,False,,False,False
+SRX19511586,protophage gene cluster,del_all_three,protophage gene cluster:del_all_three,4631258.0,True,0.6317972765689872,True,False,,False,False
+SRX1959799,Bile Salts,Bile Salts,Bile Salts:Bile Salts,14579277.993,True,0.6844149427067023,True,False,,False,False
+SRX19683846,L-arabinose (inhibit VP),1% L-arabinose,L-arabinose (inhibit VP):1% L-arabinose,5101927.986,True,0.6288480757879702,True,True,0.9351006644095997,False,False
+SRX19683847,L-arabinose (inhibit VP),WT,L-arabinose (inhibit VP):WT,5333267.019,True,0.6608424576710124,True,True,0.9849530793183644,True,True
+SRX19683848,L-arabinose (inhibit VP),1% L-arabinose,L-arabinose (inhibit VP):1% L-arabinose,5490076.995,True,0.6306055844449577,True,True,0.9351006644095997,False,False
+SRX19683849,L-arabinose (inhibit VP),2g/ml chloramphenicol,L-arabinose (inhibit VP):2g/ml chloramphenicol,4893495.996,True,0.677433576153093,True,True,0.9191632199281918,False,False
+SRX19683850,L-arabinose (inhibit VP),2g/ml chloramphenicol,L-arabinose (inhibit VP):2g/ml chloramphenicol,4413565.977,True,0.6534742693342629,True,True,0.9191632199281918,False,False
+SRX19683851,L-arabinose (inhibit VP),WT,L-arabinose (inhibit VP):WT,4638274.978,True,0.6482104812163634,True,True,0.9849530793183644,True,True
+SRX19834751,temperature (trh +),5d-30C,temperature (trh +):5d-30C,19178047.009,True,0.5435386060733659,True,True,0.9963768392482033,True,True
+SRX19834752,temperature (trh +),5d-30C,temperature (trh +):5d-30C,20370040.994000003,True,0.5413958017416375,True,True,0.9962194717504875,True,True
+SRX19834753,temperature (trh +),5d-30C,temperature (trh +):5d-30C,28212531.014000002,True,0.5449546182558327,True,True,0.9963768392482033,True,True
+SRX19834754,temperature (trh +),0d,temperature (trh +):0d,27153235.997,True,0.5271424712497318,True,True,0.9928592833621303,True,True
+SRX19834755,temperature (trh +),0d,temperature (trh +):0d,22729369.949,True,0.5136260015977948,True,True,0.9923106197303774,True,True
+SRX19834756,temperature (trh +),0d,temperature (trh +):0d,23336156.994,True,0.5209402818445149,True,True,0.9928592833621303,True,True
+SRX19834757,temperature (trh +),5d-10C,temperature (trh +):5d-10C,27722648.008999996,True,0.5444107133969894,True,True,0.987828520881027,True,True
+SRX19834758,temperature (trh +),5d-10C,temperature (trh +):5d-10C,23033162.986999996,True,0.5180631133376885,True,True,0.9957895892975883,True,True
+SRX19834759,temperature (trh +),5d-10C,temperature (trh +):5d-10C,25944964.986,True,0.5149346774781557,True,True,0.9957895892975883,True,True
+SRX19841805,temperature (tdh+),5d-30C,temperature (tdh+):5d-30C,54410994.008999996,True,0.5924956234356827,True,True,0.994527121145424,True,True
+SRX19841806,temperature (tdh+),5d-30C,temperature (tdh+):5d-30C,63714378.985,True,0.5920255193818114,True,True,0.994527121145424,True,True
+SRX19841807,temperature (tdh+),5d-30C,temperature (tdh+):5d-30C,24679258.019,True,0.5496120648826259,True,True,0.9365764307795267,False,False
+SRX19841808,temperature (tdh+),0d,temperature (tdh+):0d,24768146.015,True,0.5327232898078743,True,True,0.9959449534116985,True,True
+SRX19841809,temperature (tdh+),0d,temperature (tdh+):0d,27852272.009999998,True,0.5453416548930231,True,True,0.9959449534116985,True,True
+SRX19841810,temperature (tdh+),0d,temperature (tdh+):0d,29758084.987,True,0.5156326458211795,True,True,0.9906006963133532,True,True
+SRX19841811,temperature (tdh+),5d-10C,temperature (tdh+):5d-10C,19328614.998,True,0.5163767158392452,True,True,0.9939513792779959,True,True
+SRX19841812,temperature (tdh+),5d-10C,temperature (tdh+):5d-10C,27090292.008,True,0.5136090572336723,True,True,0.9939513792779959,True,True
+SRX19841813,temperature (tdh+),5d-10C,temperature (tdh+):5d-10C,24865374.006999996,True,0.546595680836876,True,True,0.9556367467569272,True,True
+SRX20520040,p-anisaldehyde,PAA,p-anisaldehyde:PAA,1608849.003,True,0.6378749240191061,True,True,0.9827499968841864,True,True
+SRX20520041,p-anisaldehyde,PAA,p-anisaldehyde:PAA,1888459.004,True,0.6424139626434352,True,True,0.9847858793981544,True,True
+SRX20520042,p-anisaldehyde,PAA,p-anisaldehyde:PAA,2240310.0039999997,True,0.6416615418693274,True,True,0.9847858793981544,True,True
+SRX20520043,p-anisaldehyde,wt,p-anisaldehyde:wt,2240288.007,True,0.6365115278162898,True,True,0.984943358668321,True,True
+SRX20520044,p-anisaldehyde,wt,p-anisaldehyde:wt,2257813.999,True,0.6389071473715644,True,True,0.9873061033890126,True,True
+SRX20520045,p-anisaldehyde,wt,p-anisaldehyde:wt,2211884.9899999998,True,0.6299369003316061,True,True,0.9873061033890126,True,True
+SRX20864255,VpAHPND,VpAHPND_J36,VpAHPND:VpAHPND_J36,18487385.990000002,True,0.6803861470595767,True,False,,False,False
+SRX20864256,VpAHPND,VpAHPND_7B,VpAHPND:VpAHPND_7B,19029909.974,True,0.6774127001538555,True,False,,False,False
+SRX20864257,VpAHPND,VpAHPND_J36_stm,VpAHPND:VpAHPND_J36_stm,792996.997,True,0.671302326715611,True,False,,False,False
+SRX20864258,VpAHPND,VpAHPND_7B_stm,VpAHPND:VpAHPND_7B_stm,151258.999,False,,False,False,,False,False
+SRX20864259,VpAHPND,control_stm,VpAHPND:control_stm,82391.999,False,,False,False,,False,False
+SRX21086198,"VP0877, VP1993 and VPA0388 regulons",mut VP0877,"VP0877, VP1993 and VPA0388 regulons:mut VP0877",5015561.001,True,0.6406825856969224,True,True,0.9880487112226412,True,True
+SRX21086199,"VP0877, VP1993 and VPA0388 regulons",mut VP1993,"VP0877, VP1993 and VPA0388 regulons:mut VP1993",7902643.972000001,True,0.6423025488294707,True,True,0.9915474547548986,True,True
+SRX21086200,"VP0877, VP1993 and VPA0388 regulons",mut VPA0388,"VP0877, VP1993 and VPA0388 regulons:mut VPA0388",5389354.0030000005,True,0.6529468985016987,True,True,0.9845174993178251,True,True
+SRX21086201,"VP0877, VP1993 and VPA0388 regulons",mut VPA0388,"VP0877, VP1993 and VPA0388 regulons:mut VPA0388",8198744.992000001,True,0.654064539465466,True,True,0.9845174993178251,True,True
+SRX21086202,"VP0877, VP1993 and VPA0388 regulons",mut VPA0388,"VP0877, VP1993 and VPA0388 regulons:mut VPA0388",5599261.985,True,0.651618020336702,True,True,0.9825290346351001,True,True
+SRX21086203,"VP0877, VP1993 and VPA0388 regulons",wt,"VP0877, VP1993 and VPA0388 regulons:wt",6197279.007999999,True,0.6537333283036707,True,True,0.9722711374510434,True,True
+SRX21086204,"VP0877, VP1993 and VPA0388 regulons",mut VP0877,"VP0877, VP1993 and VPA0388 regulons:mut VP0877",5430561.013,True,0.637497386809067,True,True,0.9880487112226412,True,True
+SRX21086205,"VP0877, VP1993 and VPA0388 regulons",wt,"VP0877, VP1993 and VPA0388 regulons:wt",8499481.991,True,0.6529642675777491,True,True,0.9896433070790633,True,True
+SRX21086206,"VP0877, VP1993 and VPA0388 regulons",wt,"VP0877, VP1993 and VPA0388 regulons:wt",8708958.980999999,True,0.6515755902438346,True,True,0.9896433070790633,True,True
+SRX21086207,"VP0877, VP1993 and VPA0388 regulons",mut VP0877,"VP0877, VP1993 and VPA0388 regulons:mut VP0877",8872906.011,True,0.64867993433587,True,True,0.9261346636359549,False,False
+SRX21086208,"VP0877, VP1993 and VPA0388 regulons",mut VP1993,"VP0877, VP1993 and VPA0388 regulons:mut VP1993",8100358.005,True,0.6427735883639936,True,True,0.9378327720651415,False,False
+SRX21086209,"VP0877, VP1993 and VPA0388 regulons",mut VP1993,"VP0877, VP1993 and VPA0388 regulons:mut VP1993",6026446.004,True,0.6394438527793884,True,True,0.9915474547548986,True,True
+SRX21119940,VPA0358,mut VPA0358,VPA0358:mut VPA0358,8839017.997,True,0.7026067457319715,True,True,0.9938128089616418,True,True
+SRX21119941,VPA0358,mut VPA0358,VPA0358:mut VPA0358,7419241.98,True,0.7015635349207567,True,True,0.9938128089616418,True,True
+SRX21119942,VPA0358,wt,VPA0358:wt,9010275.015,True,0.6929428265264801,True,True,0.990770295332686,True,True
+SRX21119943,VPA0358,wt,VPA0358:wt,7839949.0309999995,True,0.6949893471705855,True,True,0.990770295332686,True,True
+SRX21774012,phage gene,VpaChn25_0742 del,phage gene:VpaChn25_0742 del,8811812.003999999,True,0.6389876587681507,True,False,,False,False
+SRX21774013,phage gene,VpaChn25_0743 del,phage gene:VpaChn25_0743 del,8547010.991,True,0.6315232915980834,True,False,,False,False
+SRX21774014,phage gene,VpaChn25_0744 del,phage gene:VpaChn25_0744 del,7563379.999,True,0.6305902556686749,True,False,,False,False
+SRX21774015,phage gene,VpaChn25_0745 del,phage gene:VpaChn25_0745 del,8016563.988999999,True,0.6103391697452156,True,False,,False,False
+SRX21774016,phage gene,del all four,phage gene:del all four,7742832.980000001,True,0.5964038884081612,True,False,,False,False
+SRX21774017,phage gene,wt,phage gene:wt,7594194.008,True,0.6302832710297839,True,False,,False,False
+SRX21846142,CC2 ,wt,CC2 :wt,3486854.994,True,0.5244799937630714,True,False,,False,False
+SRX21846143,CC2 ,CC2 ,CC2 :CC2 ,1443311.9919999999,True,0.5502664183448731,True,False,,False,False
+SRX21871932,plant extracts,wt,plant extracts:wt,4848840.989,True,0.6595009078641186,True,False,,False,False
+SRX21871933,plant extracts,plant extracts,plant extracts:plant extracts,4860703.987,True,0.6483491947521256,True,False,,False,False
+SRX22108794,streptomycin resistance strain compare,wt,streptomycin resistance strain compare:wt,2627596.968,True,0.661930684287164,True,True,0.9706309751373225,True,True
+SRX22108795,streptomycin resistance strain compare,wt,streptomycin resistance strain compare:wt,2855737.9919999996,True,0.6791197691546036,True,True,0.9440013826504186,False,False
+SRX22108796,streptomycin resistance strain compare,wt,streptomycin resistance strain compare:wt,2743470.023,True,0.6732766564038807,True,True,0.9706309751373225,True,True
+SRX22108797,streptomycin resistance strain compare,streptomycin,streptomycin resistance strain compare:streptomycin,2924817.9699999997,True,0.6770920815292527,True,True,0.9704136191930752,True,True
+SRX22108798,streptomycin resistance strain compare,streptomycin,streptomycin resistance strain compare:streptomycin,2571475.9779999997,True,0.6705737144246587,True,True,0.9704136191930752,True,True
+SRX22108799,streptomycin resistance strain compare,streptomycin,streptomycin resistance strain compare:streptomycin,2910097.982,True,0.6692645938822476,True,True,0.9607520189582935,True,True
+SRX23532596,TtrRS (The two-component system TtrRS boosts Vibrio parahaemolyticus colonization by exploiting sulfur compounds in host gut),WT,TtrRS (The two-component system TtrRS boosts Vibrio parahaemolyticus colonization by exploiting sulfur compounds in host gut):WT,1402026.992,True,0.7197318994702877,True,False,,False,False
+SRX23532597,TtrRS (The two-component system TtrRS boosts Vibrio parahaemolyticus colonization by exploiting sulfur compounds in host gut),ttrR,TtrRS (The two-component system TtrRS boosts Vibrio parahaemolyticus colonization by exploiting sulfur compounds in host gut):ttrR,1784766.994,True,0.7107167473193313,True,False,,False,False
+SRX23619126,co-cultured with Hela cells,WT,co-cultured with Hela cells:WT,7145426.001,True,0.6858198489320123,True,True,0.9932798727845982,True,True
+SRX23619127,co-cultured with Hela cells,WT,co-cultured with Hela cells:WT,7362038.004999999,True,0.6795845119113535,True,True,0.9932798727845982,True,True
+SRX23619128,co-cultured with Hela cells,co-cultured with Hela cells,co-cultured with Hela cells:co-cultured with Hela cells,2542607.996,True,0.6882196674768495,True,True,0.9862097788272653,True,True
+SRX23619129,co-cultured with Hela cells,co-cultured with Hela cells,co-cultured with Hela cells:co-cultured with Hela cells,3261274.99,True,0.6887772949718551,True,True,0.9862097788272653,True,True
+SRX24667638,ZntR,WT,ZntR:WT,17606278.006,True,0.6700626816916568,True,True,0.9959963794424195,True,True
+SRX24667639,ZntR,WT,ZntR:WT,16926947.996,True,0.6690300712199331,True,True,0.9959963794424195,True,True
+SRX24667640,ZntR,WT,ZntR:WT,20555376.976999998,True,0.6491913668794108,True,True,0.9782570649914069,True,True
+SRX24667641,ZntR,del zntR,ZntR:del zntR,20123629.995,True,0.6666875716977746,True,True,0.9880960440098059,True,True
+SRX24667642,ZntR,del zntR,ZntR:del zntR,20226381.986999996,True,0.6340710528447816,True,True,0.9911365471221172,True,True
+SRX24667643,ZntR,del zntR,ZntR:del zntR,15495944.99,True,0.6500436154496452,True,True,0.9911365471221172,True,True
+SRX24726160,copper,copper,copper:copper,5671069.994,True,0.6293161001666949,True,True,0.9908481027176015,True,True
+SRX24726161,copper,copper,copper:copper,5868544.979,True,0.6284720421620812,True,True,0.9908481027176015,True,True
+SRX24726162,copper,copper,copper:copper,8929295.0,True,0.6426240569138214,True,True,0.9857802737042827,True,True
+SRX24726163,copper,WT,copper:WT,5803020.001,True,0.6347130623834287,True,True,0.9893783574457002,True,True
+SRX24726164,copper,WT,copper:WT,5422107.0,True,0.62271810268021,True,True,0.9893783574457002,True,True
+SRX24726165,copper,WT,copper:WT,6073921.988000001,True,0.6442474379382956,True,True,0.9838792526399881,True,True
+SRX25303457,early and mid-exponential growth,Mid-exp LBS (LB supplemented with 2% NaCl) to an OD of 0.4 (early) and 2.5 (mid),early and mid-exponential growth:Mid-exp LBS (LB supplemented with 2% NaCl) to an OD of 0.4 (early) and 2.5 (mid),6892844.976,True,0.6482185156738137,True,True,0.9619241167913526,True,True
+SRX25303458,early and mid-exponential growth,Mid-exp LBS (LB supplemented with 2% NaCl) to an OD of 0.4 (early) and 2.5 (mid),early and mid-exponential growth:Mid-exp LBS (LB supplemented with 2% NaCl) to an OD of 0.4 (early) and 2.5 (mid),7062181.999,True,0.6722528189601518,True,True,0.9619241167913526,True,True
+SRX25303459,early and mid-exponential growth,Early-exp LBS (LB supplemented with 2% NaCl) to an OD of 0.4 (early) and 2.5 (mid),early and mid-exponential growth:Early-exp LBS (LB supplemented with 2% NaCl) to an OD of 0.4 (early) and 2.5 (mid),7528160.014,True,0.6635478304230847,True,True,0.9458018204291516,False,False
+SRX25303460,early and mid-exponential growth,Early-exp LBS (LB supplemented with 2% NaCl) to an OD of 0.4 (early) and 2.5 (mid),early and mid-exponential growth:Early-exp LBS (LB supplemented with 2% NaCl) to an OD of 0.4 (early) and 2.5 (mid),7010171.982999999,True,0.6840224749739042,True,True,0.9458018204291516,False,False
+SRX26192993,bile salts (sodium taurocholate),mut VP1682,bile salts (sodium taurocholate):mut VP1682,5433912.99,True,0.6827970552500439,True,True,0.9530622062030608,True,True
+SRX26192994,bile salts (sodium taurocholate),NH4Cl,bile salts (sodium taurocholate):NH4Cl,4706211.99,True,0.6693841806503734,True,True,0.9910038398682693,True,True
+SRX26192995,bile salts (sodium taurocholate),sodium taurocholate,bile salts (sodium taurocholate):sodium taurocholate,5879167.991,True,0.6940276878296352,True,True,0.9851158274410973,True,True
+SRX26192996,bile salts (sodium taurocholate),sodium taurocholate,bile salts (sodium taurocholate):sodium taurocholate,5490101.986,True,0.7003117810611508,True,True,0.9851158274410973,True,True
+SRX26192997,bile salts (sodium taurocholate),sodium taurocholate,bile salts (sodium taurocholate):sodium taurocholate,5109910.0200000005,True,0.6997112108351492,True,True,0.9795670017585413,True,True
+SRX26192998,bile salts (sodium taurocholate),WT,bile salts (sodium taurocholate):WT,5234638.015000001,True,0.6829386259752279,True,True,0.9884549309780312,True,True
+SRX26192999,bile salts (sodium taurocholate),mut VP1682,bile salts (sodium taurocholate):mut VP1682,7116914.022,True,0.6688382465968401,True,True,0.9882486405324739,True,True
+SRX26193000,bile salts (sodium taurocholate),WT,bile salts (sodium taurocholate):WT,5298579.01,True,0.6883267890555383,True,True,0.9884549309780312,True,True
+SRX26193001,bile salts (sodium taurocholate),WT,bile salts (sodium taurocholate):WT,5002547.004000001,True,0.6807478433954155,True,True,0.9881112689805704,True,True
+SRX26193002,bile salts (sodium taurocholate),mut VP1682,bile salts (sodium taurocholate):mut VP1682,4952198.004,True,0.6731146941259628,True,True,0.9882486405324739,True,True
+SRX26193003,bile salts (sodium taurocholate),NH4Cl,bile salts (sodium taurocholate):NH4Cl,4790583.98,True,0.6789858334001836,True,True,0.9893492139074087,True,True
+SRX26193004,bile salts (sodium taurocholate),NH4Cl,bile salts (sodium taurocholate):NH4Cl,6873859.006,True,0.6754156226761397,True,True,0.9910038398682693,True,True
+SRX26723742,solid or on the liquid culture,solid,solid or on the liquid culture:solid,9685033.000999998,True,0.664857861976795,True,False,,False,False
+SRX26723743,solid or on the liquid culture,liquid,solid or on the liquid culture:liquid,5781133.003,True,0.7076890617411179,True,False,,False,False
+SRX26887433,curcumin or epigallocatechin gallate,WT,curcumin or epigallocatechin gallate:WT,4247484.033,True,0.6962331638346133,True,True,0.9840734942053019,True,True
+SRX26887434,curcumin or epigallocatechin gallate,EGCG4,curcumin or epigallocatechin gallate:EGCG4,5441023.991,True,0.7053108039507122,True,True,0.962151168177616,True,True
+SRX26887435,curcumin or epigallocatechin gallate,JHS,curcumin or epigallocatechin gallate:JHS,5484310.993,True,0.7006094802061141,True,True,0.9864614570334862,True,True
+SRX26887436,curcumin or epigallocatechin gallate,EGCG4,curcumin or epigallocatechin gallate:EGCG4,4243018.0,True,0.7171945418448861,True,True,0.9494409904774415,False,False
+SRX26887437,curcumin or epigallocatechin gallate,EGCG4,curcumin or epigallocatechin gallate:EGCG4,4701576.007,True,0.7059854478344781,True,True,0.962151168177616,True,True
+SRX26887438,curcumin or epigallocatechin gallate,WT,curcumin or epigallocatechin gallate:WT,4079983.0100000002,True,0.6964616401315904,True,True,0.9742019565784833,True,True
+SRX26887439,curcumin or epigallocatechin gallate,WT,curcumin or epigallocatechin gallate:WT,3940725.9970000004,True,0.690016234790579,True,True,0.9840734942053019,True,True
+SRX26887440,curcumin or epigallocatechin gallate,JHS,curcumin or epigallocatechin gallate:JHS,4809090.984,True,0.7055530645445598,True,True,0.9857174844518718,True,True
+SRX26887441,curcumin or epigallocatechin gallate,JHS,curcumin or epigallocatechin gallate:JHS,4985432.01,True,0.7050121434690109,True,True,0.9864614570334862,True,True
+SRX27395890,manganese toxicity,WT,manganese toxicity:WT,5751366.9969999995,True,0.648430855534261,True,True,0.9885610197964851,True,True
+SRX27395891,manganese toxicity,WT,manganese toxicity:WT,5859188.007999999,True,0.644004725632851,True,True,0.9885610197964851,True,True
+SRX27395892,manganese toxicity,WT,manganese toxicity:WT,5378765.994,True,0.6471798855312397,True,True,0.9875839011362956,True,True
+SRX27395893,manganese toxicity,manganese,manganese toxicity:manganese,5469313.02,True,0.6408832907520996,True,True,0.9875124988495807,True,True
+SRX27395894,manganese toxicity,manganese,manganese toxicity:manganese,5125846.025,True,0.6308335965733775,True,True,0.9875124988495807,True,True
+SRX27395895,manganese toxicity,manganese,manganese toxicity:manganese,5907745.988,True,0.6345194822047925,True,True,0.9834917986873781,True,True
+SRX27678246,LtrA (important for biofilm),WT,LtrA (important for biofilm):WT,4600960.995999999,True,0.7000680915912287,True,True,0.9889854910410574,True,True
+SRX27678247,LtrA (important for biofilm),mut VPA0519,LtrA (important for biofilm):mut VPA0519,4691114.991,True,0.6841150963491148,True,True,0.9698195331381472,True,True
+SRX27678248,LtrA (important for biofilm),WT,LtrA (important for biofilm):WT,4570623.006,True,0.704502648812868,True,True,0.9893397772376101,True,True
+SRX27678249,LtrA (important for biofilm),WT,LtrA (important for biofilm):WT,5142050.006999999,True,0.702940597160364,True,True,0.9893397772376101,True,True
+SRX27678250,LtrA (important for biofilm),mut VPA0519,LtrA (important for biofilm):mut VPA0519,4802918.004000001,True,0.6973968614127783,True,True,0.9915843126131004,True,True
+SRX27678251,LtrA (important for biofilm),mut VPA0519,LtrA (important for biofilm):mut VPA0519,5157023.9969999995,True,0.7031050625756328,True,True,0.9915843126131004,True,True
+SRX27982664,QS regulator AphA,WT,QS regulator AphA:WT,5015096.992,True,0.7083452829997491,True,True,0.9882300758651095,True,True
+SRX27982665,QS regulator AphA,mut VPA0607,QS regulator AphA:mut VPA0607,8094575.983,True,0.6628807595236063,True,True,0.9932416928118175,True,True
+SRX27982666,QS regulator AphA,mut AphA,QS regulator AphA:mut AphA,5270390.9799999995,True,0.657316355813554,True,True,0.9927921127194091,True,True
+SRX27982667,QS regulator AphA,mut AphA,QS regulator AphA:mut AphA,4945965.005000001,True,0.6529728917948598,True,True,0.991843943993724,True,True
+SRX27982668,QS regulator AphA,mut AphA,QS regulator AphA:mut AphA,5318781.001,True,0.6515088372775134,True,True,0.9927921127194091,True,True
+SRX27982669,QS regulator AphA,mut ToxR,QS regulator AphA:mut ToxR,5478833.0,True,0.6795392193546264,True,True,0.988177626750512,True,True
+SRX27982670,QS regulator AphA,WT,QS regulator AphA:WT,4937042.976,True,0.7204414276746736,True,True,0.9782669798096092,True,True
+SRX27982671,QS regulator AphA,mut ToxR,QS regulator AphA:mut ToxR,5262477.012,True,0.6887142566685578,True,True,0.991876733482774,True,True
+SRX27982672,QS regulator AphA,mut ToxR,QS regulator AphA:mut ToxR,5157431.995,True,0.6807175007081377,True,True,0.991876733482774,True,True
+SRX27982673,QS regulator AphA,mut VPA0607,QS regulator AphA:mut VPA0607,5030438.987,True,0.6539697163392004,True,True,0.9904617240795834,True,True
+SRX27982674,QS regulator AphA,mut VPA0607,QS regulator AphA:mut VPA0607,8010141.001999999,True,0.6618607068836583,True,True,0.9932416928118175,True,True
+SRX27982675,QS regulator AphA,WT,QS regulator AphA:WT,5299674.017000001,True,0.7103300157444838,True,True,0.9882300758651095,True,True
+SRX28259097,bipyridine,WT,bipyridine:WT,2342704.998,True,0.6220568659383502,True,True,0.9883383642821953,True,True
+SRX28259098,bipyridine,WT,bipyridine:WT,2308857.0039999997,True,0.6282614963591282,True,True,0.985979686164369,True,True
+SRX28259099,bipyridine,WT,bipyridine:WT,2405981.995,True,0.630883652052443,True,True,0.9883383642821953,True,True
+SRX28259100,bipyridine,bipyridine,bipyridine:bipyridine,1693343.9929999998,True,0.5995189601376323,True,True,0.9823771619050632,True,True
+SRX28259101,bipyridine,bipyridine,bipyridine:bipyridine,1745576.997,True,0.6096811838502231,True,True,0.9848132063630184,True,True
+SRX28259102,bipyridine,bipyridine,bipyridine:bipyridine,1714415.9980000001,True,0.6089238522467524,True,True,0.9848132063630184,True,True
+SRX28265685,under surface condition,HZ,under surface condition:HZ,7157433.02,True,0.6849568310914796,True,False,,False,False
+SRX28265686,under surface condition,RIMD2210633,under surface condition:RIMD2210633,7164371.002,True,0.679125598955873,True,False,,False,False
+SRX28295739,motI,HZ_L,motI:HZ_L,5340736.998,True,0.6977739710993335,True,False,,False,False
+SRX28295740,motI,HZ_S,motI:HZ_S,6407415.998,True,0.6837405286101363,True,False,,False,False
+SRX28295741,motI,motI_L,motI:motI_L,7325469.975000001,True,0.7127182859210869,True,False,,False,False
+SRX28295742,motI,motI_S,motI:motI_S,5055469.993,True,0.6039121816080573,True,False,,False,False
+SRX28806845,coastal mudflats,KO14,coastal mudflats:KO14,4109067.0100000002,True,0.6618837577668738,True,True,0.9316540956372691,False,False
+SRX28806846,coastal mudflats,KO14,coastal mudflats:KO14,4242588.995999999,True,0.6588393508727718,True,True,0.9721248321976744,True,True
+SRX28806847,coastal mudflats,KO14,coastal mudflats:KO14,3963510.0009999997,True,0.6416165294414334,True,True,0.9721248321976744,True,True
+SRX28806848,coastal mudflats,WT,coastal mudflats:WT,4353756.999,True,0.6758262676982795,True,True,0.9458850787199496,False,False
+SRX28806849,coastal mudflats,WT,coastal mudflats:WT,3004392.9899999998,True,0.6636667323214541,True,True,0.9872501671971702,True,True
+SRX28806850,coastal mudflats,WT,coastal mudflats:WT,4187653.005,True,0.6673230799483338,True,True,0.9872501671971702,True,True
+SRX28877845,biofilm and floating with baicalin,WT Biofilm,biofilm and floating with baicalin:WT Biofilm,5115942.001,True,0.6762892349537709,True,True,0.9859151378317211,True,True
+SRX28877846,biofilm and floating with baicalin,WT Biofilm,biofilm and floating with baicalin:WT Biofilm,5077718.005,True,0.6662684867928739,True,True,0.9859151378317211,True,True
+SRX28877847,biofilm and floating with baicalin,WT Floating,biofilm and floating with baicalin:WT Floating,3513905.001,True,0.657397467413365,True,True,0.9908253107181787,True,True
+SRX28877848,biofilm and floating with baicalin,WT Floating,biofilm and floating with baicalin:WT Floating,4222528.006,True,0.6548604708034345,True,True,0.9908253107181787,True,True
+SRX28877849,biofilm and floating with baicalin,baicalin Biofilm,biofilm and floating with baicalin:baicalin Biofilm,4721286.984,True,0.6547664424371535,True,True,0.9644254865129055,True,True
+SRX28877850,biofilm and floating with baicalin,baicalin Biofilm,biofilm and floating with baicalin:baicalin Biofilm,4799535.981,True,0.655797171647031,True,True,0.9644254865129055,True,True
+SRX28877851,biofilm and floating with baicalin,baicalin Floating,biofilm and floating with baicalin:baicalin Floating,3951919.994,True,0.6461881411744761,True,True,0.991071924083886,True,True
+SRX28877852,biofilm and floating with baicalin,baicalin Floating,biofilm and floating with baicalin:baicalin Floating,3642305.003,True,0.6469300367597445,True,True,0.991071924083886,True,True
+SRX29112802,Litsea cubeba essential oil,Litsea cubeba essential oil,Litsea cubeba essential oil:Litsea cubeba essential oil,1751010.999,True,0.6584324459793893,True,True,0.9815711551247209,True,True
+SRX29112803,Litsea cubeba essential oil,Litsea cubeba essential oil,Litsea cubeba essential oil:Litsea cubeba essential oil,2580729.994,True,0.6572859240284055,True,True,0.9901776445619395,True,True
+SRX29112804,Litsea cubeba essential oil,Litsea cubeba essential oil,Litsea cubeba essential oil:Litsea cubeba essential oil,3103659.006,True,0.6653312815382587,True,True,0.9901776445619395,True,True
+SRX29112805,Litsea cubeba essential oil,WT,Litsea cubeba essential oil:WT,2671516.0039999997,True,0.6150222497635263,True,True,0.9934064369993889,True,True
+SRX29112806,Litsea cubeba essential oil,WT,Litsea cubeba essential oil:WT,3001992.0020000003,True,0.6440412481587046,True,True,0.9773601757325566,True,True
+SRX29112807,Litsea cubeba essential oil,WT,Litsea cubeba essential oil:WT,2684489.004,True,0.6241617858566028,True,True,0.9934064369993889,True,True
+SRX2937382,crab1,Control_Crab,crab1:Control_Crab,23962763.004,True,0.6010265919009644,True,True,0.9920066016075482,True,True
+SRX2937383,crab1,Contact_Crab,crab1:Contact_Crab,14970585.998,True,0.6554262632179267,True,True,0.9942986068002263,True,True
+SRX2937384,crab1,Control_Crab,crab1:Control_Crab,9649921.004,True,0.5928187310534538,True,True,0.9920066016075482,True,True
+SRX2937385,crab1,Contact_Crab,crab1:Contact_Crab,13681077.997,True,0.661456613182953,True,True,0.9942986068002263,True,True
+SRX3412344,co-cultivated,wt,co-cultivated:wt,16261110.0,True,0.3995563631169027,False,False,,False,False
+SRX3412345,co-cultivated,BS+VP,co-cultivated:BS+VP,9650330.008000001,True,0.4297905318241312,False,False,,False,False
+SRX3412346,co-cultivated,PP+VP,co-cultivated:PP+VP,5212802.999,True,0.47117111525252786,False,False,,False,False
+SRX3578359,aqueous ozone,aqueous ozone (1) low,aqueous ozone:aqueous ozone (1) low,418450.001,False,,False,False,,False,False
+SRX3578360,aqueous ozone,wt,aqueous ozone:wt,472258.997,False,,False,False,,False,False
+SRX3578361,aqueous ozone,aqueous ozone (10) high,aqueous ozone:aqueous ozone (10) high,153773.0,False,,False,False,,False,False
+SRX365461,T3SS1 host infection:hela,wt,T3SS1 host infection:hela:wt,5129947.001,True,0.6898418501683217,True,True,0.9874614899235671,True,True
+SRX365462,T3SS1 host infection:hela,wt,T3SS1 host infection:hela:wt,4909680.999,True,0.6972652381174913,True,True,0.9874614899235671,True,True
+SRX365463,T3SS1 host infection:hela,DMEM,T3SS1 host infection:hela:DMEM,4058719.001,True,0.6494763697011661,True,True,0.9883917074417006,True,True
+SRX365464,T3SS1 host infection:hela,DMEM,T3SS1 host infection:hela:DMEM,4766813.006999999,True,0.6553913878231116,True,True,0.9883917074417006,True,True
+SRX365465,T3SS1 host infection:hela,ExsA,T3SS1 host infection:hela:ExsA,5986130.999,True,0.6357225097459712,True,True,0.9911026314417308,True,True
+SRX365466,T3SS1 host infection:hela,ExsA,T3SS1 host infection:hela:ExsA,5460815.001,True,0.6332767312947036,True,True,0.9911026314417308,True,True
+SRX365467,T3SS1 host infection:hela,ExsD,T3SS1 host infection:hela:ExsD,6427847.989,True,0.7050527062420778,True,True,0.9917565491572199,True,True
+SRX365468,T3SS1 host infection:hela,ExsD,T3SS1 host infection:hela:ExsD,5194820.993999999,True,0.705196236986859,True,True,0.9917565491572199,True,True
+SRX365469,T3SS1 host infection:hela,HeLa - 0 Hr ,T3SS1 host infection:hela:HeLa - 0 Hr ,6301774.002,True,0.6587702323117316,True,True,0.9890965155772454,True,True
+SRX365470,T3SS1 host infection:hela,HeLa - 0 Hr ,T3SS1 host infection:hela:HeLa - 0 Hr ,5695123.981,True,0.6661992561100756,True,True,0.9890965155772454,True,True
+SRX365471,T3SS1 host infection:hela,HeLa - 2 Hr ,T3SS1 host infection:hela:HeLa - 2 Hr ,1819993.002,True,0.5703214240357765,True,True,0.96236127167926,True,True
+SRX365472,T3SS1 host infection:hela,HeLa - 2 Hr ,T3SS1 host infection:hela:HeLa - 2 Hr ,1773521.0,True,0.5626910544014592,True,True,0.96236127167926,True,True
+SRX365473,T3SS1 host infection:hela,HeLa - 3 Hr ,T3SS1 host infection:hela:HeLa - 3 Hr ,816498.9990000001,True,0.5362850145906716,True,True,0.9543930753673787,True,True
+SRX365474,T3SS1 host infection:hela,HeLa - 3 Hr ,T3SS1 host infection:hela:HeLa - 3 Hr ,1271623.999,True,0.5402653233735097,True,True,0.9543930753673787,True,True
+SRX365475,T3SS1 host infection:hela,HeLa - 4 Hr ,T3SS1 host infection:hela:HeLa - 4 Hr ,1145401.001,True,0.5371667526505818,True,True,0.9610821403470486,True,True
+SRX365476,T3SS1 host infection:hela,HeLa - 4 Hr ,T3SS1 host infection:hela:HeLa - 4 Hr ,1333181.0,True,0.526339754007734,True,True,0.9610821403470486,True,True
+SRX365477,T3SS1 host infection:hela,HeLa - 6 Hr ,T3SS1 host infection:hela:HeLa - 6 Hr ,1307128.997,True,0.5288467945620451,True,True,0.9531660668228479,True,True
+SRX365478,T3SS1 host infection:hela,HeLa - 6 Hr ,T3SS1 host infection:hela:HeLa - 6 Hr ,894487.995,True,0.5322310042455823,True,True,0.9531660668228479,True,True
+SRX365479,T3SS1 host infection:hela,HeLa - 8 Hr ,T3SS1 host infection:hela:HeLa - 8 Hr ,2012614.002,True,0.5349475917070821,True,True,0.9622779903512508,True,True
+SRX365480,T3SS1 host infection:hela,HeLa - 8 Hr ,T3SS1 host infection:hela:HeLa - 8 Hr ,1428383.0019999999,True,0.5304024846705513,True,True,0.9622779903512508,True,True
+SRX6927150,host Infect C.elegans,V12,host Infect C.elegans:V12,2511977.9869999997,True,0.6853565976266639,True,True,0.9723448915772827,True,True
+SRX6927151,host Infect C.elegans,V12,host Infect C.elegans:V12,1875895.9870000002,True,0.6570813102559874,True,True,0.9837570372645498,True,True
+SRX6927158,host Infect C.elegans,VC12,host Infect C.elegans:VC12,45438.004,False,,False,False,,False,False
+SRX6927159,host Infect C.elegans,VC12,host Infect C.elegans:VC12,33444.996,False,,False,False,,False,False
+SRX6927160,host Infect C.elegans,VC12,host Infect C.elegans:VC12,46088.003,False,,False,False,,False,False
+SRX6927161,host Infect C.elegans,VC24,host Infect C.elegans:VC24,302419.00100000005,False,,False,False,,False,False
+SRX6927162,host Infect C.elegans,VC24,host Infect C.elegans:VC24,335390.005,False,,False,False,,False,False
+SRX6927163,host Infect C.elegans,VC24,host Infect C.elegans:VC24,384501.99799999996,False,,False,False,,False,False
+SRX6927164,host Infect C.elegans,VC36,host Infect C.elegans:VC36,35890.997,False,,False,False,,False,False
+SRX6927165,host Infect C.elegans,VC36,host Infect C.elegans:VC36,13128.999,False,,False,False,,False,False
+SRX6927166,host Infect C.elegans,VC36,host Infect C.elegans:VC36,11490.997,False,,False,False,,False,False
+SRX6927167,host Infect C.elegans,VC48,host Infect C.elegans:VC48,122787.008,False,,False,False,,False,False
+SRX6927168,host Infect C.elegans,V12,host Infect C.elegans:V12,1260164.0069999998,True,0.6544215105657266,True,True,0.9837570372645498,True,True
+SRX6927169,host Infect C.elegans,V24,host Infect C.elegans:V24,2993291.006,True,0.6141832671391615,True,True,0.9896835251687573,True,True
+SRX6927170,host Infect C.elegans,V24,host Infect C.elegans:V24,2869704.9790000003,True,0.6105692856652258,True,True,0.989756306367186,True,True
+SRX6927171,host Infect C.elegans,V24,host Infect C.elegans:V24,2667930.9869999997,True,0.6029421143413531,True,True,0.989756306367186,True,True
+SRX6927172,host Infect C.elegans,V36,host Infect C.elegans:V36,1844587.005,True,0.5221112066381682,True,True,0.9886448585348621,True,True
+SRX6927173,host Infect C.elegans,V36,host Infect C.elegans:V36,1780030.011,True,0.5253341828634676,True,True,0.9885202609769779,True,True
+SRX6927174,host Infect C.elegans,V36,host Infect C.elegans:V36,2038132.9749999999,True,0.5242448760975273,True,True,0.9886448585348621,True,True
+SRX6927175,host Infect C.elegans,V48,host Infect C.elegans:V48,1046788.985,True,0.5382067578518644,True,True,0.9608158691006476,True,True
+SRX6927176,host Infect C.elegans,V48,host Infect C.elegans:V48,195143.985,False,,False,False,,False,False
+SRX6927177,host Infect C.elegans,V48,host Infect C.elegans:V48,16523413.984000001,True,0.5002840812335337,True,True,0.9608158691006476,True,True
+SRX6927184,host Infect C.elegans,VC48,host Infect C.elegans:VC48,38350.008,False,,False,False,,False,False
+SRX6927185,host Infect C.elegans,VC48,host Infect C.elegans:VC48,32213.999,False,,False,False,,False,False
+SRX7268778,pulsed light,wt,pulsed light:wt,1906079.9980000001,True,0.6250863799865853,True,True,0.9873831993302367,True,True
+SRX7268779,pulsed light,wt,pulsed light:wt,1709588.9870000002,True,0.6245885627382088,True,True,0.9873831993302367,True,True
+SRX7268780,pulsed light,wt,pulsed light:wt,1726687.9959999998,True,0.6196529670004056,True,True,0.9865627978712659,True,True
+SRX7268781,pulsed light,pulsed light,pulsed light:pulsed light,1128170.007,True,0.627855440150338,True,True,0.974750404347616,True,True
+SRX7268782,pulsed light,pulsed light,pulsed light:pulsed light,754384.0,True,0.621704285815336,True,True,0.9707787873135983,True,True
+SRX7268783,pulsed light,pulsed light,pulsed light:pulsed light,932968.0,True,0.62535289401605,True,True,0.974750404347616,True,True
+SRX7563851,VscF,wt,VscF:wt,3957233.9839999997,True,0.5999253589110107,True,True,0.9317748693320131,False,False
+SRX7563852,VscF,wt,VscF:wt,3871655.0030000005,True,0.5942743188255626,True,True,0.9255869108191226,False,False
+SRX7563853,VscF,wt,VscF:wt,3886734.9990000003,True,0.6172107738858466,True,True,0.9317748693320131,False,False
+SRX7563854,VscF,del vscF,VscF:del vscF,3932451.982,True,0.6142387629117481,True,True,0.9078081983793133,False,False
+SRX7563855,VscF,del vscF,VscF:del vscF,3488625.999,True,0.5976245027125606,True,True,0.9033499483121349,False,False
+SRX7563856,VscF,del vscF,VscF:del vscF,3816711.994,True,0.6058579591322125,True,True,0.9078081983793133,False,False
+SRX8174060,S02,tsb,S02:tsb,20984558.009,True,0.6549336862260063,True,True,0.986143243581123,True,True
+SRX8174249,S02,tsb,S02:tsb,23568409.009999998,True,0.6497373376307854,True,True,0.98240472449789,True,True
+SRX8174523,S02,tsb,S02:tsb,23701086.986,True,0.6515877605888468,True,True,0.986143243581123,True,True
+SRX8174964,2HP,tsb,2HP:tsb,16902109.002,True,0.6598632104782264,True,True,0.996058855429532,True,True
+SRX8175201,2HP,tsb,2HP:tsb,19251707.984,True,0.6576123594726695,True,True,0.996058855429532,True,True
+SRX8175476,2HP,tsb,2HP:tsb,20930453.004,True,0.6591400249680162,True,True,0.9917706255541301,True,True
+SRX8175510,temperature,15 C,temperature:15 C,12521588.995,True,0.6215186918012048,True,True,0.9325737549234155,False,False
+SRX8175511,temperature,15 C,temperature:15 C,14060780.991999999,True,0.6414651484757593,True,True,0.9747198825145805,True,True
+SRX8175512,temperature,15 C,temperature:15 C,13881426.978,True,0.6506348822694207,True,True,0.9747198825145805,True,True
+SRX8175513,temperature,37 C,temperature:37 C,9646212.998,True,0.6391500272583426,True,True,0.9474776415160228,False,False
+SRX8175514,temperature,37 C,temperature:37 C,5619169.998,True,0.6383813376579689,True,True,0.9794435454282594,True,True
+SRX8175515,temperature,37 C,temperature:37 C,5439780.001999999,True,0.6353534149549287,True,True,0.9794435454282594,True,True
+SRX8177209,2HP,sea water,2HP:sea water,1611628.0,True,0.535139136610634,True,True,0.9096866871134649,False,False
+SRX8177732,2HP,sea water,2HP:sea water,1280152.0,True,0.5250108997627169,True,True,0.9096866871134649,False,False
+SRX8179218,2HP,sea water,2HP:sea water,2157187.0,True,0.4135804117388278,False,False,,False,False
+SRX8179595,2HP,spent seawater,2HP:spent seawater,961714.0,True,0.4959603094842134,True,True,0.8875344239166034,False,False
+SRX8183975,2HP,spent seawater,2HP:spent seawater,1102632.0010000002,True,0.5066674150382269,True,True,0.8897464957844773,False,False
+SRX8185793,2HP,spent seawater,2HP:spent seawater,1196422.0,True,0.5157064446477128,True,True,0.8897464957844773,False,False
+SRX8186795,5HP,tsb,5HP:tsb,17486865.99,True,0.6068495529275467,True,True,0.984457390518852,True,True
+SRX8188383,5HP,tsb,5HP:tsb,20958596.0,True,0.6144366813408794,True,True,0.9921830139229318,True,True
+SRX8199655,5HP,tsb,5HP:tsb,17840720.998,True,0.6149118180598604,True,True,0.9921830139229318,True,True
+SRX8202597,5HP,sea water,5HP:sea water,243654.0,False,,False,False,,False,False
+SRX8209119,5HP,sea water,5HP:sea water,330556.0,False,,False,False,,False,False
+SRX8213953,5HP,sea water,5HP:sea water,488411.0,False,,False,False,,False,False
+SRX8218980,5HP,spent seawater,5HP:spent seawater,407065.0,False,,False,False,,False,False
+SRX8564333,benzyl isothiocyanate,wt,benzyl isothiocyanate:wt,1745292.003,True,0.5765239376554926,True,True,0.9742313352424807,True,True
+SRX8564334,benzyl isothiocyanate,wt,benzyl isothiocyanate:wt,2021383.988,True,0.6019979370500049,True,True,0.9848452520882698,True,True
+SRX8564335,benzyl isothiocyanate,wt,benzyl isothiocyanate:wt,1892793.995,True,0.5984481705299028,True,True,0.9848452520882698,True,True
+SRX8564336,benzyl isothiocyanate,benzyl isothiocyanate,benzyl isothiocyanate:benzyl isothiocyanate,1714993.99,True,0.5738348388513731,True,True,0.9832347719913138,True,True
+SRX8564337,benzyl isothiocyanate,benzyl isothiocyanate,benzyl isothiocyanate:benzyl isothiocyanate,1723562.9959999998,True,0.5731923349464279,True,True,0.9832347719913138,True,True
+SRX8564338,benzyl isothiocyanate,benzyl isothiocyanate,benzyl isothiocyanate:benzyl isothiocyanate,1517081.0,True,0.546962828241526,True,True,0.9553413636473934,True,True
+SRX8896356,VPAHPND,PSU5591_untreated,VPAHPND:PSU5591_untreated,475330.005,False,,False,False,,False,False
+SRX8954235,VPAHPND,PSU5591_treated,VPAHPND:PSU5591_treated,502893.00100000005,True,0.5400786043780585,True,False,,False,False
+SRX9260877,sequencing2,strain_123_wt ,sequencing2:strain_123_wt ,5992178.999,True,0.6230327233237234,True,False,,False,False
+SRX9260878,sequencing2,strain_137_wt,sequencing2:strain_137_wt,5792172.998,True,0.44728266383680276,False,False,,False,False
+SRX9780439,qseC,wt,qseC:wt,3398464.001,True,0.5669332544688735,True,True,0.9893245370156817,True,True
+SRX9780440,qseC,wt,qseC:wt,3628010.985,True,0.5819196485878811,True,True,0.9893245370156817,True,True
+SRX9780441,qseC,mut qseC,qseC:mut qseC,3591794.007,True,0.5763275671730684,True,True,0.9926801461583991,True,True
+SRX9780442,qseC,mut qseC,qseC:mut qseC,4364338.9969999995,True,0.5957194879887628,True,True,0.9806515464327958,True,True
+SRX9780443,qseC,mut qseC,qseC:mut qseC,5195749.999,True,0.5780902997658139,True,True,0.9926801461583991,True,True
+SRX9780444,qseC,wt,qseC:wt,3860851.9930000002,True,0.5969715259603926,True,True,0.9691720566653508,True,True

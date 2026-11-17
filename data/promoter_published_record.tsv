@@ -1,0 +1,27 @@
+record	axis	gene	published_symbol	promoter	outcome	citation	citation_secondary
+mapped promoter	sigma-28	VP2258	flaA	flaA		Kim & McCarter 2000	
+mapped promoter	sigma-28	VP2259	flaB	flaB		Kim & McCarter 2000	
+mapped promoter	sigma-28	VP0790	flaD	flaD		Kim & McCarter 2000	
+mapped promoter	sigma-28	VP2811	motX	motX		Kim & McCarter 2000	
+mapped promoter	sigma-28	VP0689	motA	motA		Kim & McCarter 2000	
+mapped promoter	sigma-28	VP0773	cheV	cheV		Kim & McCarter 2000	
+mapped promoter	sigma-28	VP0771	flgM	flgM		Kim & McCarter 2000	
+mapped promoter	sigma-54	VP2111	motY	motY		Kim & McCarter 2000	
+mapped promoter	sigma-54	VP0775	flgB	flgB (P1)		Kim & McCarter 2000	
+mapped promoter	sigma-54	VP0775	flgB	flgB (P2)		Kim & McCarter 2000	
+mapped promoter	sigma-54	VP0785	flgK	flgK		Kim & McCarter 2000	
+mapped promoter	sigma-54	VP2235	flhA	flhA		Kim & McCarter 2000	
+mapped promoter	sigma-54	VP2250	fliE	fliE		Kim & McCarter 2000	
+RpoN EMSA	sigma-54	VP0775	flgB		binds	Gu et al. 2022	
+RpoN EMSA	sigma-54	VP0780	flgF		does not bind	Gu et al. 2022	
+RpoN EMSA	sigma-54	VP0785	flgK		does not bind	Gu et al. 2022	
+RpoN EMSA	sigma-54	VP2235	flhA		does not bind	Gu et al. 2022	
+RpoN EMSA	sigma-54	VP2250	fliE		binds	Gu et al. 2022	
+RpoN EMSA	sigma-54	VP2252	flaL		does not bind	Gu et al. 2022	
+RpoN EMSA	sigma-54	VP0121	glnA		binds	Gu et al. 2022	
+RpoN EMSA	sigma-54	VP1510	VP1510		does not bind	Gu et al. 2022	
+RpoN EMSA	sigma-54	VPA0264	flgB2		binds	Gu et al. 2022, Fig. 4C	primer extension, Stewart & McCarter 2003
+RpoN EMSA	sigma-54	VPA1027	hcp2		binds	Gu et al. 2022, Fig. 4C-E	
+RpoN EMSA	sigma-54	VPA1044	VPA1044		binds	Gu et al. 2022, Fig. 4C-E	
+RpoN EMSA	sigma-54	VPA1548	lafA		binds	Gu et al. 2022, Fig. 4C-E	
+RpoN EMSA	sigma-54	VPA1550	lafB		does not bind	Gu et al. 2022, Fig. 4E	

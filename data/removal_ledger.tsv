@@ -1,0 +1,232 @@
+sample	project	condition	stage	rule	value
+SRX14401034			read processing (MAPPED)	failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content	
+SRX14401035			read processing (MAPPED)	failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content	
+SRX14401036			read processing (MAPPED)	failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content	
+SRX14401037			read processing (MAPPED)	failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content	
+SRX14401038			read processing (MAPPED)	failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content	
+SRX14401039			read processing (MAPPED)	failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content	
+SRX14401040			read processing (MAPPED)	failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content	
+SRX14401041			read processing (MAPPED)	failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content	
+SRX14401042			read processing (MAPPED)	failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content	
+SRX22362652			read processing (MAPPED)	failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content	
+SRX22362653			read processing (MAPPED)	failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content	
+SRX22362654			read processing (MAPPED)	failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content	
+SRX22362655			read processing (MAPPED)	failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content	
+SRX22362656			read processing (MAPPED)	failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content	
+SRX22362657			read processing (MAPPED)	failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content	
+SRX22362658			read processing (MAPPED)	failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content	
+SRX22362659			read processing (MAPPED)	failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content	
+SRX22362660			read processing (MAPPED)	failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content	
+SRX22362661			read processing (MAPPED)	failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content	
+SRX22362662			read processing (MAPPED)	failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content	
+SRX22362663			read processing (MAPPED)	failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content	
+SRX22362664			read processing (MAPPED)	failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content	
+SRX22362665			read processing (MAPPED)	failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content	
+SRX22362666			read processing (MAPPED)	failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content	
+SRX22986301			read processing (MAPPED)	failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content	
+SRX22986302			read processing (MAPPED)	failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content	
+SRX22986303			read processing (MAPPED)	failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content	
+SRX22986304			read processing (MAPPED)	failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content	
+SRX22986305			read processing (MAPPED)	failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content	
+SRX22986306			read processing (MAPPED)	failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content	
+SRX24998765			read processing (MAPPED)	failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content	
+SRX24998766			read processing (MAPPED)	failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content	
+SRX24998767			read processing (MAPPED)	failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content	
+SRX24998768			read processing (MAPPED)	failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content	
+SRX24998769			read processing (MAPPED)	failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content	
+SRX24998770			read processing (MAPPED)	failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content	
+SRX29077653			read processing (MAPPED)	failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content	
+SRX29077654			read processing (MAPPED)	failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content	
+SRX29077655			read processing (MAPPED)	failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content	
+SRX29077656			read processing (MAPPED)	failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content	
+SRX29077657			read processing (MAPPED)	failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content	
+SRX29077658			read processing (MAPPED)	failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content	
+SRX8219416			read processing (MAPPED)	failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content	
+SRX8219988			read processing (MAPPED)	failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content	
+SRX879542			read processing (MAPPED)	failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content	
+SRX879543			read processing (MAPPED)	failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content	
+SRX879544			read processing (MAPPED)	failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content	
+SRX879545			read processing (MAPPED)	failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content	
+SRX3787393			metadata curation	run deposited twice under a second BioProject, dropped at curation	
+SRX3787394			metadata curation	run deposited twice under a second BioProject, dropped at curation	
+SRX3787395			metadata curation	run deposited twice under a second BioProject, dropped at curation	
+SRX3787396			metadata curation	run deposited twice under a second BioProject, dropped at curation	
+SRX20864258	VpAHPND	VpAHPND_7B_stm	read depth	fewer than 500,000 reads assigned to coding sequence	151,259 reads
+SRX20864259	VpAHPND	control_stm	read depth	fewer than 500,000 reads assigned to coding sequence	82,392 reads
+SRX3578359	aqueous ozone	aqueous ozone (1) low	read depth	fewer than 500,000 reads assigned to coding sequence	418,450 reads
+SRX3578360	aqueous ozone	wt	read depth	fewer than 500,000 reads assigned to coding sequence	472,259 reads
+SRX3578361	aqueous ozone	aqueous ozone (10) high	read depth	fewer than 500,000 reads assigned to coding sequence	153,773 reads
+SRX6927158	host Infect C.elegans	VC12	read depth	fewer than 500,000 reads assigned to coding sequence	45,438 reads
+SRX6927159	host Infect C.elegans	VC12	read depth	fewer than 500,000 reads assigned to coding sequence	33,445 reads
+SRX6927160	host Infect C.elegans	VC12	read depth	fewer than 500,000 reads assigned to coding sequence	46,088 reads
+SRX6927161	host Infect C.elegans	VC24	read depth	fewer than 500,000 reads assigned to coding sequence	302,419 reads
+SRX6927162	host Infect C.elegans	VC24	read depth	fewer than 500,000 reads assigned to coding sequence	335,390 reads
+SRX6927163	host Infect C.elegans	VC24	read depth	fewer than 500,000 reads assigned to coding sequence	384,502 reads
+SRX6927164	host Infect C.elegans	VC36	read depth	fewer than 500,000 reads assigned to coding sequence	35,891 reads
+SRX6927165	host Infect C.elegans	VC36	read depth	fewer than 500,000 reads assigned to coding sequence	13,129 reads
+SRX6927166	host Infect C.elegans	VC36	read depth	fewer than 500,000 reads assigned to coding sequence	11,491 reads
+SRX6927167	host Infect C.elegans	VC48	read depth	fewer than 500,000 reads assigned to coding sequence	122,787 reads
+SRX6927176	host Infect C.elegans	V48	read depth	fewer than 500,000 reads assigned to coding sequence	195,144 reads
+SRX6927184	host Infect C.elegans	VC48	read depth	fewer than 500,000 reads assigned to coding sequence	38,350 reads
+SRX6927185	host Infect C.elegans	VC48	read depth	fewer than 500,000 reads assigned to coding sequence	32,214 reads
+SRX8202597	5HP	sea water	read depth	fewer than 500,000 reads assigned to coding sequence	243,654 reads
+SRX8209119	5HP	sea water	read depth	fewer than 500,000 reads assigned to coding sequence	330,556 reads
+SRX8213953	5HP	sea water	read depth	fewer than 500,000 reads assigned to coding sequence	488,411 reads
+SRX8218980	5HP	spent seawater	read depth	fewer than 500,000 reads assigned to coding sequence	407,065 reads
+SRX8896356	VPAHPND	PSU5591_untreated	read depth	fewer than 500,000 reads assigned to coding sequence	475,330 reads
+SRX11030881	VpaChn25_0734	com	global correlation	median correlation to all other samples below median - 5 x MAD (cut-off 0.482)	r = 0.314
+SRX11030882	VpaChn25_0734	com	global correlation	median correlation to all other samples below median - 5 x MAD (cut-off 0.482)	r = 0.317
+SRX13243754	oregano essential oil	oregano essential oil	global correlation	median correlation to all other samples below median - 5 x MAD (cut-off 0.482)	r = 0.410
+SRX13243756	oregano essential oil	oregano essential oil	global correlation	median correlation to all other samples below median - 5 x MAD (cut-off 0.482)	r = 0.344
+SRX3412344	co-cultivated	wt	global correlation	median correlation to all other samples below median - 5 x MAD (cut-off 0.482)	r = 0.400
+SRX3412345	co-cultivated	BS+VP	global correlation	median correlation to all other samples below median - 5 x MAD (cut-off 0.482)	r = 0.430
+SRX3412346	co-cultivated	PP+VP	global correlation	median correlation to all other samples below median - 5 x MAD (cut-off 0.482)	r = 0.471
+SRX8179218	2HP	sea water	global correlation	median correlation to all other samples below median - 5 x MAD (cut-off 0.482)	r = 0.414
+SRX9260878	sequencing2	strain_137_wt	global correlation	median correlation to all other samples below median - 5 x MAD (cut-off 0.482)	r = 0.447
+ERX4593095	Nitrite/Nitrate	wt	biological replicate	only sample of its project and condition group	
+SRX10530363	VPA0369	wt	biological replicate	only sample of its project and condition group	
+SRX10530364	VPA0369	VPA0369	biological replicate	only sample of its project and condition group	
+SRX1074993	resveratrol1	resveratrol	biological replicate	only sample of its project and condition group	
+SRX11030880	VpaChn25_0734	com	biological replicate	only sample of its project and condition group	
+SRX11221870	LPS on drug resistance	WTLB	biological replicate	only sample of its project and condition group	
+SRX11221871	LPS on drug resistance	WTPB	biological replicate	only sample of its project and condition group	
+SRX1126044	resveratrol2	wt	biological replicate	only sample of its project and condition group	
+SRX1129579	resveratrol2	resveratrol	biological replicate	only sample of its project and condition group	
+SRX11833300	ampicillin 	wt 	biological replicate	only sample of its project and condition group	
+SRX11833301	ampicillin	1x MIC ampicillin	biological replicate	only sample of its project and condition group	
+SRX12408720	wild plant active compounds	wt ATCC 17802	biological replicate	only sample of its project and condition group	
+SRX12408721	wild plant active compounds	wild plant active compounds ATCC 17802	biological replicate	only sample of its project and condition group	
+SRX12408722	wild plant active compounds	wt B4-10	biological replicate	only sample of its project and condition group	
+SRX12408723	wild plant active compounds	wild plant active compounds B4-10	biological replicate	only sample of its project and condition group	
+SRX13243755	oregano essential oil	oregano essential oil	biological replicate	only sample of its project and condition group	
+SRX14808336	Ampicillin2 B2-28	wt	biological replicate	only sample of its project and condition group	
+SRX14808337	Ampicillin2 B2-28	Ampicillin	biological replicate	only sample of its project and condition group	
+SRX14808338	kanamycin N9-20	wt	biological replicate	only sample of its project and condition group	
+SRX14808339	kanamycin N9-20	kanamycin	biological replicate	only sample of its project and condition group	
+SRX14808340	Ca2+ N10-18	wt	biological replicate	only sample of its project and condition group	
+SRX14808341	Ca2+ N10-18	Ca2	biological replicate	only sample of its project and condition group	
+SRX14808342	Streptomycin N2-5	wt	biological replicate	only sample of its project and condition group	
+SRX14808343	Streptomycin N2-5	Streptomycin	biological replicate	only sample of its project and condition group	
+SRX14867011	biofilm and floating state	wt	biological replicate	only sample of its project and condition group	
+SRX14867012	biofilm and floating state	BF	biological replicate	only sample of its project and condition group	
+SRX18424876	plant extracts CC1	CC1 from P. kleiniana Wight et Arn.	biological replicate	only sample of its project and condition group	
+SRX18424877	plant extracts CC1	wt	biological replicate	only sample of its project and condition group	
+SRX18424989	hypoxic	wt B1-21	biological replicate	only sample of its project and condition group	
+SRX18424990	hypoxic	hypoxic B1-21	biological replicate	only sample of its project and condition group	
+SRX18424991	hypoxic	wt ATCC 17802	biological replicate	only sample of its project and condition group	
+SRX18424992	hypoxic	hypoxic ATCC 17802	biological replicate	only sample of its project and condition group	
+SRX18424993	hypoxic	wt B8-26	biological replicate	only sample of its project and condition group	
+SRX18424994	hypoxic	hypoxic B8-26	biological replicate	only sample of its project and condition group	
+SRX18424995	hypoxic	wt N2-5	biological replicate	only sample of its project and condition group	
+SRX18424996	hypoxic	hypoxic N2-5	biological replicate	only sample of its project and condition group	
+SRX18424997	hypoxic	wt L7-40	biological replicate	only sample of its project and condition group	
+SRX19297931	ampicillin3	wt	biological replicate	only sample of its project and condition group	
+SRX19297932	ampicillin3	AMP	biological replicate	only sample of its project and condition group	
+SRX19511578	protophage gene cluster	WT	biological replicate	only sample of its project and condition group	
+SRX19511579	protophage gene cluster	del_0713_com	biological replicate	only sample of its project and condition group	
+SRX19511580	protophage gene cluster	del_0714_com	biological replicate	only sample of its project and condition group	
+SRX19511581	protophage gene cluster	del_rs25055_com	biological replicate	only sample of its project and condition group	
+SRX19511582	protophage gene cluster	del_all_three_com	biological replicate	only sample of its project and condition group	
+SRX19511583	protophage gene cluster	0713_del	biological replicate	only sample of its project and condition group	
+SRX19511584	protophage gene cluster	0714_del	biological replicate	only sample of its project and condition group	
+SRX19511585	protophage gene cluster	del_rs25055	biological replicate	only sample of its project and condition group	
+SRX19511586	protophage gene cluster	del_all_three	biological replicate	only sample of its project and condition group	
+SRX1959799	Bile Salts	Bile Salts	biological replicate	only sample of its project and condition group	
+SRX20864255	VpAHPND	VpAHPND_J36	biological replicate	only sample of its project and condition group	
+SRX20864256	VpAHPND	VpAHPND_7B	biological replicate	only sample of its project and condition group	
+SRX20864257	VpAHPND	VpAHPND_J36_stm	biological replicate	only sample of its project and condition group	
+SRX21774012	phage gene	VpaChn25_0742 del	biological replicate	only sample of its project and condition group	
+SRX21774013	phage gene	VpaChn25_0743 del	biological replicate	only sample of its project and condition group	
+SRX21774014	phage gene	VpaChn25_0744 del	biological replicate	only sample of its project and condition group	
+SRX21774015	phage gene	VpaChn25_0745 del	biological replicate	only sample of its project and condition group	
+SRX21774016	phage gene	del all four	biological replicate	only sample of its project and condition group	
+SRX21774017	phage gene	wt	biological replicate	only sample of its project and condition group	
+SRX21846142	CC2 	wt	biological replicate	only sample of its project and condition group	
+SRX21846143	CC2 	CC2 	biological replicate	only sample of its project and condition group	
+SRX21871932	plant extracts	wt	biological replicate	only sample of its project and condition group	
+SRX21871933	plant extracts	plant extracts	biological replicate	only sample of its project and condition group	
+SRX23532596	TtrRS (The two-component system TtrRS boosts Vibrio parahaemolyticus colonization by exploiting sulfur compounds in host gut)	WT	biological replicate	only sample of its project and condition group	
+SRX23532597	TtrRS (The two-component system TtrRS boosts Vibrio parahaemolyticus colonization by exploiting sulfur compounds in host gut)	ttrR	biological replicate	only sample of its project and condition group	
+SRX26723742	solid or on the liquid culture	solid	biological replicate	only sample of its project and condition group	
+SRX26723743	solid or on the liquid culture	liquid	biological replicate	only sample of its project and condition group	
+SRX28265685	under surface condition	HZ	biological replicate	only sample of its project and condition group	
+SRX28265686	under surface condition	RIMD2210633	biological replicate	only sample of its project and condition group	
+SRX28295739	motI	HZ_L	biological replicate	only sample of its project and condition group	
+SRX28295740	motI	HZ_S	biological replicate	only sample of its project and condition group	
+SRX28295741	motI	motI_L	biological replicate	only sample of its project and condition group	
+SRX28295742	motI	motI_S	biological replicate	only sample of its project and condition group	
+SRX8954235	VPAHPND	PSU5591_treated	biological replicate	only sample of its project and condition group	
+SRX9260877	sequencing2	strain_123_wt 	biological replicate	only sample of its project and condition group	
+SRX15487995	sequencing	Sal	replicate agreement	replicates correlate at Pearson r < 0.95	best r = 0.945
+SRX15487998	sequencing	com	replicate agreement	replicates correlate at Pearson r < 0.95	best r = 0.925
+SRX1790932	biofilm and planktonic	Exponential phase 	replicate agreement	replicates correlate at Pearson r < 0.95	best r = 0.927
+SRX1790945	biofilm and planktonic	Exponential phase 	replicate agreement	replicates correlate at Pearson r < 0.95	best r = 0.927
+SRX18799044	CpsQ regulon 	WT	replicate agreement	replicates correlate at Pearson r < 0.95	best r = 0.943
+SRX18799045	CpsQ regulon 	WT	replicate agreement	replicates correlate at Pearson r < 0.95	best r = 0.943
+SRX19683846	L-arabinose (inhibit VP)	1% L-arabinose	replicate agreement	replicates correlate at Pearson r < 0.95	best r = 0.935
+SRX19683848	L-arabinose (inhibit VP)	1% L-arabinose	replicate agreement	replicates correlate at Pearson r < 0.95	best r = 0.935
+SRX19683849	L-arabinose (inhibit VP)	2g/ml chloramphenicol	replicate agreement	replicates correlate at Pearson r < 0.95	best r = 0.919
+SRX19683850	L-arabinose (inhibit VP)	2g/ml chloramphenicol	replicate agreement	replicates correlate at Pearson r < 0.95	best r = 0.919
+SRX19841807	temperature (tdh+)	5d-30C	replicate agreement	replicates correlate at Pearson r < 0.95	best r = 0.937
+SRX21086207	VP0877, VP1993 and VPA0388 regulons	mut VP0877	replicate agreement	replicates correlate at Pearson r < 0.95	best r = 0.926
+SRX21086208	VP0877, VP1993 and VPA0388 regulons	mut VP1993	replicate agreement	replicates correlate at Pearson r < 0.95	best r = 0.938
+SRX22108795	streptomycin resistance strain compare	wt	replicate agreement	replicates correlate at Pearson r < 0.95	best r = 0.944
+SRX25303459	early and mid-exponential growth	Early-exp LBS (LB supplemented with 2% NaCl) to an OD of 0.4 (early) and 2.5 (mid)	replicate agreement	replicates correlate at Pearson r < 0.95	best r = 0.946
+SRX25303460	early and mid-exponential growth	Early-exp LBS (LB supplemented with 2% NaCl) to an OD of 0.4 (early) and 2.5 (mid)	replicate agreement	replicates correlate at Pearson r < 0.95	best r = 0.946
+SRX26887436	curcumin or epigallocatechin gallate	EGCG4	replicate agreement	replicates correlate at Pearson r < 0.95	best r = 0.949
+SRX28806845	coastal mudflats	KO14	replicate agreement	replicates correlate at Pearson r < 0.95	best r = 0.932
+SRX28806848	coastal mudflats	WT	replicate agreement	replicates correlate at Pearson r < 0.95	best r = 0.946
+SRX7563851	VscF	wt	replicate agreement	replicates correlate at Pearson r < 0.95	best r = 0.932
+SRX7563852	VscF	wt	replicate agreement	replicates correlate at Pearson r < 0.95	best r = 0.926
+SRX7563853	VscF	wt	replicate agreement	replicates correlate at Pearson r < 0.95	best r = 0.932
+SRX7563854	VscF	del vscF	replicate agreement	replicates correlate at Pearson r < 0.95	best r = 0.908
+SRX7563855	VscF	del vscF	replicate agreement	replicates correlate at Pearson r < 0.95	best r = 0.903
+SRX7563856	VscF	del vscF	replicate agreement	replicates correlate at Pearson r < 0.95	best r = 0.908
+SRX8175510	temperature	15 C	replicate agreement	replicates correlate at Pearson r < 0.95	best r = 0.933
+SRX8175513	temperature	37 C	replicate agreement	replicates correlate at Pearson r < 0.95	best r = 0.947
+SRX8177209	2HP	sea water	replicate agreement	replicates correlate at Pearson r < 0.95	best r = 0.910
+SRX8177732	2HP	sea water	replicate agreement	replicates correlate at Pearson r < 0.95	best r = 0.910
+SRX8179595	2HP	spent seawater	replicate agreement	replicates correlate at Pearson r < 0.95	best r = 0.888
+SRX8183975	2HP	spent seawater	replicate agreement	replicates correlate at Pearson r < 0.95	best r = 0.890
+SRX8185793	2HP	spent seawater	replicate agreement	replicates correlate at Pearson r < 0.95	best r = 0.890
+ERX4333953	cadC	del cadC	metadata curation	condition could not be resolved against the deposit	the paper that deposited these data sequenced only wild type with and without pH 5.5
+ERX4333954	cadC	del cadC	metadata curation	condition could not be resolved against the deposit	the paper that deposited these data sequenced only wild type with and without pH 5.5
+ERX4333955	cadC	del cadC	metadata curation	condition could not be resolved against the deposit	the paper that deposited these data sequenced only wild type with and without pH 5.5
+ERX4593096	Nitrite/Nitrate	Nitrite	reference condition	the sample's own reference condition did not survive the checkpoints above	
+ERX4593097	Nitrite/Nitrate	Nitrite	reference condition	the sample's own reference condition did not survive the checkpoints above	
+ERX4593098	Nitrite/Nitrate	Nitrate	reference condition	the sample's own reference condition did not survive the checkpoints above	
+ERX4593099	Nitrite/Nitrate	Nitrate	reference condition	the sample's own reference condition did not survive the checkpoints above	
+SRX13243750	oregano essential oil	wt	reference group	reference group with no test condition beside it	reference arm with no test condition beside it
+SRX13243751	oregano essential oil	wt	reference group	reference group with no test condition beside it	reference arm with no test condition beside it
+SRX13243752	oregano essential oil	wt	reference group	reference group with no test condition beside it	reference arm with no test condition beside it
+SRX13243753	oregano essential oil	wt	reference group	reference group with no test condition beside it	reference arm with no test condition beside it
+SRX15487992	sequencing	wt	metadata curation	condition could not be resolved against the deposit	no publication; conditions Sal and com undefined
+SRX15487993	sequencing	wt	metadata curation	condition could not be resolved against the deposit	no publication; conditions Sal and com undefined
+SRX15487994	sequencing	wt	metadata curation	condition could not be resolved against the deposit	no publication; conditions Sal and com undefined
+SRX15487996	sequencing	Sal	metadata curation	condition could not be resolved against the deposit	no publication; conditions Sal and com undefined
+SRX15487997	sequencing	Sal	metadata curation	condition could not be resolved against the deposit	no publication; conditions Sal and com undefined
+SRX15487999	sequencing	com	metadata curation	condition could not be resolved against the deposit	no publication; conditions Sal and com undefined
+SRX15488000	sequencing	com	metadata curation	condition could not be resolved against the deposit	no publication; conditions Sal and com undefined
+SRX1790946	biofilm and planktonic	Stationary phase	reference condition	the sample's own reference condition did not survive the checkpoints above	
+SRX1790947	biofilm and planktonic	Stationary phase	reference condition	the sample's own reference condition did not survive the checkpoints above	
+SRX1790948	biofilm and planktonic	Biofilm stage	reference condition	the sample's own reference condition did not survive the checkpoints above	
+SRX1790949	biofilm and planktonic	Biofilm stage	reference condition	the sample's own reference condition did not survive the checkpoints above	
+SRX18799046	CpsQ regulon	cpsQ	reference condition	the sample's own reference condition did not survive the checkpoints above	
+SRX18799047	CpsQ regulon	cpsQ	reference condition	the sample's own reference condition did not survive the checkpoints above	
+SRX19683847	L-arabinose (inhibit VP)	WT	reference group	reference group with no test condition beside it	reference arm with no test condition beside it
+SRX19683851	L-arabinose (inhibit VP)	WT	reference group	reference group with no test condition beside it	reference arm with no test condition beside it
+SRX25303457	early and mid-exponential growth	Mid-exp LBS (LB supplemented with 2% NaCl) to an OD of 0.4 (early) and 2.5 (mid)	reference condition	the sample's own reference condition did not survive the checkpoints above	
+SRX25303458	early and mid-exponential growth	Mid-exp LBS (LB supplemented with 2% NaCl) to an OD of 0.4 (early) and 2.5 (mid)	reference condition	the sample's own reference condition did not survive the checkpoints above	
+SRX28806846	coastal mudflats	KO14	metadata curation	condition could not be resolved against the deposit	no publication; knockout of an unmapped gene in an O4 isolate
+SRX28806847	coastal mudflats	KO14	metadata curation	condition could not be resolved against the deposit	no publication; knockout of an unmapped gene in an O4 isolate
+SRX28806849	coastal mudflats	WT	metadata curation	condition could not be resolved against the deposit	no publication; knockout of an unmapped gene in an O4 isolate
+SRX28806850	coastal mudflats	WT	metadata curation	condition could not be resolved against the deposit	no publication; knockout of an unmapped gene in an O4 isolate
+SRX8174060	S02	tsb	reference group	reference group with no test condition beside it	reference arm with no test condition beside it
+SRX8174249	S02	tsb	reference group	reference group with no test condition beside it	reference arm with no test condition beside it
+SRX8174523	S02	tsb	reference group	reference group with no test condition beside it	reference arm with no test condition beside it
+SRX8174964	2HP	tsb	reference group	reference group with no test condition beside it	single-condition BioProject PRJNA628080
+SRX8175201	2HP	tsb	reference group	reference group with no test condition beside it	single-condition BioProject PRJNA628080
+SRX8175476	2HP	tsb	reference group	reference group with no test condition beside it	single-condition BioProject PRJNA628080
+SRX8186795	5HP	tsb	reference group	reference group with no test condition beside it	single-condition BioProject PRJNA628841
+SRX8188383	5HP	tsb	reference group	reference group with no test condition beside it	single-condition BioProject PRJNA628841
+SRX8199655	5HP	tsb	reference group	reference group with no test condition beside it	single-condition BioProject PRJNA628841

@@ -1,0 +1,18 @@
+axis,status,transcription_unit,iModulon,head_gene,n_genes,gene_identities,score_minus_log10_p,genome_rank_of_3315,evidence
+sigma-28,matrix promoter,TU1ZLK-1450,FliA,VP0790,1,VP0790 (flaD),7.738,1,contributed a promoter to the scored matrix
+sigma-28,matrix promoter,TU1ZLK-2766,FliA,VP2811,1,VP2811 (VP2811),7.037,2,contributed a promoter to the scored matrix
+sigma-28,predicted,TU1ZLK-302,FliA,VPA0548,1,VPA0548,6.818,4,
+sigma-28,matrix promoter,TU1ZLK-1393,FliA,VP0689,2,VP0689 (VP0689); VP0690 (VP0690),6.618,5,contributed a promoter to the scored matrix
+sigma-28,promoter already mapped,TU1ZLK-2246,FliA,VP2261,3,VP2261 (flaF); VP2260; VP2259 (flaB),6.208,8,flaB promoter mapped inside the unit (Kim & McCarter 2000)
+sigma-28,predicted,TU1ZLK-2176,FliA,VP2119,1,VP2119,6.175,9,
+sigma-28,matrix promoter,TU1ZLK-2245,FliA,VP2258,1,VP2258 (VP2258),5.824,13,contributed a promoter to the scored matrix
+sigma-28,predicted,TU1ZLK-281,FliA,VPA0511,1,VPA0511 (VPA0511),5.006,33,
+sigma-28,predicted,TU1ZLK-2565,FliA,VP2827,1,VP2827 (VP2827),4.74,55,
+sigma-28,predicted,TU1ZLK-930,FliA,VPA1637,1,VPA1637,4.553,78,
+sigma-28,predicted,TU1ZLK-1085,FliA,VP0149,1,VP0149,4.398,101,
+sigma-54,predicted,TU1ZLK-2240,Polar only,VP2244,1,VP2244 (fliK),6.495,2,
+sigma-54,promoter already mapped,TU1ZLK-1449,Polar only,VP0780,7,VP0780 (flgF); VP0781 (flgG); VP0782 (flgH); VP0783 (flgI); VP0784 (flgJ); VP0785 (flgK); VP0786 (flgL),6.418,3,flgK promoter mapped inside the unit (Kim & McCarter 2000)
+sigma-54,matrix promoter,TU1ZLK-1448,Polar only,VP0775,4,VP0775 (flgB); VP0776 (flgC); VP0777 (flgD); VP0778 (flgE),5.767,12,contributed a promoter to the scored matrix
+sigma-54,predicted,TU1ZLK-3011,Polar only,VP0788,1,VP0788 (flaC),5.359,22,
+sigma-54,predicted,TU1ZLK-3086,Polar only,VP0051,1,VP0051 (VP0051),4.51,119,
+sigma-54,predicted,TU1ZLK-1564,Polar only,VP0996,1,VP0996 (VP0996),4.116,253,

@@ -1,0 +1,2095 @@
+COG0001	H	Glutamate-1-semialdehyde aminotransferase	HemL	Heme biosynthesis		2CFB
+COG0002	E	N-acetyl-gamma-glutamylphosphate reductase	ArgC	Arginine biosynthesis		3DR3
+COG0004	P	Ammonia channel protein AmtB	AmtB			1U77
+COG0005	F	Purine nucleoside phosphorylase	XapA	Purine salvage		1YQQ
+COG0006	E	Xaa-Pro aminopeptidase	PepP			1A16
+COG0007	H	Uroporphyrinogen-III methylase (siroheme synthase)	CysG	Cobalamine/B12 biosynthesis		1PJQ
+COG0008	J	Glutamyl- or glutaminyl-tRNA synthetase	GlnS	Heme biosynthesis		1EUQ
+COG0009	J	tRNA A37 threonylcarbamoyladenosine synthetase subunit TsaC/SUA5/YrdC	TsaC	tRNA modification		1HRU
+COG0010	E	Arginase/agmatinase family enzyme	SpeB	Urea cycle		1CEV
+COG0012	J	Ribosome-binding ATPase YchF, GTP1/OBG family	GTP1		21527254	2DWQ
+COG0013	J	Alanyl-tRNA synthetase	AlaS	Aminoacyl-tRNA synthetases		2ZZE
+COG0014	E	Gamma-glutamyl phosphate reductase	ProA	Proline biosynthesis		4GHK
+COG0015	F	Adenylosuccinate lyase	PurB	Purine biosynthesis		2HVG
+COG0016	J	Phenylalanyl-tRNA synthetase alpha subunit	PheS	Aminoacyl-tRNA synthetases		3L4G
+COG0017	J	Aspartyl/asparaginyl-tRNA synthetase	AsnS	Aminoacyl-tRNA synthetases		3KFU
+COG0018	J	Arginyl-tRNA synthetase	ArgS	Aminoacyl-tRNA synthetases		1BS2
+COG0019	E	Diaminopimelate decarboxylase	LysA	Lysine biosynthesis		1D7K
+COG0020	I	Undecaprenyl pyrophosphate synthase	UppS			1X07
+COG0021	G	Transketolase	TktA	Pentose phosphate pathway		1AY0
+COG0022	C	Pyruvate/2-oxoglutarate/acetoin dehydrogenase complex, dehydrogenase (E1) component, beta subunit	AcoB	Pyruvate oxidation		2OZL
+COG0023	J	Translation initiation factor 1 (eIF-1/SUI1)	SUI1	Translation factors		1D1R
+COG0024	J	Methionine aminopeptidase	Map			3J2I
+COG0025	P	NhaP-type Na+/H+ or K+/H+ antiporter	NhaP			4CZB
+COG0026	F	Phosphoribosylaminoimidazole carboxylase (NCAIR synthetase)	PurK	Purine biosynthesis		1B6R
+COG0027	F	Formate-dependent phosphoribosylglycinamide formyltransferase (GAR transformylase)	PurT	Purine biosynthesis		1KJ8
+COG0028	EH	Acetolactate synthase large subunit or other thiamine pyrophosphate-requiring enzyme	IlvB	Isoleucine, leucine, valine biosynthesis		1BFD
+COG0029	H	Aspartate oxidase	NadB	NAD biosynthesis		1KNP
+COG0030	J	16S rRNA A1518 and A1519 N6-dimethyltransferase RsmA/KsgA/DIM1 (may also have DNA glycosylase/AP lyase activity)	RsmA	16S rRNA modification		1QYR
+COG0031	E	Cysteine synthase	CysK	Cysteine biosynthesis		1FCJ
+COG0033	G	Phosphoglucomutase/phosphomannomutase	Pgm		30938049	1C47
+COG0034	F	Glutamine phosphoribosylpyrophosphate amidotransferase	PurF	Purine biosynthesis		1ECB
+COG0035	F	Uracil phosphoribosyltransferase	Upp	Pyrimidine salvage		2EHJ
+COG0036	G	Pentose-5-phosphate-3-epimerase	Rpe	Pentose phosphate pathway		1H1Y
+COG0037	J	tRNA(Ile)-lysidine synthase TilS/MesJ	TilS	tRNA modification	21435031	1NI5
+COG0038	P	H+/Cl- antiporter ClcA	ClcA			1KPK
+COG0039	C	Malate/lactate dehydrogenase	Mdh	TCA cycle		4WLO
+COG0040	E	ATP phosphoribosyltransferase	HisG	Histidine biosynthesis		1H3D
+COG0041	F	Phosphoribosylcarboxyaminoimidazole (NCAIR) mutase	PurE	Purine biosynthesis		1D7A
+COG0042	J	tRNA-dihydrouridine synthase	DusA	tRNA modification		1VHN
+COG0043	H	3-polyprenyl-4-hydroxybenzoate decarboxylase	UbiD	Ubiquinone biosynthesis	28057757	2IDB
+COG0045	C	Succinyl-CoA synthetase, beta subunit	SucC	TCA cycle		1SCU
+COG0046	F	Phosphoribosylformylglycinamidine (FGAM) synthase, synthetase domain	PurL1	Purine biosynthesis		3VIU
+COG0047	F	Phosphoribosylformylglycinamidine (FGAM) synthase, glutamine amidotransferase domain	PurL2	Purine biosynthesis		1T3T
+COG0048	J	Ribosomal protein S12	RpsL	Ribosome 30S subunit		4V4H
+COG0049	J	Ribosomal protein S7	RpsG	Ribosome 30S subunit		4V4H
+COG0050	J	Translation elongation factor EF-Tu, a GTPase	TufA	Translation factors		1EFU
+COG0051	J	Ribosomal protein S10	RpsJ	Ribosome 30S subunit		4V4H
+COG0052	J	Ribosomal protein S2	RpsB	Ribosome 30S subunit		4V4H
+COG0053	P	Divalent metal cation (Fe/Co/Zn/Cd) efflux pump	FieF			2QFI
+COG0054	H	6,7-dimethyl-8-ribityllumazine synthase (Riboflavin synthase beta chain)	RibE	Riboflavin/FAD biosynthesis		1C2Y
+COG0055	C	FoF1-type ATP synthase, beta subunit	AtpD	FoF1-type ATP synthase		3OAA
+COG0056	C	FoF1-type ATP synthase, alpha subunit	AtpA	FoF1-type ATP synthase		3OAA
+COG0057	G	Glyceraldehyde-3-phosphate dehydrogenase/erythrose-4-phosphate dehydrogenase	GapA	Glycolysis		3ZDF
+COG0058	G	Glucan phosphorylase	GlgP			1A8I
+COG0059	EH	Ketol-acid reductoisomerase	IlvC	Isoleucine, leucine, valine biosynthesis		1NP3
+COG0060	J	Isoleucyl-tRNA synthetase	IleS	Aminoacyl-tRNA synthetases		1FFY
+COG0061	H	NAD kinase	NadK			1SUW
+COG0062	F	NAD(P)H-hydrate repair enzyme Nnr, NAD(P)H-hydrate epimerase domain	Nnr1			3RRB
+COG0063	F	NAD(P)H-hydrate repair enzyme Nnr, NAD(P)H-hydrate dehydratase domain	Nnr2			1KYH
+COG0065	E	Homoaconitase/3-isopropylmalate dehydratase large subunit	LeuC	Isoleucine, leucine, valine biosynthesis		4KP1
+COG0066	E	3-isopropylmalate dehydratase small subunit	LeuD	Isoleucine, leucine, valine biosynthesis		3Q3W
+COG0067	E	Glutamate synthase domain 1	GltB1	Glutamine biosynthesis		1EA0
+COG0069	E	Glutamate synthase domain 2	GltB2	Glutamine biosynthesis		1EA0
+COG0070	E	Glutamate synthase domain 3	GltB3	Glutamine biosynthesis		1EA0
+COG0071	O	Small heat shock protein IbpA, HSP20 family	IbpA			1GME
+COG0072	J	Phenylalanyl-tRNA synthetase beta subunit	PheT	Aminoacyl-tRNA synthetases		3L4G
+COG0073	J	tRNA-binding EMAP/Myf domain	EMAP			1MKH
+COG0074	C	Succinyl-CoA synthetase, alpha subunit	SucD	TCA cycle		1CQI
+COG0075	EF	Archaeal aspartate aminotransferase or a related aminotransferase, includes purine catabolism protein PucG	PucG	Serine biosynthesis		3NNK
+COG0076	E	Glutamate or tyrosine decarboxylase or a related PLP-dependent protein	GadA	Pantothenate/CoA biosynthesis		1XEY
+COG0077	E	Prephenate dehydratase	PheA2	Aromatic amino acid biosynthesis		1PHZ
+COG0078	E	Ornithine carbamoyltransferase	ArgF	Arginine biosynthesis		1A1S
+COG0079	E	Histidinol-phosphate/aromatic aminotransferase or cobyric acid decarboxylase	HisC	Cobalamine/B12 biosynthesis		4R2N
+COG0080	J	Ribosomal protein L11	RplK	Ribosome 50S subunit		2E34
+COG0081	J	Ribosomal protein L1	RplA	Ribosome 50S subunit		3J65
+COG0082	E	Chorismate synthase	AroC	Aromatic amino acid biosynthesis		1Q1L
+COG0083	E	Homoserine kinase	ThrB	Threonine biosynthesis		1FWK
+COG0084	N	3'->5' ssDNA/RNA exonuclease TatD	TatD		10747959;25114049	1J6O
+COG0085	K	DNA-directed RNA polymerase, beta subunit/140 kD subunit	RpoB	RNA polymerase		5UAJ
+COG0086	K	DNA-directed RNA polymerase, beta' subunit/160 kD subunit	RpoC	RNA polymerase		1NT9
+COG0087	J	Ribosomal protein L3	RplC	Ribosome 50S subunit		1VS6
+COG0088	J	Ribosomal protein L4	RplD	Ribosome 50S subunit		1VS6
+COG0089	J	Ribosomal protein L23	RplW	Ribosome 50S subunit		1VS6
+COG0090	J	Ribosomal protein L2	RplB	Ribosome 50S subunit		1VS6
+COG0091	J	Ribosomal protein L22	RplV	Ribosome 50S subunit		1VS6
+COG0092	J	Ribosomal protein S3	RpsC	Ribosome 30S subunit		1VS6
+COG0093	J	Ribosomal protein L14	RplN	Ribosome 50S subunit		4V4H
+COG0094	J	Ribosomal protein L5	RplE	Ribosome 50S subunit		1VS6
+COG0095	H	Lipoate-protein ligase A	LplA	Lipoate biosynthesis		4TVW
+COG0096	J	Ribosomal protein S8	RpsH	Ribosome 30S subunit		4V4H
+COG0097	J	Ribosomal protein L6P/L9E	RplF	Ribosome 50S subunit		1VS6
+COG0098	J	Ribosomal protein S5	RpsE	Ribosome 30S subunit		4V4H
+COG0099	J	Ribosomal protein S13	RpsM	Ribosome 30S subunit		4V4H
+COG0100	J	Ribosomal protein S11	RpsK	Ribosome 30S subunit		4V4H
+COG0101	J	tRNA U38,U39,U40 pseudouridine synthase TruA	TruA	tRNA modification		1DJ0
+COG0102	J	Ribosomal protein L13	RplM	Ribosome 50S subunit		1VS6
+COG0103	J	Ribosomal protein S9	RpsI	Ribosome 30S subunit		4V4H
+COG0104	F	Adenylosuccinate synthase	PurA	Purine biosynthesis		1ADE
+COG0105	F	Nucleoside diphosphate kinase	Ndk	Pyrimidine biosynthesis		1B4S
+COG0106	E	Phosphoribosylformimino-5-aminoimidazole carboxamide ribonucleotide (ProFAR) isomerase	HisA	Histidine biosynthesis		4U28
+COG0107	E	Imidazole glycerol phosphate synthase subunit HisF	HisF	Histidine biosynthesis		1OX4
+COG0108	H	3,4-dihydroxy-2-butanone 4-phosphate synthase	RibB	Riboflavin/FAD biosynthesis		1G57
+COG0109	HI	Polyprenyltransferase (heme O synthase)	CyoE			
+COG0110	R	Acetyltransferase, isoleucine patch superfamily	WbbJ			
+COG0111	H	Phosphoglycerate dehydrogenase or related dehydrogenase	SerA	Serine biosynthesis		3OET
+COG0112	E	Glycine/serine hydroxymethyltransferase	GlyA	Serine biosynthesis		1BJ4
+COG0113	H	Delta-aminolevulinic acid dehydratase, porphobilinogen synthase	HemB	Heme biosynthesis		1I8J
+COG0114	C	Fumarate hydratase class II	FumC	TCA cycle		1KQ7
+COG0115	EH	Branched-chain amino acid aminotransferase/4-amino-4-deoxychorismate lyase	IlvE	Isoleucine, leucine, valine biosynthesis		1A3G
+COG0116	J	23S rRNA G2445 N2-methylase RlmL	RlmL	23S rRNA modification	22362734	3V97
+COG0117	H	Riboflavin biosynthesis protein RibD, pyrimidine deaminase domain	RibD1	Riboflavin/FAD biosynthesis		2O7P
+COG0118	E	Imidazoleglycerol phosphate synthase glutamine amidotransferase subunit HisH	HisH	Histidine biosynthesis		1OX4
+COG0119	E	Isopropylmalate/homocitrate/citramalate synthases	LeuA	Isoleucine, leucine, valine biosynthesis		4JN6
+COG0120	G	Ribose 5-phosphate isomerase	RpiA	Pentose phosphate pathway		1KS2
+COG0121	R	Predicted glutamine amidotransferase YafJ	YafJ			1TE5
+COG0122	L	3-methyladenine DNA glycosylase/8-oxoguanine DNA glycosylase	AlkA			1DIZ
+COG0123	Q	Acetoin utilization deacetylase AcuC or a related deacetylase	AcuC			1C3P
+COG0124	J	Histidyl-tRNA synthetase	HisS	Aminoacyl-tRNA synthetases		1KMM
+COG0125	F	Thymidylate kinase	Tmk	Thymidylate biosynthesis		3LV8
+COG0126	G	3-phosphoglycerate kinase	Pgk	Glycolysis		13PK
+COG0127	F	Inosine/xanthosine triphosphate pyrophosphatase, all-alpha NTP-PPase family	RdgB			1B78
+COG0128	E	5-enolpyruvylshikimate-3-phosphate synthase	AroA	Aromatic amino acid biosynthesis		4N3P
+COG0129	EG	Dihydroxyacid dehydratase/phosphogluconate dehydratase	IlvD	Isoleucine, leucine, valine biosynthesis		2GP4
+COG0130	J	tRNA U55 pseudouridine synthase TruB, may also work on U342 of tmRNA	TruB	tRNA modification		1K8W
+COG0131	E	Imidazoleglycerol phosphate dehydratase HisB	HisB2	Histidine biosynthesis		1RHY
+COG0132	H	Dethiobiotin synthetase	BioD	Biotin biosynthesis		1DTS
+COG0133	E	Tryptophan synthase beta chain	TrpB	Aromatic amino acid biosynthesis		2DH5
+COG0134	E	Indole-3-glycerol phosphate synthase	TrpC	Aromatic amino acid biosynthesis		6BMA
+COG0135	E	Phosphoribosylanthranilate isomerase	TrpF	Aromatic amino acid biosynthesis		1DL3
+COG0136	E	Aspartate-semialdehyde dehydrogenase	Asd	Lysine biosynthesis		1BRM
+COG0137	E	Argininosuccinate synthase	ArgG	Arginine biosynthesis		1J1Z
+COG0138	F	AICAR transformylase/IMP cyclohydrolase PurH	PurH	Purine biosynthesis		1G8M
+COG0139	E	Phosphoribosyl-AMP cyclohydrolase	HisI1	Histidine biosynthesis		1ZPS
+COG0140	E	Phosphoribosyl-ATP pyrophosphohydrolase	HisI2	Histidine biosynthesis		6J22
+COG0141	E	Histidinol dehydrogenase	HisD	Histidine biosynthesis		1K75
+COG0142	H	Geranylgeranyl pyrophosphate synthase	IspA	Isoprenoid biosynthesis		2AZJ
+COG0143	J	Methionyl-tRNA synthetase	MetG	Aminoacyl-tRNA synthetases		1A8H
+COG0144	J	16S rRNA C967 or C1407 C5-methylase, RsmB/RsmF family	RsmB	16S rRNA modification		2FRX
+COG0147	EH	Anthranilate/para-aminobenzoate synthases component I	TrpE	Aromatic amino acid biosynthesis		1I1Q
+COG0148	G	Enolase	Eno	Glycolysis		1E9I
+COG0149	G	Triosephosphate isomerase	TpiA	Glycolysis		1HG3
+COG0150	F	Phosphoribosylaminoimidazole (AIR) synthetase	PurM	Purine biosynthesis		1CLI
+COG0151	F	Phosphoribosylamine-glycine ligase	PurD	Purine biosynthesis		1GSO
+COG0152	F	Phosphoribosylaminoimidazole-succinocarboxamide synthase	PurC	Purine biosynthesis		1A48
+COG0153	G	Galactokinase	GalK			1PIE
+COG0155	P	Sulfite reductase, beta subunit (hemoprotein)	CysI	Cysteine biosynthesis		1AOP
+COG0156	H	7-keto-8-aminopelargonate synthetase or related enzyme	BioF	Biotin biosynthesis		1BS0
+COG0157	H	Nicotinate-nucleotide pyrophosphorylase	NadC	NAD biosynthesis		1O4U
+COG0158	G	Fructose-1,6-bisphosphatase	Fbp	Gluconeogenesis		1BK4
+COG0159	E	Tryptophan synthase alpha chain	TrpA	Aromatic amino acid biosynthesis		6HUL
+COG0160	E	Acetylornithine aminotransferase/4-aminobutyrate aminotransferase	ArgD	Arginine biosynthesis		1SF2
+COG0161	H	Adenosylmethionine-8-amino-7-oxononanoate aminotransferase	BioA	Biotin biosynthesis		1MLY
+COG0162	J	Tyrosyl-tRNA synthetase	TyrS	Aminoacyl-tRNA synthetases		4OUD
+COG0163	H	Flavin prenyltransferase UbiX	UbiX	Ubiquinone biosynthesis	28754323;26083743	1SBZ
+COG0164	L	Ribonuclease HII	RnhB			1EKE
+COG0165	E	Argininosuccinate lyase	ArgH	Arginine biosynthesis		1AOS
+COG0166	G	Glucose-6-phosphate isomerase	Pgi	Glycolysis		1B0Z
+COG0167	F	Dihydroorotate dehydrogenase	PyrD	Pyrimidine biosynthesis		1GT8
+COG0168	P	Trk-type K+ transport system, membrane component	TrkG			3PJZ
+COG0169	E	Shikimate 5-dehydrogenase	AroE	Aromatic amino acid biosynthesis		1NPD
+COG0171	H	NH3-dependent NAD+ synthetase	NadE	NAD biosynthesis		3HMQ
+COG0172	J	Seryl-tRNA synthetase	SerS	Aminoacyl-tRNA synthetases		1SER
+COG0173	J	Aspartyl-tRNA synthetase	AspS	Aminoacyl-tRNA synthetases		1C0A
+COG0174	E	Glutamine synthetase	GlnA	Glutamine biosynthesis		1F1H
+COG0175	EH	3'-phosphoadenosine 5'-phosphosulfate sulfotransferase (PAPS reductase)/FAD synthetase or related enzyme	CysD	Cysteine biosynthesis		1ZUN
+COG0176	G	Transaldolase/fructose-6-phosphate aldolase	TalA	Pentose phosphate pathway		1F05
+COG0177	L	Endonuclease III	Nth			4UOB
+COG0178	L	Excinuclease UvrABC ATPase subunit	UvrA			2R6F
+COG0179	Q	2-keto-4-pentenoate hydratase/2-oxohepta-3-ene-1,7-dioic acid hydratase (catechol pathway)	YcgM			1GTT
+COG0180	J	Tryptophanyl-tRNA synthetase	TrpS	Aminoacyl-tRNA synthetases		3N9I
+COG0181	H	Porphobilinogen deaminase	HemC	Heme biosynthesis		1AH5
+COG0183	I	Acetyl-CoA acetyltransferase	PaaJ	Fatty acid biosynthesis		1AFW
+COG0184	J	Ribosomal protein S15P/S13E	RpsO	Ribosome 30S subunit		4V4H
+COG0185	J	Ribosomal protein S19	RpsS	Ribosome 30S subunit		4V4H
+COG0186	J	Ribosomal protein S17	RpsQ	Ribosome 30S subunit		4V4H
+COG0187	L	DNA gyrase/topoisomerase IV, subunit B	GyrB			1EI1
+COG0188	L	DNA gyrase/topoisomerase IV, subunit A	GyrA			1SUU
+COG0189	EHJQ	Glutathione synthase, LysX or RimK-type ligase, ATP-grasp superfamily	LysX	Lysine biosynthesis		1GLV
+COG0190	H	5,10-methylene-tetrahydrofolate dehydrogenase/Methenyl tetrahydrofolate cyclohydrolase	FolD			1A4I
+COG0191	G	Fructose/tagatose bisphosphate aldolase	Fba	Glycolysis		1B57
+COG0192	H	S-adenosylmethionine synthetase	MetK	Methionine biosynthesis		1FUG
+COG0193	J	Peptidyl-tRNA hydrolase	Pth	Translation factors	11835511	1RYB
+COG0194	F	Guanylate kinase	Gmk			1EX6
+COG0195	K	Transcription antitermination factor NusA, contains S1 and KH domains	NusA			1HH2
+COG0196	H	FAD synthase	RibF	Riboflavin/FAD biosynthesis		1MRZ
+COG0197	J	Ribosomal protein L16/L10AE	RplP	Ribosome 50S subunit		1WKI
+COG0198	J	Ribosomal protein L24	RplX	Ribosome 50S subunit		1VS6
+COG0199	J	Ribosomal protein S14	RpsN	Ribosome 30S subunit		4V4H
+COG0200	J	Ribosomal protein L15	RplO	Ribosome 50S subunit		1VS6
+COG0201	U	Preprotein translocase subunit SecY	SecY			1RH5
+COG0202	K	DNA-directed RNA polymerase, alpha subunit/40 kD subunit	RpoA	RNA polymerase		4KN7
+COG0203	J	Ribosomal protein L17	RplQ	Ribosome 50S subunit		1GD8
+COG0204	I	1-acyl-sn-glycerol-3-phosphate acyltransferase	PlsC	Phospholipid biosynthesis		1IUQ
+COG0205	G	6-phosphofructokinase	PfkA	Glycolysis		1KZH
+COG0206	D	Cell division GTPase FtsZ	FtsZ			1FSZ
+COG0207	F	Thymidylate synthase	ThyA	Thymidylate biosynthesis		1AN5
+COG0208	F	Ribonucleotide reductase beta subunit, ferritin-like domain	NrdB	Pyrimidine salvage		1AV8
+COG0209	F	Ribonucleotide reductase alpha subunit	NrdA	Pyrimidine salvage		1R1R
+COG0210	L	Superfamily I DNA or RNA helicase	UvrD			6PPR
+COG0211	J	Ribosomal protein L27	RpmA	Ribosome 50S subunit		1VS6
+COG0212	H	5-formyltetrahydrofolate cyclo-ligase	FAU1			1SBQ
+COG0213	F	Thymidine phosphorylase	DeoA	Pyrimidine salvage		1AZY
+COG0215	J	Cysteinyl-tRNA synthetase	CysS	Aminoacyl-tRNA synthetases		1LI5
+COG0216	J	Protein chain release factor RF1	PrfA	Translation factors		1RQ0
+COG0217	KJ	Transcriptional and/or translational regulatory protein YebC/TACO1	TACO1			1KON
+COG0218	D	GTP-binding protein EngB required for normal cell division	EngB			5UCV
+COG0219	J	tRNA(Leu) C34 or U34 (ribose-2'-O)-methylase TrmL, contains SPOUT domain	TrmL	tRNA modification		4JAK
+COG0220	J	tRNA G46 N7-methylase TrmB	TrmB	tRNA modification	19373903;16600901	1YZH
+COG0221	C	Inorganic pyrophosphatase	Ppa			117E
+COG0222	J	Ribosomal protein L7/L12	RplL	Ribosome 50S subunit		1CTF
+COG0223	J	Methionyl-tRNA formyltransferase	Fmt			1FMT
+COG0224	C	FoF1-type ATP synthase, gamma subunit	AtpG	FoF1-type ATP synthase	15326535	3OAA
+COG0225	O	Peptide methionine sulfoxide reductase MsrA	MsrA			1FF3
+COG0226	P	ABC-type phosphate transport system, periplasmic component	PstS			2Q9T
+COG0227	J	Ribosomal protein L28	RpmB	Ribosome 50S subunit		2JZ6
+COG0228	J	Ribosomal protein S16	RpsP	Ribosome 30S subunit		4V4H
+COG0229	O	Peptide methionine sulfoxide reductase MsrB	MsrB			1L1D
+COG0230	J	Ribosomal protein L34	RpmH	Ribosome 50S subunit		6SPB
+COG0231	J	Translation elongation factor P (EF-P)/translation initiation factor 5A (eIF-5A)	Efp	Translation factors		1UEB
+COG0232	F	dGTP triphosphohydrolase	Dgt			6OI7
+COG0233	J	Ribosome recycling factor	Frr			1DD5
+COG0234	O	Co-chaperonin GroES (HSP10)	GroES			
+COG0235	EG	5-methylthioribulose/5-deoxyribulose/Fuculose 1-phosphate aldolase (methionine salvage, sugar degradation)	AraD	Urea cycle	31950558	1FUA
+COG0236	I	Acyl carrier protein	AcpP	Fatty acid biosynthesis		1ACP
+COG0237	H	Dephospho-CoA kinase	CoaE	Pantothenate/CoA biosynthesis		1JJV
+COG0238	J	Ribosomal protein S18	RpsR	Ribosome 30S subunit		4V4H
+COG0239	DP	Fluoride ion exporter CrcB/FEX, affects chromosome condensation	CrcB			5A40
+COG0240	C	Glycerol-3-phosphate dehydrogenase	GpsA	Isoprenoid biosynthesis		1EVY
+COG0241	E	Histidinol phosphatase/D-glycero-mannoheptose bisphosphatephosphatase, HAD superfamily	HisB1/GmhB	Histidine biosynthesis	20050615;20050614	2GMW
+COG0242	J	Peptide deformylase	Def			1BS4
+COG0243	C	Anaerobic selenocysteine-containing dehydrogenase	BisC			1EU1
+COG0244	J	Ribosomal protein L10	RplJ	Ribosome 50S subunit		5IT8
+COG0245	I	2C-methyl-D-erythritol 2,4-cyclodiphosphate synthase	IspF	Isoprenoid biosynthesis		1GX1
+COG0246	G	Mannitol-1-phosphate/altronate dehydrogenases	MtlD			1LJ8
+COG0247	C	Fe-S cluster-containing oxidoreductase, includes glycolate oxidase subunit GlcF	GlpC			
+COG0248	FT	Exopolyphosphatase/pppGpp-phosphohydrolase	GppA			1T6C
+COG0249	L	DNA mismatch repair ATPase MutS	MutS			1E3M
+COG0250	K	Transcription termination/antitermination protein NusG	NusG		19500594	3EWG
+COG0251	V	Enamine deaminase RidA, house cleaning of reactive enamine intermediates, YjgF/YER057c/UK114 family	RidA	Pyrimidine degradation	22094463;32205462	1J7H
+COG0252	JE	L-asparaginase/archaeal Glu-tRNAGln amidotransferase subunit D	AnsA			1ZQ1
+COG0253	E	Diaminopimelate epimerase	DapF	Lysine biosynthesis		1BWZ
+COG0254	J	Ribosomal protein L31	RpmE	Ribosome 50S subunit		1VS6
+COG0255	J	Ribosomal protein L29	RpmC	Ribosome 50S subunit		1VS6
+COG0256	J	Ribosomal protein L18	RplR	Ribosome 50S subunit		1VS6
+COG0257	J	Ribosomal protein L36	RpmJ	Ribosome 50S subunit	21627333	1DFE
+COG0258	L	5'-3' exonuclease Xni/ExoIX (flap endonuclease)	ExoIX		19000038;23821668	3ZDA
+COG0259	H	Pyridoxine/pyridoxamine 5'-phosphate oxidase	PdxH	Pyridoxal phosphate biosynthesis		1CI0
+COG0260	E	Leucyl aminopeptidase	PepB		19553197;23825549	3H8E
+COG0261	J	Ribosomal protein L21	RplU	Ribosome 50S subunit		1VS6
+COG0262	H	Dihydrofolate reductase	FolA	Folate biosynthesis		1DDR
+COG0263	E	Glutamate 5-kinase	ProB	Proline biosynthesis		2W21
+COG0264	J	Translation elongation factor EF-Ts	Tsf	Translation factors		1EFU
+COG0265	O	Periplasmic serine protease, S1-C subfamily, contain C-terminal PDZ domain	DegQ		29686141	2HGA
+COG0266	L	Formamidopyrimidine-DNA glycosylase	Nei			1EE8
+COG0267	J	Ribosomal protein L33	RpmG	Ribosome 50S subunit		1VS6
+COG0268	J	Ribosomal protein S20	RpsT	Ribosome 30S subunit		4V4H
+COG0271	KT	DNA-binding global transcriptional regulator BolA, affects cell shape, cell division and biofilm formation	BolA		19111750;2569159	2DHM
+COG0272	L	NAD-dependent DNA ligase	Lig			5TT5
+COG0274	F	Deoxyribose-phosphate aldolase	DeoC			1J2W
+COG0275	J	16S rRNA C1402 N4-methylase RsmH	RmsH	16S rRNA modification		1M6Y
+COG0276	H	Protoheme ferro-lyase (ferrochelatase)	HemH	Heme biosynthesis		1AK1
+COG0277	C	FAD/FMN-containing lactate dehydrogenase/glycolate oxidase	GlcD			1AHU
+COG0278	O	Glutaredoxin-related protein	GrxD			1YKA
+COG0279	G	Phosphoheptose isomerase	GmhA			1G76
+COG0280	C	Phosphotransacetylase (includes Pta, EutD and phosphobutyryltransferase)	Pta		28754323	1QZT
+COG0281	C	Malic enzyme	SfcA	Urea cycle		1DO8
+COG0282	C	Acetate kinase	AckA			3SK3
+COG0283	F	Cytidylate kinase	Cmk		19111750;25691594;28928205	3R20
+COG0284	F	Orotidine-5'-phosphate decarboxylase	PyrF	Pyrimidine biosynthesis		1DBT
+COG0285	H	Folylpolyglutamate synthase/Dihydropteroate synthase	FolC	Folate biosynthesis		1W78
+COG0286	V	Type I restriction-modification system, DNA methylase subunit	HsdM		26872910	2AR0
+COG0287	E	Prephenate dehydrogenase	TyrA	Aromatic amino acid biosynthesis		2F1K
+COG0288	P	Carbonic anhydrase	CynT		22081392	1EKJ
+COG0289	E	4-hydroxy-tetrahydrodipicolinate reductase	DapB	Lysine biosynthesis	29684280	1ARZ
+COG0291	J	Ribosomal protein L35	RpmI	Ribosome 50S subunit	28373563	1VS6
+COG0292	J	Ribosomal protein L20	RplT	Ribosome 50S subunit	30270044	1VS6
+COG0293	J	23S rRNA U2552 (ribose-2'-O)-methylase RlmE/FtsJ	RlmE	23S rRNA modification	10769117	1EIZ
+COG0294	H	Dihydropteroate synthase	FolP	Folate biosynthesis		1AD1
+COG0295	F	Cytidine deaminase	Cdd	Pyrimidine salvage		1AF2
+COG0296	G	1,4-alpha-glucan branching enzyme	GlgB		25871919	4LPC
+COG0297	G	Glycogen synthase	GlgA			1RZU
+COG0299	F	Folate-dependent phosphoribosylglycinamide formyltransferase PurN	PurN	Purine biosynthesis	25013077	1C2T
+COG0300	R	Short-chain dehydrogenase	YqjQ			
+COG0301	HJ	Adenylyl- and sulfurtransferase ThiI (thiamine and tRNA 4-thiouridine biosynthesis)	ThiI	Thiamine biosynthesis	22773787	1VBK
+COG0302	H	GTP cyclohydrolase I	FolE	Folate biosynthesis	19767425;30692671	1A8R
+COG0303	H	Molybdopterin Mo-transferase (molybdopterin biosynthesis)	MoeA	Molybdopterin biosynthesis	18801996;32239579	2NQU
+COG0304	IQ	3-oxoacyl-(acyl-carrier-protein) synthase	FabB	Fatty acid biosynthesis	21652641	2UV8
+COG0305	L	Replicative DNA helicase	DnaB			1B79
+COG0306	P	Phosphate/sulfate permease	PitA		31358606	
+COG0307	H	Riboflavin synthase alpha chain	RibC	Riboflavin/FAD biosynthesis		1I8D
+COG0308	E	Aminopeptidase N, contains DUF3458 domain	PepN		24123841	6ATK
+COG0312	R	Zn-dependent protease PmbA/TldA or its inactivated homolog	TldD		12029038	3TV9
+COG0313	J	16S rRNA C1402 (ribose-2'-O) methylase RsmI	RsmI	16S rRNA modification	24078611	3KWP
+COG0314	H	Molybdopterin synthase catalytic subunit MoaE	MoaE	Molybdopterin biosynthesis	32239579	1FM0
+COG0315	H	Molybdenum cofactor biosynthesis enzyme MoaC	MoaC	Molybdopterin biosynthesis	32239579	1EKR
+COG0316	O	Fe-S cluster assembly iron-binding protein IscA	IscA			1R94
+COG0317	TK	(p)ppGpp synthase/hydrolase, HD superfamily	SpoT			1TDJ
+COG0318	I	O-succinylbenzoic acid-CoA ligase MenE or related acyl-CoA synthetase (AMP-forming)	MenE/FadK	Menaquinone biosynthesis	25151136;27455459	5EY9
+COG0319	J	ssRNA-specific RNase YbeY, 16S rRNA maturation enzyme	YbeY	16S rRNA modification	17407324;23543739	1XM5
+COG0320	H	Lipoate synthase	LipA	Lipoate biosynthesis	27941785	4U0O
+COG0321	H	Lipoate-protein ligase B	LipB	Lipoate biosynthesis	19798051	2QHT
+COG0322	L	Excinuclease UvrABC, nuclease subunit	UvrC		24513124	2NRT
+COG0323	L	DNA mismatch repair ATPase MutL	MutL			1B62
+COG0324	J	tRNA A37 N6-isopentenylltransferase MiaA	MiaA	tRNA modification		2ZM5
+COG0325	H	Pyridoxal 5'-phosphate homeostasis protein YggS, UPF0001 family	YggS		26872910	3SY1
+COG0326	O	Molecular chaperone, HSP90 family	HtpG		30150682	1Y4S
+COG0327	H	Putative GTP cyclohydrolase 1 type 2, NIF3 family	NIF3	Folate biosynthesis	24435797;26385509	3SY1
+COG0328	L	Ribonuclease HI	RnhA			1LAW
+COG0329	EM	4-hydroxy-tetrahydrodipicolinate synthase/N-acetylneuraminate lyase	DapA	Lysine biosynthesis	27574185	2R91
+COG0330	O	Regulator of protease activity HflC, stomatin/prohibitin superfamily	HflC			
+COG0331	I	Malonyl CoA-acyl carrier protein transacylase	FabD	Fatty acid biosynthesis		1YXC
+COG0332	I	3-oxoacyl-[acyl-carrier-protein] synthase III	FabH	Fatty acid biosynthesis		1UB7
+COG0333	J	Ribosomal protein L32	RpmF	Ribosome 50S subunit	17114934	1VS6
+COG0335	J	Ribosomal protein L19	RplS	Ribosome 50S subunit	27941785	1VS6
+COG0336	J	tRNA G37 N-methylase TrmD	TrmD	tRNA modification		1P9P
+COG0337	E	3-dehydroquinate synthetase	AroB	Aromatic amino acid biosynthesis		3ZOK
+COG0338	L	DNA-adenine methylase	Dam			4GOL
+COG0339	O	Zn-dependent oligopeptidase, M3 family	Dcp		25239919;31422053	5L43
+COG0340	H	Biotin-(acetyl-CoA carboxylase) ligase	BirA2	Biotin biosynthesis	32188788	1BIA
+COG0341	U	Preprotein translocase subunit SecF	SecF		28830929	2FYH
+COG0342	U	Preprotein translocase subunit SecD	SecD		26100040	3AQP
+COG0343	J	Queuine/archaeosine tRNA-ribosyltransferase	Tgt	tRNA modification	15805528	1XW8
+COG0344	I	Phospholipid biosynthesis protein PlsY, probable glycerol-3-phosphate acyltransferase	PlsY		29684280	5XJ5
+COG0345	E	Pyrroline-5-carboxylate reductase	ProC	Proline biosynthesis	22125496;26507882	3GT0
+COG0346	Q	Catechol 2,3-dioxygenase or related enzyme, vicinal oxygen chelate (VOC) family	GloA		11830595	3R4Q
+COG0347	TE	Nitrogen regulatory protein PII	GlnK		24610711	2GW8
+COG0348	C	Polyferredoxin NapH	NapH		27322068	
+COG0349	J	Ribonuclease D	Rnd		18821773	5C0Y
+COG0350	L	DNA repair enzyme Ada (O6-methylguanine-DNA--protein-cysteine methyltransferase)	AdaB		29061663	6RLA
+COG0351	H	Hydroxymethylpyrimidine/phosphomethylpyrimidine kinase	ThiD	Thiamine biosynthesis	17351295	1Y9X
+COG0352	H	Thiamine monophosphate synthase	ThiE	Thiamine biosynthesis	19060138	1G4T
+COG0353	L	Recombinational DNA repair protein RecR	RecR		26337406	2JGR
+COG0354	O	Folate-binding protein YgfZ, synthesis and repair of Fe-S clusters	YgfZ		27941785;22081392	1NRK
+COG0355	C	FoF1-type ATP synthase, epsilon subunit	AtpC	FoF1-type ATP synthase	29149348;30304218	3OAA
+COG0356	C	FoF1-type ATP synthase, membrane subunit a	AtpB	FoF1-type ATP synthase	22931285	
+COG0357	J	16S rRNA G527 N7-methylase RsmG (former glucose-inhibited division protein B)	RsmG	16S rRNA modification	15375115;22031445	1XDZ
+COG0358	L	DNA primase (bacterial type)	DnaG		28128549	3B39
+COG0359	J	Ribosomal protein L9	RplI	Ribosome 50S subunit	27112601	1VS6
+COG0360	J	Ribosomal protein S6	RpsF	Ribosome 30S subunit		4V4H
+COG0361	J	Translation initiation factor IF-1	InfA	Translation factors		5FIM
+COG0362	G	6-phosphogluconate dehydrogenase	Gnd	Pentose phosphate pathway	25329577	2ZYA
+COG0363	G	6-phosphogluconolactonase/Glucosamine-6-phosphate isomerase/deaminase	NagB	Pentose phosphate pathway	24163345	2RI0
+COG0364	G	Glucose-6-phosphate 1-dehydrogenase	Zwf	Pentose phosphate pathway	18950999	5B7W
+COG0365	I	Acyl-coenzyme A synthetase/AMP-(fatty) acid ligase	Acs		14638756	4B2O
+COG0366	G	Glycosidase/amylase (phosphorylase)	AmyA		29684280	2P67
+COG0367	E	Asparagine synthetase B (glutamine-hydrolyzing)	AsnB	Asparagine biosynthesis	25951518	2ETD
+COG0368	H	Cobalamin synthase CobS (adenosylcobinamide-GDP ribazoletransferase)	CobS	Cobalamine/B12 biosynthesis	31481610	
+COG0369	FP	Flavoprotein (flavin reductase) subunit CysJ of sulfite and N-hydroxylaminopurine reductases	CysJ	Cysteine biosynthesis	20118259	1YKG
+COG0370	P	Fe2+ transporter FeoB	FeoB		32095817	3TAH
+COG0371	C	Glycerol dehydrogenase or related enzyme, iron-containing ADH family	GldA	Isoprenoid biosynthesis	20688982	3S99
+COG0372	C	Citrate synthase	GltA	TCA cycle	25211225	3TQG
+COG0373	H	Glutamyl-tRNA reductase	HemA	Heme biosynthesis		2XOE
+COG0376	P	Catalase (peroxidase I)	KatG		31337720	5SX1
+COG0379	H	Quinolinate synthase	NadA	NAD biosynthesis	24498065	4HHE
+COG0381	M	UDP-N-acetylglucosamine 2-epimerase	WecB		26641313;30389844	1F6D
+COG0382	H	4-hydroxybenzoate polyprenyltransferase	UbiA	Ubiquinone biosynthesis	28830929	4OD4
+COG0384	R	Predicted epimerase YddE/YHI9, PhzF superfamily	YHI9		24914732	1SDJ
+COG0386	VI	Thioredoxin/glutathione peroxidase BtuE, reduces lipid peroxides	BtuE		22931285	2P5Q
+COG0388	C	Omega-amidase YafV/Nit2, hydrolyzes alpha-ketoglutaramate	Nit2		28373563	
+COG0389	L	Nucleotidyltransferase/DNA polymerase DinP involved in DNA repair	DinP		16544291	4R8U
+COG0390	P	ABC-type iron transport system FetAB, permease component	FetB		24038693	
+COG0391	GH	Archaeal 2-phospho-L-lactate transferase/Bacterial gluconeogenesis factor, CofD/UPF0052 family	CofD		11888293;18252724	1ZX8
+COG0393	S	Uncharacterized pentameric protein YbjQ, UPF0145 family	YbjQ		23935051	1VR4
+COG0394	T	Protein-tyrosine-phosphatase	Wzb		26641313	4D74
+COG0397	O	Protein adenylyltransferase (AMPylase) SelO/YdiU (selenoprotein O)	SelO		30270044	6EAC
+COG0398	S	Uncharacterized membrane protein YdjX, related to fungal oxalate transporter, TVP38/TMEM64 family	TVP38		20889782	
+COG0399	M	dTDP-4-amino-4,6-dideoxygalactose transaminase	WecE		15271350	4PIW
+COG0401	C	Membrane potential modulator PMP3/YqaE, plasma membrane proteolipid 3 (PMP3)/Esi3/RCI2/UPF0057 family	YqaE		32307863	
+COG0402	FR	Cytosine/adenosine deaminase or related metal-dependent hydrolase	SsnA	Pyrimidine salvage		3O7U
+COG0403	E	Glycine cleavage system protein P (pyridoxal-binding), N-terminal domain	GcvP1	Glycine cleavage		4LGL
+COG0404	E	Glycine cleavage system protein T (aminomethyltransferase)	GcvT	Glycine cleavage	25433025;25505271	2GAH
+COG0405	E	Gamma-glutamyltranspeptidase	Ggt		16618936	2Z8I
+COG0406	G	Broad specificity phosphatase PhoE	PhoE			1EBB
+COG0407	H	Uroporphyrinogen-III decarboxylase HemE	HemE	Heme biosynthesis		2DG5
+COG0408	H	Coproporphyrinogen-III oxidase HemH, oxygen-dependent	HemF	Heme biosynthesis		3E8J
+COG0410	E	ABC-type branched-chain amino acid transport system, ATPase component LivF	LivF		26527648;32250026	1JI0
+COG0411	E	ABC-type branched-chain amino acid transport system, ATPase component LivG	LivG		29514851	1G9X
+COG0412	Q	Dienelactone hydrolase	DLH			4ZV9
+COG0413	H	Ketopantoate hydroxymethyltransferase	PanB	Pantothenate/CoA biosynthesis		3VAV
+COG0414	H	Panthothenate synthetase	PanC	Pantothenate/CoA biosynthesis	17968677	1DIN
+COG0415	L	Deoxyribodipyrimidine photolyase	PhrB			1TEZ
+COG0416	I	Acyl-ACP:phosphate acyltransferase (fatty acid/phospholipid biosynthesis)	PlsX		18992246	2GK3
+COG0417	L	DNA polymerase B elongation subunit	PolB			6P1H
+COG0418	F	Dihydroorotase	PyrC	Pyrimidine biosynthesis		2Y3D
+COG0419	L	DNA repair exonuclease SbcCD ATPase subunit	SbcC			3QKR
+COG0420	L	DNA repair exonuclease SbcCD nuclease subunit	SbcD			6S85
+COG0422	H	4-amino-2-methyl-5-hydroxymethylpyrimidine (HMP) synthase ThiC	ThiC	Thiamine biosynthesis	15326535	3EPN
+COG0424	Q	7-methyl-GTP pyrophosphatase and related NTP pyrophosphatases, Maf/HAM1 superfamily	Maf		24210219	2P5X
+COG0425	JHO	Sulfur carrier protein TusA (tRNA thiolation, molybdenum cofactor biosynthesis)	TusA		23894086	1DCJ
+COG0429	R	Predicted hydrolase of the alpha/beta-hydrolase fold	YheT			
+COG0431	C	NAD(P)H-dependent FMN reductase	SsuE			6DQI
+COG0432	H	Thiamin phosphate synthase YjbQ, UPF0047 family	YjbQ			1VE0
+COG0435	C	Glutathionyl-hydroquinone reductase	ECM4			6GCA
+COG0436	E	Aspartate/methionine/tyrosine aminotransferase	AspB	Isoleucine, leucine, valine biosynthesis		2O0R
+COG0437	C	Fe-S-cluster-containing dehydrogenase component (DMSO reductase)	HybA			2VPW
+COG0438	M	Glycosyltransferase involved in cell wall bisynthesis	RfaB			2IV7
+COG0439	I	Biotin carboxylase	AccC	Fatty acid biosynthesis		1BNC
+COG0440	E	Acetolactate synthase, small subunit	IlvH	Isoleucine, leucine, valine biosynthesis		2F1F
+COG0441	J	Threonyl-tRNA synthetase	ThrS	Aminoacyl-tRNA synthetases		1NYQ
+COG0442	J	Prolyl-tRNA synthetase	ProS	Aminoacyl-tRNA synthetases		5XIF
+COG0443	O	Molecular chaperone DnaK (HSP70)	DnaK			3I33
+COG0444	EP	ABC-type dipeptide/oligopeptide/nickel transport system, ATPase component	DppD			4FWI
+COG0445	J	tRNA U34 5-carboxymethylaminomethyl modifying enzyme MnmG/GidA	MnmG	tRNA modification		2ZXH
+COG0446	I	NADPH-dependent 2,4-dienoyl-CoA reductase, sulfur reductase, or a related oxidoreductase	FadH2			1VRQ
+COG0447	H	1,4-Dihydroxy-2-naphthoyl-CoA synthase	MenB	Menaquinone biosynthesis		4ELS
+COG0448	G	Glucose-1-phosphate adenylyltransferase (ADP-glucose pyrophosphorylase)	GlgC		27545622	5MNI
+COG0449	M	Glucosamine 6-phosphate synthetase, contains amidotransferase and phosphosugar isomerase domains	GlmS			2J6H
+COG0450	V	Alkyl hydroperoxide reductase subunit AhpC (peroxiredoxin)	AhpC			2RII
+COG0451	M	Nucleoside-diphosphate-sugar epimerase	WcaG			2X4G
+COG0452	H	Phosphopantothenoylcysteine synthetase/decarboxylase CoaBC	CoaBC	Pantothenate/CoA biosynthesis		3QJG
+COG0455	DN	MinD-like ATPase FlhG/YlxH, activator of the FlhF-type GTPase	FlhG			1G3Q
+COG0456	J	Ribosomal protein S18 acetylase RimI and related acetyltransferases	RimI			1GHE
+COG0458	EF	Carbamoylphosphate synthase large subunit	CarB	Arginine biosynthesis		1C30
+COG0459	O	Chaperonin GroEL (HSP60 family)	GroEL			1AON
+COG0460	E	Homoserine dehydrogenase	ThrA	Methionine biosynthesis	29124164	5AVO
+COG0461	F	Orotate phosphoribosyltransferase	PyrE	Pyrimidine biosynthesis		4WML
+COG0462	F	Phosphoribosylpyrophosphate synthetase	PrsA	Histidine biosynthesis, Purine biosynthesis		1DKR
+COG0463	M	Glycosyltransferase involved in cell wall bisynthesis	WcaA			5MLZ
+COG0465	O	ATP-dependent Zn proteases	HflB			1LV7
+COG0466	O	ATP-dependent Lon protease, bacterial type	Lon			6ON2
+COG0468	L	RecA/RadA recombinase	RecA			1B22
+COG0469	G	Pyruvate kinase	PykF	Glycolysis		6QXL
+COG0470	L	DNA polymerase III, delta prime subunit	HolB			1A5T
+COG0471	G	Di- and tricarboxylate antiporter	CitT			4F35
+COG0472	M	UDP-N-acetylmuramyl pentapeptide phosphotransferase/UDP-N-acetylglucosamine-1-phosphate transferase	Rfe	Mureine biosynthesis		4J72
+COG0473	CE	Isocitrate/isopropylmalate dehydrogenase	LeuB	TCA cycle		1GC9
+COG0475	P	Kef-type K+ transport system, membrane component KefB	KefB			4BWZ
+COG0476	H	Molybdopterin or thiamine biosynthesis adenylyltransferase	ThiF	Molybdopterin biosynthesis	32239579	1ZUD
+COG0478	T	RIO-like serine/threonine protein kinase fused to N-terminal HTH domain	RIO2			1TQI
+COG0479	C	Succinate dehydrogenase/fumarate reductase, Fe-S protein subunit	SdhB/FrdB	TCA cycle		6LUM
+COG0480	J	Translation elongation factor EF-G, a GTPase	FusA	Translation factors		1DAR
+COG0481	J	Translation elongation factor EF-4, membrane-bound GTPase	LepA			3DEG
+COG0482	J	tRNA U34 2-thiouridine synthase MnmA/TrmU, contains the PP-loop ATPase domain	MnmA	tRNA modification	25825430	2HMA
+COG0483	G	Archaeal fructose-1,6-bisphosphatase or related enzyme, inositol monophosphatase family	SuhB	Gluconeogenesis		1AWB
+COG0484	O	DnaJ-class molecular chaperone with C-terminal Zn finger domain	DnaJ			1BQ0
+COG0486	J	tRNA U34 5-carboxymethylaminomethyl modifying GTPase MnmE/TrmE	MnmE	tRNA modification		
+COG0488	R	ATPase components of ABC transporters with duplicated ATPase domains	Uup			5ZXD
+COG0489	D	Fe-S cluster carrier ATPase, Mrp/ApbC/NBP35 family	Mrp		18616280;19114487;31709520	2PH1
+COG0491	R	Glyoxylase or a related metal-dependent hydrolase, beta-lactamase superfamily II	GloB		25670698	1QH3
+COG0492	O	Thioredoxin reductase	TrxB			3FBS
+COG0493	ER	NADPH-dependent glutamate synthase beta chain or related oxidoreductase	GltD	Glutamine biosynthesis		1H7X
+COG0494	V	8-oxo-dGTP pyrophosphatase MutT and related house-cleaning NTP pyrophosphohydrolases, NUDIX family	MutT			4V14
+COG0495	J	Leucyl-tRNA synthetase	LeuS	Aminoacyl-tRNA synthetases		6LPF
+COG0496	L	Broad specificity polyphosphatase and 5'/3'-nucleotidase SurE	SurE			2V4N
+COG0497	L	DNA repair ATPase RecN	RecN			4AD8
+COG0498	E	Threonine synthase	ThrC	Threonine biosynthesis		1VB3
+COG0501	O	Zn-dependent protease with chaperone function	HtpX			2YPT
+COG0502	H	Biotin synthase or related enzyme	BioB	Biotin biosynthesis		1R30
+COG0503	F	Adenine/guanine phosphoribosyltransferase or related PRPP-binding protein	Apt	Purine salvage		1QB7
+COG0504	F	CTP synthase (UTP-ammonia lyase)	PyrG	Pyrimidine biosynthesis		1S1M
+COG0505	EF	Carbamoylphosphate synthase small subunit	CarA	Arginine biosynthesis		1C30
+COG0506	E	Proline dehydrogenase	PutA	Proline degradation		5KF6
+COG0507	L	ATPase/5’-3’ helicase helicase subunit RecD of the DNA repair enzyme RecBCD (exonuclease V)	RecD		29901759;30601118	1W36
+COG0508	C	Pyruvate/2-oxoglutarate dehydrogenase complex, dihydrolipoamide acyltransferase (E2) component	AceF	Pyruvate oxidation		1B5S
+COG0509	E	Glycine cleavage system protein H (lipoate-binding)	GcvH	Glycine cleavage		1DXM
+COG0510	H	Thiamine kinase or a related kinase	CotS			3DXQ
+COG0511	I	Biotin carboxyl carrier protein	AccB	Fatty acid biosynthesis		1A6X
+COG0512	EH	Anthranilate/para-aminobenzoate synthase component II (glutamine amidotransferase)	PabA	Aromatic amino acid biosynthesis		1I1Q
+COG0513	L	Superfamily II DNA and RNA helicase	SrmB			3RRM
+COG0514	L	Superfamily II DNA helicase RecQ	RecQ			1OYW
+COG0515	T	Serine/threonine protein kinase	SPS1			6G4J
+COG0516	F	IMP dehydrogenase/GMP reductase	GuaB	Purine biosynthesis		1B3O
+COG0517	T	CBS domain	CBS			1B3O
+COG0518	F	GMP synthase, glutamine amidotransferase domain	GuaA1	Purine biosynthesis		4WIM
+COG0519	F	GMP synthase, PP-ATPase domain/subunit	GuaA2	Purine biosynthesis		4WIM
+COG0520	E	Selenocysteine lyase/Cysteine desulfurase	CsdA			4LW2
+COG0521	H	Molybdopterin biosynthesis enzyme MoaB/MogA	MoaB	Molybdopterin biosynthesis	32239579	1DI6
+COG0522	J	Ribosomal protein S4 or related protein	RpsD	Ribosome 30S subunit		4V4H
+COG0523	R	Zinc metallochaperone YeiR/ZagA and related GTPases, G3E family	YejR		19822009;31132310	1NIJ
+COG0524	G	Sugar or nucleoside kinase, ribokinase family	RbsK	Glycolysis		2QCV
+COG0525	J	Valyl-tRNA synthetase	ValS	Aminoacyl-tRNA synthetases		1GAX
+COG0526	O	Thiol-disulfide isomerase or thioredoxin	TrxA			1XFL
+COG0527	E	Aspartate kinase	MetL1	Lysine biosynthesis		2CDQ
+COG0528	F	Uridylate kinase	PyrH	Pyrimidine biosynthesis		2BND
+COG0529	P	Adenylylsulfate kinase or related kinase	CysC	Cysteine biosynthesis		2GKS
+COG0530	P	Ca2+/Na+ antiporter	ECM27			3V5S
+COG0531	E	Serine transporter YbeC, amino acid:H+ symporter family	PotE			3LRB
+COG0532	J	Translation initiation factor IF-2, a GTPase	InfB	Translation factors		5ME0
+COG0533	J	tRNA A37 threonylcarbamoyltransferase TsaD	TsaD	tRNA modification	23072323;21285948;32385138	3ENO
+COG0534	V	Na+-driven multidrug efflux pump, DinF/NorM/MATE family	NorM		29915058	3VVN
+COG0535	DH	Radical SAM superfamily maturase, SkfB/NifB/PqqE family	SkfB		23282011	6Q2P
+COG0536	DL	GTPase involved in cell partioning and DNA repair	Obg			1LNZ
+COG0537	FR	Purine nucleoside phosphoramidase/Ap4A hydrolase, histidine triade (HIT) family	HinT		20934431	1AV5
+COG0539	J	Ribosomal protein S1	RpsA	Ribosome 30S subunit		4NNH
+COG0540	F	Aspartate carbamoyltransferase, catalytic subunit	PyrB	Pyrimidine biosynthesis		1NBE
+COG0541	U	Signal recognition particle GTPase	Ffh			2V3C
+COG0542	O	ATP-dependent Clp protease, ATP-binding subunit ClpA	ClpA			1KSF
+COG0543	HC	NAD(P)H-flavin reductase	Mcr1			3A1F
+COG0544	O	FKBP-type peptidyl-prolyl cis-trans isomerase (trigger factor)	Tig			5OWI
+COG0545	O	FKBP-type peptidyl-prolyl cis-trans isomerase	FkpA			1A7X
+COG0546	C	Phosphoglycolate phosphatase, HAD superfamily	Gph			2NYV
+COG0547	E	Anthranilate phosphoribosyltransferase, glycosyltransferase domain	TrpD	Aromatic amino acid biosynthesis		1KGZ
+COG0548	E	N-acetylglutamate kinase	ArgB	Arginine biosynthesis		3S6G
+COG0550	L	DNA topoisomerase IA	TopA			1CY0
+COG0551	L	DNA topoisomerase I, ssDNA-binding Zn-finger and Zn-ribbon domains	YrdD			1YUA
+COG0552	U	Signal recognition particle GTPase FtsY	FtsY			4AK9
+COG0553	KL	Superfamily II DNA or RNA helicase, SNF2 family	HepA			6UXV
+COG0554	C	Glycerol kinase	GlpK			2ZF5
+COG0556	L	Excinuclease UvrABC helicase subunit UvrB	UvrB			1C4O
+COG0557	K	Exoribonuclease R	VacB			6H25
+COG0558	I	Phosphatidylglycerophosphate synthase	PgsA	Phospholipid biosynthesis		4MND
+COG0559	E	Branched-chain amino acid ABC-type transport system, permease component	LivH			
+COG0560	E	Phosphoserine phosphatase	SerB	Serine biosynthesis		3N28
+COG0561	HR	Hydroxymethylpyrimidine pyrophosphatase and other HAD family phosphatases	Cof			1YMQ
+COG0563	F	Adenylate kinase or related kinase	Adk	Pyrimidine biosynthesis		1AK2
+COG0564	J	Pseudouridine synthase RluA, 23S rRNA- or tRNA-specific	RluA	23S rRNA modification		2I82
+COG0565	J	tRNA C32,U32 (ribose-2'-O)-methylase TrmJ or a related methyltransferase	TrmJ	tRNA modification		3ONP
+COG0566	J	tRNA G18 (ribose-2'-O)-methylase SpoU	SpoU	tRNA modification		1GZ0
+COG0567	C	2-oxoglutarate dehydrogenase complex, dehydrogenase (E1) component, and related enzymes	SucA	TCA cycle		2JGD
+COG0568	K	DNA-directed RNA polymerase, sigma subunit (sigma70/sigma32)	RpoD	RNA polymerase		1SIG
+COG0569	PT	Trk/Ktr K+ transport system regulatory component TrkA/KtrA/KtrC, RCK domain	TrkA		23815639;25957408;31868587;32095817	4XTT
+COG0571	K	dsRNA-specific ribonuclease	Rnc			1DI2
+COG0572	F	Uridine kinase	Udk	Pyrimidine salvage		5B3F
+COG0573	P	ABC-type phosphate transport system, permease component	PstC			
+COG0574	G	Phosphoenolpyruvate synthase/pyruvate phosphate dikinase	PpsA	Gluconeogenesis		5HV6
+COG0575	I	CDP-diglyceride synthetase	CdsA	Phospholipid biosynthesis		4Q2E
+COG0576	O	Molecular chaperone GrpE (heat shock protein HSP-70)	GrpE			1DKG
+COG0577	V	ABC-type antimicrobial peptide transport system, permease component	SalY			
+COG0578	C	Glycerol-3-phosphate dehydrogenase	GlpA	Isoprenoid biosynthesis		2RGH
+COG0579	G	L-2-hydroxyglutarate oxidase LhgO	LhgO			3DME
+COG0580	G	Glycerol uptake facilitator or related aquaporin (Major Intrinsic protein Family)	GlpF			1FQY
+COG0581	P	ABC-type phosphate transport system, permease component	PstA			
+COG0582	LX	Integrase/recombinase, includes phage integrase	FimB			
+COG0583	K	DNA-binding transcriptional regulator, LysR family	LysR			2FYI
+COG0584	I	Glycerophosphoryl diester phosphodiesterase	UgpQ			1O1Z
+COG0585	J	tRNA(Glu) U13 pseudouridine synthase TruD	TruD	tRNA modification		1SB7
+COG0586	M	Membrane integrity protein DedA, putative transporter, DedA/Tvp38 family	DedA		24312110;25917916	
+COG0587	L	DNA polymerase III, alpha subunit	DnaE			2HNH
+COG0589	T	Nucleotide-binding universal stress protein,  UspA family	UspA			1JMV
+COG0590	J	tRNA(Arg) A34 adenosine deaminase TadA	TadA	Pyrimidine salvagetRNA modification		2A8N
+COG0591	E	Na+/proline symporter	PutP			5NVA
+COG0592	L	DNA polymerase III sliding clamp (beta) subunit, PCNA homolog	DnaN			1JQJ
+COG0593	L	Chromosomal replication initiation ATPase DnaA	DnaA			1L8Q
+COG0594	J	RNase P protein component	RnpA			1A6F
+COG0596	HR	2-succinyl-6-hydroxy-2,4-cyclohexadiene-1-carboxylate synthase MenH and related esterases, alpha/beta hydrolase fold	MenH	Menaquinone biosynthesis		4MYS
+COG0597	MU	Lipoprotein signal peptidase	LspA			5DIR
+COG0598	P	Mg2+ and Co2+ transporter CorA	CorA			2BBH
+COG0599	R	Uncharacterized conserved protein YurZ, alkylhydroperoxidase/carboxymuconolactone decarboxylase family	YurZ			3BEY
+COG0600	P	ABC-type nitrate/sulfonate/bicarbonate transport system, permease component	TauC			
+COG0601	EP	ABC-type dipeptide/oligopeptide/nickel transport system, permease component	DppB			
+COG0602	H	Organic radical activating enzyme NrdG/QueE	QueE	tRNA modification	14660578;17384645	
+COG0603	J	7-cyano-7-deazaguanine synthase (queuosine biosynthesis)	QueC	tRNA modification	14660578;17384645	2PG3
+COG0604	CR	NADPH:quinone reductase or related Zn-dependent oxidoreductase	Qor			2VCY
+COG0605	P	Superoxide dismutase	SodA			1AP5
+COG0606	O	Predicted Mg-chelatase, contains ChlI-like and ATPase domains, YifB family	YifB			
+COG0607	P	Rhodanese-related sulfurtransferase	PspE	Urea cycle		1TQ1
+COG0608	L	ssDNA-specific exonuclease RecJ, DHH superfamily, may be involved in archaeal DNA replication intiation	RecJ			1IR6
+COG0609	P	ABC-type Fe3+-siderophore transport system, permease component	FepD			2NQ2
+COG0611	H	Thiamine monophosphate kinase	ThiL	Thiamine biosynthesis		5CC8
+COG0612	R	Predicted Zn-dependent peptidase, M16 family	PqqL			6OFS
+COG0613	F	5'-3' exoribonuclease TrpH/YciV (RNase AM), contains PHP domain	YciV		25871919	3E0F
+COG0614	P	ABC-type Fe3+-hydroxamate transport system, periplasmic component	FepB			1ESZ
+COG0616	O	Periplasmic serine protease, ClpP class	SppA			3BEZ
+COG0617	J	tRNA nucleotidyltransferase/poly(A) polymerase	PcnB	tRNA modification		3WFR
+COG0619	H	ECF-type transporter transmembrane protein EcfT	EcfT			4HZU
+COG0620	E	Methionine synthase II (cobalamin-independent)	MetE	Methionine biosynthesis		1T7L
+COG0621	J	tRNA A37 methylthiotransferase MiaB	MiaB	tRNA modification	17407324;20472640;20584901	4JC0
+COG0622	R	Predicted phosphodiesterase, calcineurin family	YfcE		17586769	1SU1
+COG0624	E	Acetylornithine deacetylase/Succinyl-diaminopimelate desuccinylase or related deacylase	ArgE	Arginine biosynthesis		1CG2
+COG0625	O	Glutathione S-transferase	GstA			1A0F
+COG0626	E	Cystathionine beta-lyase/cystathionine gamma-synthase	MetC	Methionine biosynthesis		1CL1
+COG0627	V	S-formylglutathione hydrolase FrmB	FrmB			1DQY
+COG0628	R	Predicted PurR-regulated permease PerM	PerM			
+COG0629	L	Single-stranded DNA-binding protein	Ssb			1EQQ
+COG0631	T	Serine/threonine protein phosphatase PrpC	PTC1			6IHL
+COG0632	L	Holliday junction resolvasome RuvABC DNA-binding subunit	RuvA			1BDX
+COG0633	C	Ferredoxin	Fdx			1KRH
+COG0634	F	Hypoxanthine-guanine phosphoribosyltransferase	HptA	Purine salvage		1G9S
+COG0635	H	Coproporphyrinogen-III oxidase HemN  (oxygen-independent) or related Fe-S oxidoreductase	HemN	Heme biosynthesis		1OLT
+COG0636	C	FoF1-type ATP synthase, membrane subunit c/Archaeal/vacuolar-type H+-ATPase, subunit K	AtpE	FoF1-type ATP synthase		1C17
+COG0637	G	Beta-phosphoglucomutase, HAD superfamily	YcjU		29684280	3E58
+COG0639	T	Diadenosine tetraphosphatase ApaH/serine/threonine protein phosphatase, PP2A family	ApaH			1AUI
+COG0640	K	DNA-binding transcriptional regulator, ArsR family	ArsR			3F6V
+COG0641	O	Sulfatase maturation enzyme AslB, radical SAM superfamily	AslB			4K37
+COG0642	T	Signal transduction histidine kinase	BaeS			1JOY
+COG0643	T	Chemotaxis protein histidine kinase CheA	CheA			1B3Q
+COG0644	C	Dehydrogenase (flavoprotein)	FixC			4OPU
+COG0645	R	Predicted kinase, contains AAA domain				2RHM
+COG0646	E	Methionine synthase I (cobalamin-dependent), methyltransferase domain	MetH1	Methionine biosynthesis		1LT7
+COG0648	L	Endonuclease IV	Nfo			2NQH
+COG0652	O	Peptidyl-prolyl cis-trans isomerase (rotamase) - cyclophilin family	PpiB			4DGD
+COG0653	U	Preprotein translocase subunit SecA (ATPase, RNA helicase)	SecA			2FSF
+COG0654	HC	2-polyprenyl-6-methoxyphenol hydroxylase and related FAD-dependent oxidoreductases	UbiH	Ubiquinone biosynthesis		1BF3
+COG0655	C	Multimeric flavodoxin WrbA, includes NAD(P)H:quinone oxidoreductase	WrbA			4DY4
+COG0657	I	Acetyl esterase/lipase	Aes			1EVQ
+COG0658	U	DNA uptake channel protein ComEC, N-terminal domain	ComEC			
+COG0659	P	Sulfate permease or related transporter, MFS superfamily	SUL1			3NY7
+COG0661	HT	Predicted protein kinase regulating ubiquinone biosynthesis, AarF/ABC1/UbiB family	AarF	Ubiquinone biosynthesis		4PED
+COG0662	G	Mannose-6-phosphate isomerase, cupin superfamily	ManC			1IPJ
+COG0663	R	Carbonic anhydrase or acetyltransferase, isoleucine patch superfamily	PaaY			6IVE
+COG0664	T	cAMP-binding domain of CRP or a regulatory subunit of cAMP-dependent protein kinases	Crp			1FT9
+COG0665	E	Glycine/D-amino acid oxidase (deaminating)	DadA			3AWI
+COG0666	T	Ankyrin repeat	ANKYR			6AUN
+COG0667	HR	Pyridoxal reductase PdxI or related oxidoreductase, aldo/keto reductase family	PdxI		32253339	1LQA
+COG0668	M	Small-conductance mechanosensitive channel	MscS			2OAU
+COG0669	H	Phosphopantetheine adenylyltransferase	CoaD	Pantothenate/CoA biosynthesis		3F3M
+COG0670	P	Integral membrane protein YbhL, putative Ca2+ regulator, Bax inhibitor (BI-1)/TMBIM family	YbhL		28064000	4PGR
+COG0671	I	Membrane-associated phospholipid phosphatase	PgpB	Phospholipid biosynthesis		1D2T
+COG0673	R	Predicted dehydrogenase	MviM			3UUW
+COG0676	G	D-hexose-6-phosphate mutarotase	YeaD			1JOV
+COG0678	O	Peroxiredoxin	AHP1			1H4O
+COG0679	R	Predicted permease, AEC (auxin efflux carrier) family	YfdV			
+COG0681	U	Signal peptidase I	LepB		1925027	1B12
+COG0682	M	Prolipoprotein diacylglyceryltransferase	Lgt			5AZB
+COG0683	E	ABC-type branched-chain amino acid transport system, periplasmic component	LivK			1USG
+COG0684	J	RNA degradosome component RraA (regulator of RNase E activity)	RraA		20471400	1J3L
+COG0685	E	5,10-methylenetetrahydrofolate reductase	MetF			1B5T
+COG0686	E	Alanine dehydrogenase (includes sporulation protein SpoVN)	Ald	Urea cycle		2EEZ
+COG0687	E	Spermidine/putrescine-binding periplasmic protein	PotD			1POT
+COG0688	I	Phosphatidylserine decarboxylase	Psd	Phospholipid biosynthesis		6L06
+COG0689	J	Ribonuclease PH	Rph			1UDO
+COG0690	U	Preprotein translocase subunit SecE	SecE		29684280	5MG3
+COG0691	O	tmRNA-binding protein	SmpB		26251518	1J1H
+COG0692	L	Uracil-DNA glycosylase	Ung		16237021	1AKZ
+COG0693	V	Protein/nucleotide deglycase, PfpI/YajL/DJ-1 family (repair of methylglyoxal-glycated proteins and nucleic acids)	YajL		19028889;28596309;26678554	5SY4
+COG0694	O	Fe-S cluster biogenesis protein NfuA, 4Fe-4S-binding domain	NifU			2Z51
+COG0695	O	Glutaredoxin	GrxC			1AAZ
+COG0696	G	Phosphoglycerate mutase (BPG-independent), AlkP superfamily	GpmI	Glycolysis		1EJJ
+COG0697	GER	Permease of the drug/metabolite transporter (DMT) superfamily	RhaT			5I20
+COG0698	G	Ribose 5-phosphate isomerase RpiB	RpiB	Pentose phosphate pathway		1NN4
+COG0700	S	Spore maturation protein SpmB (function unknown)	SpmB			
+COG0702	R	Uncharacterized conserved protein YbjT, contains NAD(P)-binding and DUF2867 domains	YbjT			5L3Z
+COG0703	E	Shikimate kinase	AroK	Aromatic amino acid biosynthesis		1E6C
+COG0704	P	Phosphate uptake regulator PhoU	PhoU			1T8B
+COG0705	O	Membrane-associated serine protease, rhomboid family	GlpG			2IC8
+COG0706	M	Membrane protein insertase Oxa1/YidC/SpoIIIJ	YidC			3WO6
+COG0707	M	UDP-N-acetylglucosamine:LPS N-acetylglucosamine transferase	MurG	Mureine biosynthesis		1F0K
+COG0708	L	Exonuclease III	XthA			1AKO
+COG0711	C	FoF1-type ATP synthase, membrane subunit b or b'	AtpF	FoF1-type ATP synthase		1B9U
+COG0712	C	FoF1-type ATP synthase, delta subunit	AtpH	FoF1-type ATP synthase		1ABV
+COG0714	R	MoxR-like ATPase	MoxR	Cobalamine/B12 biosynthesis		2R44
+COG0715	P	ABC-type nitrate/sulfonate/bicarbonate transport system, periplasmic component	TauA			2X26
+COG0716	C	Flavodoxin	FldA	Heme biosynthesis		1AG9
+COG0718	K	DNA-binding nucleoid-associated protein YbaB/EfbC	YbaB		19594923;22544270	1J8B
+COG0720	H	6-pyruvoyl-tetrahydropterin synthase	QueD	tRNA modification	14660578;17384645	1B66
+COG0722	E	3-deoxy-D-arabino-heptulosonate 7-phosphate (DAHP) synthase	AroG1	Aromatic amino acid biosynthesis		6U8J
+COG0723	C	Rieske Fe-S protein	QcrA/PetC		27663073	5CXM
+COG0724	J	RNA recognition motif (RRM) domain	RRM			1HL6
+COG0725	P	ABC-type molybdate transport system, periplasmic Mo-binding protein ModA	ModA	Molybdopterin biosynthesis		1AMF
+COG0726	GM	Peptidoglycan/xylan/chitin deacetylase, PgdA/NodB/CDA1 family	CDA1			1NY1
+COG0728	M	Lipid II flippase MurJ/MviN (peptidoglycan biosynthesis)	MurJ		25013077	5T77
+COG0729	M	Outer membrane translocation and assembly module TamA	TamA			4BZA
+COG0730	P	Sulfite exporter TauE/SafE/YfcA and related permeases, UPF0721 family	TauE		21183667;22797525	
+COG0732	V	Restriction endonuclease S subunit	HsdS			1YDX
+COG0733	R	Na+-dependent transporter, SNF family	YocR			2A65
+COG0735	P	Fe2+ or Zn2+ uptake regulation protein Fur/Zur	Fur			1MZB
+COG0736	I	Phosphopantetheinyl transferase (holo-ACP synthase)	AcpS			1F7L
+COG0737	FV	2',3'-cyclic-nucleotide 2'-phosphodiesterase/5'- or 3'-nucleotidase, 5'-nucleotidase family	UshA			1HO5
+COG0739	M	Murein DD-endopeptidase MepM and murein hydrolase activator NlpD, contains LysM domain	NlpD			2GU1
+COG0740	O	ATP-dependent protease ClpP, protease subunit	ClpP			1TG6
+COG0741	M	Soluble lytic murein transglycosylase or regulatory protein s ( may contain LysM/invasin domain)	MltE			153L
+COG0742	J	16S rRNA G966 N2-methylase RsmD	RsmD	16S rRNA modification		2IFT
+COG0743	I	1-deoxy-D-xylulose 5-phosphate reductoisomerase	Dxr	Isoprenoid biosynthesis		1JVS
+COG0744	M	Penicillin-binding protein 1B/1F, peptidoglycan  transglycosylase/transpeptidase	MrcB			3FWL
+COG0745	TK	DNA-binding response regulator, OmpR family, contains REC and winged-helix (wHTH) domain	OmpR			1XHF
+COG0746	H	Molybdopterin-guanine dinucleotide biosynthesis protein A	MobA	Molybdopterin biosynthesis	32239579	1E5K
+COG0747	E	ABC-type transport system, periplasmic component	DdpA			3RQT
+COG0748	P	Putative heme iron utilization protein, contains PNPOx domain	HugZ			1VL7
+COG0749	L	DNA polymerase I, 3'-5' exonuclease and polymerase domains	PolA			1D8Y
+COG0750	OK	Membrane-associated protease RseP, regulator of RpoE activity	RseP			
+COG0751	J	Glycyl-tRNA synthetase, beta subunit	GlyS	Aminoacyl-tRNA synthetases		
+COG0752	J	Glycyl-tRNA synthetase, alpha subunit	GlyQ	Aminoacyl-tRNA synthetases		1J5W
+COG0753	P	Catalase	KatE			6RJR
+COG0754	E	Glutathionylspermidine synthase, CHAP domain	Gsp			2IO7
+COG0755	O	ABC-type transport system involved in cytochrome c biogenesis, permease component	CcmC			
+COG0757	E	3-dehydroquinate dehydratase	AroQ	Aromatic amino acid biosynthesis		1D0I
+COG0758	L	Predicted Rossmann fold nucleotide-binding protein DprA/Smf involved in DNA uptake	Smf			3MAJ
+COG0760	O	Peptidyl-prolyl isomerase, parvulin family	SurA			2ZR5
+COG0761	I	4-Hydroxy-3-methylbut-2-enyl diphosphate reductase IspH	IspH	Isoprenoid biosynthesis		3DNF
+COG0762	O	Cytochrome b6 maturation protein CCB3/Ycf19 and related maturases, YggT family	Ycf19			
+COG0763	M	Lipid A disaccharide synthetase	LpxB	Lipid A biosynthesis		5W8N
+COG0764	I	3-hydroxymyristoyl/3-hydroxydecanoyl-(acyl carrier protein) dehydratase	FabA	Fatty acid biosynthesis		1MKA
+COG0765	E	ABC-type amino acid transport system, permease component	HisM			4YMS
+COG0766	M	UDP-N-acetylglucosamine enolpyruvyl transferase	MurA	Mureine biosynthesis		1A2N
+COG0767	M	Permease subunit MlaE of the ABC-type intermembrane phospholipid transporter Mla	MlaE			6IC4
+COG0768	DM	Cell division protein FtsI, peptidoglycan transpeptidase (Penicillin-binding protein 2)	FtsI			6HZQ
+COG0769	M	UDP-N-acetylmuramyl tripeptide synthase	MurE	Mureine biosynthesis		1E8C
+COG0770	M	UDP-N-acetylmuramyl pentapeptide synthase	MurF	Mureine biosynthesis		4CVK
+COG0771	M	UDP-N-acetylmuramoylalanine-D-glutamate ligase	MurD	Mureine biosynthesis		1E0D
+COG0772	D	Peptodoglycan polymerase FtsW/RodA/SpoVE	FtsW		30692671	6BAR
+COG0773	M	UDP-N-acetylmuramate-alanine ligase MurC and related ligases, MurC/Mpl family	MurC	Mureine biosynthesis		
+COG0774	M	UDP-3-O-acyl-N-acetylglucosamine deacetylase	LpxC	Lipid A biosynthesis		1P42
+COG0775	FH	Nucleoside phosphorylase/nucleosidase, includes 5'-methylthioadenosine/S-adenosylhomocysteine nucleosidase MtnN and futalosine hydrolase MqnB	MtnN	Menaquinone biosynthesis	18801996	1T8R
+COG0776	L	Bacterial nucleoid DNA-binding protein IHF-alpha	HimA			1B8Z
+COG0777	I	Acetyl-CoA carboxylase beta subunit	AccD	Fatty acid biosynthesis		2F9I
+COG0778	C	Nitroreductase	NfnB	Pyrimidine degradation		1F5V
+COG0779	J	Ribosome maturation factor RimP	RimP			1IB8
+COG0780	J	NADPH-dependent 7-cyano-7-deazaguanine reductase QueF, C-terminal domain, T-fold superfamily	QueFC	tRNA modification	14660578;17384645	3BP1
+COG0781	K	Transcription antitermination protein NusB	NusB		21652641	1EY1
+COG0782	K	Transcription elongation factor, GreA/GreB family	GreA			1GRJ
+COG0783	PV	DNA-binding ferritin-like protein (oxidative damage protectant)	Dps			1DPS
+COG0784	T	CheY-like REC (receiver) domain, includes chemotaxis protein CheY  and sporulation regulator Spo0F	CheY			6QRJ
+COG0786	E	Na+/glutamate symporter	GltS			
+COG0787	M	Alanine racemase	Alr	Mureine biosynthesis		1BD0
+COG0788	F	Formyltetrahydrofolate hydrolase	PurU	Purine biosynthesis		3O1L
+COG0789	K	DNA-binding transcriptional regulator, MerR family	SoxR			2VZ4
+COG0790	R	TPR repeat	TPR			1KLX
+COG0791	M	Cell wall-associated hydrolase, NlpC_P60 family	NlpC			2EVR
+COG0792	L	Predicted endonuclease distantly related to archaeal Holliday junction resolvase, YraN/UPF0102 family	YraN			3FOV
+COG0793	O	C-terminal processing protease CtpA/Prc, contains a PDZ domain	CtpA			6IQU
+COG0794	GM	D-arabinose 5-phosphate isomerase GutQ	GutQ			5UQI
+COG0795	MN	Lipopolysaccharide export LptBFGC system, permease protein LptF	LptF			6S8H
+COG0796	M	Glutamate racemase	MurI	Mureine biosynthesis		1B73
+COG0797	M	Peptidoglycan lytic transglycosylase RlpA, contains C-terminal SPOR domain	RlpA		24806796	4AVR
+COG0798	P	Arsenite efflux pump ArsB, ACR3 family	ACR3			
+COG0799	J	Ribosomal silencing factor RsfS, regulates association of 30S and 50S subunits	RsfS			6SJ6
+COG0800	G	2-keto-3-deoxy-6-phosphogluconate aldolase	Eda	Entner-Doudoroff pathway		2V81
+COG0801	H	7,8-dihydro-6-hydroxymethylpterin pyrophosphokinase (folate biosynthesis)	FolK	Folate biosynthesis		1CBK
+COG0802	J	tRNA A37 threonylcarbamoyladenosine biosynthesis protein TsaE	TsaE	tRNA modification		1FL9
+COG0803	P	ABC-type Zn uptake system ZnuABC, Zn-binding component ZnuA	ZnuA			1K0F
+COG0805	U	Twin-arginine protein secretion pathway component TatC	TatC			4B4A
+COG0806	J	Ribosomal 30S subunit maturation factor RimM, required for 16S rRNA processing	RimM	16S rRNA modification		2QGG
+COG0807	H	GTP cyclohydrolase II	RibA	Riboflavin/FAD biosynthesis		2BZ0
+COG0809	J	S-adenosylmethionine:tRNA-ribosyltransferase-isomerase (queuine synthetase)	QueA	tRNA modification		1VKY
+COG0810	M	Periplasmic protein TonB, links inner and outer membranes	TonB			1IHR
+COG0811	U	Biopolymer transport protein ExbB/TolQ	TolQ			5SV0
+COG0812	M	UDP-N-acetylenolpyruvoylglucosamine reductase	MurB	Mureine biosynthesis		2MBR
+COG0813	F	Purine-nucleoside phosphorylase	DeoD	Purine salvage		1A69
+COG0814	E	Amino acid permease	SdaC			
+COG0815	M	Apolipoprotein N-acyltransferase	Lnt			6NWR
+COG0816	JLK	YqgF/RuvX protein, pre-16S rRNA maturation RNase/Holliday junction resolvase/anti-termination factor	YqgF		25545592;26817626	1IV0
+COG0817	L	Holliday junction resolvasome RuvABC endonuclease subunit RuvC	RuvC			1HJR
+COG0818	I	Diacylglycerol kinase	DgkA			2KDC
+COG0819	H	Aminopyrimidine aminohydrolase TenA (thiamine salvage pathway)	TenA		17618314	2QCX
+COG0820	J	Adenine C2-methylase RlmN of 23S rRNA A2503 and tRNA A37	RlmN	23S rRNA modification		3RFA
+COG0821	I	4-hydroxy-3-methylbut-2-en-1-yl diphosphate synthase IspG/GcpE	IspG	Isoprenoid biosynthesis		2Y0F
+COG0822	O	Fe-S cluster assembly scaffold protein IscU, NifU family	IscU			1Q48
+COG0823	U	Periplasmic component TolB of the Tol biopolymer transport system	TolB			1C5K
+COG0824	I	Acyl-CoA thioesterase FadM	FadM	Menaquinone biosynthesis		2FUJ
+COG0825	I	Acetyl-CoA carboxylase alpha subunit	AccA	Fatty acid biosynthesis		2F9I
+COG0826	J	23S rRNA C2501 and tRNA U34 5'-hydroxylation protein RlhA/YrrN/YrrO, U32 peptidase family	RlhA	23S rRNA modification	31253794;31358606	5D88
+COG0828	J	Ribosomal protein S21	RpsU	Ribosome 30S subunit		4V4H
+COG0834	ET	ABC-type amino acid transport/signal transduction system, periplasmic component/domain	HisJ			1GGG
+COG0835	T	Chemotaxis signal transduction protein CheW	CheW			2QDL
+COG0840	T	Methyl-accepting chemotaxis protein (MCP)	Tar			1QU7
+COG0841	V	Multidrug efflux pump subunit AcrB	AcrB			1IWG
+COG0842	V	ABC-type multidrug transport system, permease component	YadH			
+COG0843	C	Heme/copper-type cytochrome/quinol oxidase, subunit 1	CyoB			1AR1
+COG0845	MV	Multidrug efflux pump subunit AcrA (membrane-fusion protein)	AcrA			1T5E
+COG0846	O	NAD-dependent protein deacetylase, SIR2 family	SIR2			1M2N
+COG0847	L	DNA polymerase III, epsilon subunit or related 3'-5' exonuclease	DnaQ			1J53
+COG0848	U	Biopolymer transport protein ExbD	ExbD			2JWK
+COG0849	D	Cell division ATPase FtsA	FtsA			3WT0
+COG0850	D	Septum site-determining protein MinC	MinC			1HF2
+COG0851	D	Septum formation topological specificity factor MinE	MinE			1EV0
+COG0854	H	Pyridoxine 5'-phosphate synthase PdxJ	PdxJ	Pyridoxal phosphate biosynthesis		1HO1
+COG0855	P	Polyphosphate kinase	Ppk			1XDO
+COG0857	R	BioD-like N-terminal domain of phosphotransacetylase	PtaN			2IOJ
+COG0858	J	Ribosome-binding factor RbfA	RbfA			1JOS
+COG0859	M	ADP-heptose:LPS heptosyltransferase	RfaF			1PSW
+COG0860	M	N-acetylmuramoyl-L-alanine amidase	AmiC			1JWQ
+COG0861	P	Tellurite resistance membrane protein TerC	TerC			
+COG0863	L	DNA modification methylase	YhdJ			1BOO
+COG1003	E	Glycine cleavage system protein P (pyridoxal-binding), C-terminal domain	GcvP2	Glycine cleavage		4LGL
+COG1004	M	UDP-glucose 6-dehydrogenase	Ugd			1DLI
+COG1011	H	FMN and 5-amino-6-(5-phospho-D-ribitylamino)uracil phosphatase YigB, HAD superfamily (riboflavin biosynthesis)	YigB		24123841	4JB3
+COG1012	I	Acyl-CoA reductase or other NAD-dependent aldehyde dehydrogenase	AdhE	Proline degradation		1A4S
+COG1015	G	Phosphopentomutase	DeoB			3UN2
+COG1017	C	Hemoglobin-like flavoprotein	Hmp			3OZU
+COG1018	C	Flavodoxin/ferredoxin--NADP reductase	Fpr			3OZU
+COG1022	I	Long-chain acyl-CoA synthetase (AMP-forming)	FAA1			
+COG1024	I	Enoyl-CoA hydratase/carnithine racemase	CaiD	Fatty acid biosynthesis		1DCI
+COG1025	O	Secreted/periplasmic Zn-dependent peptidases, insulinase-like	Ptr			1Q2L
+COG1027	E	Aspartate ammonia-lyase	AspA			6WNG
+COG1028	I	NAD(P)-dependent dehydrogenase, short-chain alcohol dehydrogenase family	FabG	Fatty acid biosynthesis		6L1H
+COG1030	O	Membrane-bound serine protease NfeD, ClpP class	NfeD			2DEO
+COG1032	R	Radical SAM superfamily enzyme YgiQ, UPF0313 family	YgiQ			6FD2
+COG1033	R	Predicted exporter protein, RND superfamily	MMPL			5KHN
+COG1040	R	DNA utilization protein ComFC/GntX, contains phosphoribosyltransferase domain	ComFC		28618091	
+COG1041	J	tRNA G10 N-methylase Trm11	Trm11	tRNA modification		5E71
+COG1042	C	Acyl-CoA synthetase (NDP forming)	PatZN		26251518	4YAK
+COG1043	M	Acyl-[acyl carrier protein]--UDP-N-acetylglucosamine O-acyltransferase	LpxA	Lipid A biosynthesis		1J2Z
+COG1044	M	UDP-3-O-[3-hydroxymyristoyl] glucosamine N-acyltransferase	LpxD	Lipid A biosynthesis		6P83
+COG1045	E	Serine acetyltransferase	CysE	Cysteine biosynthesis		1T3D
+COG1047	O	Peptidyl-prolyl cis-trans isomerase, FKBP type	SlpA			2M2A
+COG1048	C	Aconitase A	AcnA	Lysine biosynthesisTCA cycle		1ACO
+COG1049	C	Aconitase B	AcnB	TCA cycle		1L5J
+COG1051	F	ADP-ribose pyrophosphatase YjhB, NUDIX family	YjhB			3GZ5
+COG1052	CHR	Lactate dehydrogenase or related 2-hydroxyacid dehydrogenase	LdhA	Pyridoxal phosphate biosynthesis		1DXY
+COG1053	C	Succinate dehydrogenase/fumarate reductase, flavoprotein subunit	SdhA	TCA cycle		1KF6
+COG1054	J	tRNA U34 5'-hydroxylase TrhO, rhodanese family	TrhO		31253794	4F67
+COG1055	P	Na+/H+ antiporter NhaD or related arsenite permease	ArsB			
+COG1057	H	Nicotinate-nucleotide adenylyltransferase NadD	NadD	NAD biosynthesis		1YUM
+COG1058	L	ADP-ribose pyrophosphatase domain of DNA damage- and competence-inducible protein CinA	CinA		25313401	4CT9
+COG1060	H	2-iminoacetate synthase ThiH/Menaquinone biosynthesis enzymes MqnC and MqnE	ThiH	Thiamine biosynthesis	18801996	4WCX
+COG1061	KL	Superfamily II DNA or RNA helicase	SSL2			6JDE
+COG1062	C	Zn-dependent alcohol/formaldehyde dehydrogenase	FrmA			1A71
+COG1063	ER	Threonine dehydrogenase or related Zn-dependent dehydrogenase	Tdh	Non-phosphorylated Entner-Doudoroff pathway		4A2C
+COG1066	L	DNA repair protein RadA/Sms, contains AAA+ ATPase domain	Sms		30877841	5LKM
+COG1067	O	Predicted ATP-dependent protease	LonB			3K1J
+COG1069	G	Ribulose kinase	AraB			3QDK
+COG1071	C	TPP-dependent pyruvate or acetoin dehydrogenase subunit alpha	AcoA	Pyruvate oxidation		1DTW
+COG1072	H	Panthothenate kinase	CoaA	Pantothenate/CoA biosynthesis		2GA8
+COG1073	T	Fermentation-respiration switch esterase FrsA, DUF1100 family	FrsA			
+COG1074	L	3’-5’ helicase subunit RecB of the DNA repair enzyme RecBCD (exonuclease V)	RecB		29901759;30601118	3U44
+COG1075	I	Triacylglycerol esterase/lipase EstA, alpha/beta hydrolase fold	EstA			1I6W
+COG1076	O	DnaJ domain-containing protein	DjlA		15489435;11106641	
+COG1077	DZ	Cell shape-determining ATPase MreB, actin-like superfamily	MreB			1JCE
+COG1080	G	Phosphoenolpyruvate-protein kinase (PTS system EI component in bacteria)	PtsA			1EZA
+COG1083	M	CMP-N-acetylneuraminic acid synthetase, NeuA/PseF family	NeuA			1EYR
+COG1085	G	Galactose-1-phosphate uridylyltransferase	GalT			1GUP
+COG1086	MO	NDP-sugar epimerase, includes UDP-GlcNAc-inverting 4,6-dehydratase FlaA1 and capsular polysaccharide biosynthesis protein EpsC	FlaA1			2GN4
+COG1087	M	UDP-glucose 4-epimerase	GalE			1A9Y
+COG1088	M	dTDP-D-glucose 4,6-dehydratase	RfbB			1G1A
+COG1090	R	NAD dependent epimerase/dehydratase family enzyme	YfcH			4B4O
+COG1091	M	dTDP-4-dehydrorhamnose reductase	RfbD			1KBZ
+COG1092	J	23S rRNA G2069 N7-methylase RlmK or C1962 C5-methylase RlmI	RlmK	23S rRNA modification		2B78
+COG1101	R	ABC-type uncharacterized transport system, ATPase component	PhnK			
+COG1104	E	Cysteine desulfurase/Cysteine sulfinate desulfinase IscS or related enzyme, NifS family	NifS		22773787;25825430	4IXO
+COG1105	G	1-phosphofructokinase or 6-phosphofructokinase II	FruK			2ABQ
+COG1108	P	ABC-type Mn2+/Zn2+ transport system, permease component	ZnuB			
+COG1109	G	Phosphomannomutase	ManB			6MNV
+COG1114	E	Branched-chain amino acid permease	BrnQ			
+COG1115	E	Na+/alanine symporter	AlsT			6CSE
+COG1116	P	ABC-type nitrate/sulfonate/bicarbonate transport system, ATPase component	TauB			
+COG1117	P	ABC-type phosphate transport system, ATPase component	PstB			
+COG1119	P	ABC-type molybdenum transport system, ATPase component ModF/photorepair protein PhrA	ModF			2IHY
+COG1120	PH	ABC-type cobalamin/Fe3+-siderophores transport system, ATPase component	FepC			2NQ2
+COG1121	P	ABC-type Mn2+/Zn2+ transport system, ATPase component	ZnuC			
+COG1122	PR	Energy-coupling factor transporter ATP-binding protein EcfA2	EcfA2			4HUQ
+COG1123	O	ABC-type glutathione transport system ATPase component, contains duplicated ATPase domain	GsiA			
+COG1126	E	ABC-type polar amino acid transport system, ATPase component	GlnQ			4YMS
+COG1127	M	ATPase subunit MlaF of the ABC-type intermembrane phospholipid transporter Mla	MlaF			6IC4
+COG1129	G	ABC-type sugar transport system, ATPase component	MglA			
+COG1131	V	ABC-type multidrug transport system, ATPase component	CcmA			5DO7
+COG1132	V	ABC-type multidrug transport system, ATPase and permease component	MdlB			2HYD
+COG1135	E	ABC-type methionine transport system, ATPase component	AbcC			6CVL
+COG1136	M	ABC-type lipoprotein export system, ATPase component	LolD			5GKO
+COG1137	M	ABC-type lipopolysaccharide export system, ATPase component	LptB		12029038	5L75
+COG1138	CO	Cytochrome c biogenesis protein CcmF	CcmF			
+COG1142	C	Fe-S-cluster-containing hydrogenase component 2	HycB			
+COG1143	C	Formate hydrogenlyase subunit 6/NADH:ubiquinone oxidoreductase 23 kD subunit (chain I)	NuoI	NADH dehydrogenase		1B0P
+COG1145	C	Ferredoxin	NapF			6FAH
+COG1148	C	Heterodisulfide reductase, subunit A (polyferredoxin)	HdrA			5ODC
+COG1149	R	MinD superfamily P-loop ATPase, contains an inserted ferredoxin domain				
+COG1150	C	Heterodisulfide reductase, subunit C	HdrC			5ODC
+COG1151	C	Hydroxylamine reductase (hybrid-cluster protein)	Hcp			1E1D
+COG1154	HI	Deoxyxylulose-5-phosphate synthase	Dxs	Pyridoxal phosphate biosynthesis		2O1S
+COG1157	NU	Flagellar biosynthesis/type III secretory pathway ATPase FliI	FliI			5B0O
+COG1158	K	Transcription termination factor Rho	Rho			1PVO
+COG1159	J	GTPase Era, involved in 16S rRNA processing	Era			1EGA
+COG1160	J	Double Era-like domain GTPase Der	Der			1MKY
+COG1161	J	Ribosome biogenesis GTPase RbgA	RbgA			6G14
+COG1162	J	Ribosome biogenesis GTPase RsgA	RsgA			1T9H
+COG1164	E	Oligoendopeptidase F	PepF			3CE2
+COG1165	H	2-succinyl-5-enolpyruvyl-6-hydroxy-3-cyclohexene-1-carboxylate synthase	MenD	Menaquinone biosynthesis		5Z2P
+COG1166	E	Arginine decarboxylase (spermidine biosynthesis)	SpeA			3N2O
+COG1167	KE	DNA-binding transcriptional regulator, MocR family, contains an aminotransferase domain	ARO8	Lysine biosynthesis		2R2N
+COG1169	HQ	Isochorismate synthase EntC	MenF	Menaquinone biosynthesis		5JXZ
+COG1171	E	Threonine deaminase	IlvA	Isoleucine, leucine, valine biosynthesis		3IAU
+COG1172	G	Ribose/xylose/arabinose/galactoside ABC-type transport system, permease component	AraH			
+COG1173	EP	ABC-type dipeptide/oligopeptide/nickel transport system, permease component	DppC			
+COG1175	G	ABC-type sugar transport system, permease component	UgpA			3FH6
+COG1176	E	ABC-type spermidine/putrescine transport system, permease component I	PotB			
+COG1177	E	ABC-type spermidine/putrescine transport system, permease component II	PotC			
+COG1178	P	ABC-type Fe3+ transport system, permease component	FbpB			
+COG1179	J	tRNA A37 threonylcarbamoyladenosine dehydratase	TcdA	tRNA modification	27913733	4D7A
+COG1180	O	Pyruvate-formate lyase-activating enzyme	PflA			3CAN
+COG1181	MR	D-alanine-D-alanine ligase or related ATP-grasp enzyme	DdlA	Mureine biosynthesis		1E4E
+COG1182	C	FMN-dependent NADH-azoreductase	AzoR			1TIK
+COG1185	J	Polyribonucleotide nucleotidyltransferase (polynucleotide phosphorylase)	Pnp			1E3P
+COG1186	J	Protein chain release factor PrfB	PrfB	Translation factors		1GQE
+COG1187	J	Pseudouridylate synthase RsuA, specific for 16S rRNA U516  and 23S rRNA U2605	RsuA	16S rRNA modification		1KSK
+COG1188	J	Ribosomal 50S subunit-recycling heat shock protein, contains S4 domain	HslR			3BBU
+COG1190	J	Lysyl-tRNA synthetase (class II)	LysU	Aminoacyl-tRNA synthetases		1BBU
+COG1191	K	DNA-directed RNA polymerase specialized sigma subunit	FliA	RNA polymerase		1RP3
+COG1192	DN	ParA-like ATPase involved in chromosome/plasmid partitioning or cellulose biosynthesis protein BcsQ	ParA			6NOO
+COG1194	L	Adenine-specific DNA glycosylase, acts on AG and A-oxoG pairs	MutY			1KG2
+COG1195	L	Recombinational DNA repair ATPase RecF	RecF			5Z67
+COG1196	D	Chromosome segregation ATPase Smc	Smc			5XG3
+COG1197	LK	Transcription-repair coupling factor (superfamily II helicase)	Mfd			2EYQ
+COG1198	L	Primosomal protein N' (replication factor Y) - superfamily II helicase	PriA			6DCR
+COG1199	L	Rad3-related DNA helicase DinG	DinG			5H8W
+COG1200	L	RecG-like helicase	RecG			1GM5
+COG1207	M	Bifunctional protein GlmU, N-acetylglucosamine-1-phosphate-uridyltransferase/glucosamine-1-phosphate-acetyltransferase	GlmU			3FWW
+COG1208	JM	NDP-sugar pyrophosphorylase, includes eIF-2Bgamma, eIF-2Bepsilon, and LPS biosynthesis protein s	GCD1			6JQ8
+COG1209	M	dTDP-glucose pyrophosphorylase	RmlA1			1FXO
+COG1210	M	UTP-glucose-1-phosphate uridylyltransferase	GalU			2E3D
+COG1211	I	2-C-methyl-D-erythritol 4-phosphate cytidylyltransferase	IspD	Isoprenoid biosynthesis		1H3M
+COG1212	M	CMP-2-keto-3-deoxyoctulosonic acid synthetase	KdsB	Lipid A biosynthesis		1VH1
+COG1214	J	tRNA A37 threonylcarbamoyladenosine modification protein TsaB	TsaB	tRNA modification		1OKJ
+COG1215	N	Glycosyltransferase, catalytic subunit of cellulose synthase and poly-beta-1,6-N-acetylglucosamine synthase	BcsA			4HG6
+COG1216	G	Glycosyltransferase, GT2 family	WcaE			2Z86
+COG1217	T	Predicted membrane GTPase TypA/BipA involved in stress response	TypA			5A9V
+COG1218	P	3'-Phosphoadenosine 5'-phosphosulfate (PAPS) 3'-phosphatase	CysQ			
+COG1219	O	ATP-dependent protease Clp, ATPase subunit ClpX	ClpX			3HTE
+COG1220	O	ATP-dependent protease HslVU (ClpYQ), ATPase subunit HslU	HslU			1DO0
+COG1225	O	Peroxiredoxin	Bcp			5IPH
+COG1226	P	Voltage-gated potassium channel Kch	Kch			3FWZ
+COG1227	C	Inorganic pyrophosphatase/exopolyphosphatase	PPX1			1I74
+COG1228	Q	Imidazolonepropionase or related amidohydrolase	HutI			3OOQ
+COG1230	P	Co/Zn/Cd efflux system component	CzcD			
+COG1236	J	RNA processing exonuclease, beta-lactamase fold, Cft2 family	YSH1			2DKF
+COG1238	S	Uncharacterized membrane protein YqaA, VTT domain	YgaA			
+COG1240	H	vWFA (von Willebrand factor type A) domain of Mg and Co chelatases	ChlD			
+COG1242	R	Radical SAM superfamily enzyme	YhcC			
+COG1246	E	N-acetylglutamate synthase or related acetyltransferase, GNAT family	ArgA	Arginine biosynthesis		2R98
+COG1247	E	L-amino acid N-acyltransferase MnaT	MnaT		27941785	3DR6
+COG1249	C	Dihydrolipoamide dehydrogenase (E3) component of pyruvate/2-oxoglutarate dehydrogenase complex or glutathione oxidoreductase	Lpd	Glycine cleavagePyruvate oxidation		6QKG
+COG1250	I	3-hydroxyacyl-CoA dehydrogenase	FadB	Fatty acid biosynthesis		5ZQZ
+COG1251	C	NAD(P)H-nitrite reductase, large subunit	NirB			
+COG1252	C	NADH dehydrogenase, FAD-containing subunit	Ndh			5NA4
+COG1253	R	Hemolysin-related protein, contains CBS domains, UPF0053 family	TlyC			2NQW
+COG1254	C	Acylphosphatase	AcyP			1APS
+COG1256	N	Flagellar hook-associated protein FlgK	FlgK			2D4Y
+COG1257	I	Hydroxymethylglutaryl-CoA reductase	HMG1	Isoprenoid biosynthesis		1DQ8
+COG1261	N	Flagellar basal body P-ring formation protein FlgA	FlgA			3VJP
+COG1263	G	Phosphotransferase system IIC components, glucose/maltose/N-acetylglucosamine-specific	PtsG1			
+COG1264	G	Phosphotransferase system IIB components	PtsG2			1IBA
+COG1267	I	Phosphatidylglycerophosphatase A	PgpA	Phospholipid biosynthesis		1RFZ
+COG1270	H	Cobalamin biosynthesis protein CobD/CbiB	CbiB	Cobalamine/B12 biosynthesis		
+COG1271	C	Cytochrome bd-type quinol oxidase, subunit 1	AppC			5DOQ
+COG1272	U	Predicted membrane channel-forming protein YqfA, hemolysin III family	YqfA			3WXV
+COG1275	V	Tellurite resistance protein TehA and related permeases	TehA			3M71
+COG1278	K	Cold shock protein, CspA family	CspC			1C9O
+COG1279	E	Arginine exporter protein ArgO	ArgO			
+COG1280	E	Threonine/homoserine/homoserine lactone efflux protein	RhtB			
+COG1281	O	Redox-regulated molecular chaperone, HSP33 family	HslO			1HW7
+COG1282	C	NAD/NADP transhydrogenase beta subunit	PntB			1D4O
+COG1283	P	Na+/phosphate symporter	NptA			
+COG1284	S	Uncharacterized membrane-anchored protein YitT, contains DUF161 and DUF2179 domains	YitT			3HLU
+COG1285	P	Magnesium uptake protein YhiD/SapB, involved in acid resistance	SapB		19798051	
+COG1286	FM	Colicin V production accessory protein CvpA, regulator of purF expression and biofilm formation	CvpA		27795353	
+COG1288	R	Predicted membrane transporter YfcC, affects glyoxylate shunt	YfcC		24513124	
+COG1289	S	Uncharacterized membrane protein YccC	YccC			
+COG1290	C	Cytochrome b subunit of the bc complex	QcrB/PetB			1VF5
+COG1291	N	Flagellar motor component MotA	MotA			
+COG1292	M	Choline-glycine betaine transporter	BetT			2WIT
+COG1294	C	Cytochrome bd-type quinol oxidase, subunit 2	AppB			6RKO
+COG1295	S	Uncharacterized membrane protein, BrkB/YihY/UPF0761 family (not an RNase)	BrkB			
+COG1296	E	Predicted branched-chain amino acid permease (azaleucine resistance)	AzlC			
+COG1298	N	Flagellar biosynthesis protein FlhA	FlhA			6AI0
+COG1299	G	Phosphotransferase system, fructose-specific IIC component	FrwC			
+COG1301	C	Na+/H+-dicarboxylate symporter	GltP			1XFH
+COG1304	CIR	FMN-dependent dehydrogenase, includes L-lactate dehydrogenase and type II isopentenyl diphosphate isomerase	LldD	Isoprenoid biosynthesis		6AI7
+COG1309	K	DNA-binding protein, AcrR family, includes nucleoid occlusion protein SlmA	AcrR			2QOP
+COG1312	G	D-mannonate dehydratase	UxuA			1TZ9
+COG1314	U	Protein translocase subunit SecG	SecG			2AKH
+COG1315	N	Flagellar assembly protein FapA, interacts with EIIAGlc	FapA		27218601	
+COG1317	NU	Flagellar biosynthesis/type III secretory pathway protein FliH	FliH			5B0O
+COG1322	L	DNA anti-recombination protein (rearrangement mutator) RmuC	RmuC			
+COG1327	K	Transcriptional regulator NrdR, contains Zn-ribbon and ATP-cone domains	NrdR			
+COG1328	F	Anaerobic ribonucleoside-triphosphate reductase	NrdD	Thymidylate biosynthesis		4COI
+COG1330	L	Scaffold subunit RecC of the DNA repair enzyme RecBCD (exonuclease V)	RecC		30601118	1W36
+COG1334	R	Uncharacterized conserved protein, FlaG/YvyC family	FlaG			2HC5
+COG1335	HR	Nicotinamidase-related amidase	PncA	Pyrimidine degradation		1ILW
+COG1338	N	Flagellar biosynthesis protein FliP	FliP			5H72
+COG1342	R	Predicted DNA-binding protein, UPF0251 family				
+COG1344	N	Flagellin and related hook-associated protein FlgL	FlgL			1IO1
+COG1345	N	Flagellar capping protein FliD	FliD			5FHY
+COG1346	M	Putative effector of murein hydrolase	LrgB			
+COG1347	C	Na+-transporting NADH:ubiquinone oxidoreductase, subunit NqrD	NqrD	Na+-translocating NADH dehydrogenase		4P6V
+COG1349	KG	DNA-binding transcriptional regulator of sugar metabolism, DeoR/GlpR family	GlpR			
+COG1352	T	Methylase of chemotaxis methyl-accepting proteins	CheR			1AF7
+COG1357	S	Uncharacterized conserved protein YjbI, contains pentapeptide repeats	YjbI			2BM4
+COG1359	C	Quinol monooxygenase YgiN	YgiN		15613473	1R6Y
+COG1360	N	Flagellar motor protein MotB	MotB			
+COG1366	T	Anti-anti-sigma regulatory factor (antagonist of anti-sigma factor)	SpoIIAA			1AUZ
+COG1368	M	Phosphoglycerol transferase MdoB/OpgB, AlkP superfamily	MdoB			3LXQ
+COG1376	M	Lipoprotein-anchoring transpeptidase ErfK/SrfK	ErfK			4LZH
+COG1377	N	Flagellar biosynthesis protein FlhB	FlhB			6S3L
+COG1380	R	Putative effector of murein hydrolase LrgA, UPF0299 family	YohJ			
+COG1381	L	Recombinational DNA repair protein RecO (RecF pathway)	RecO			1U5K
+COG1385	J	16S rRNA U1498 N3-methylase RsmE	RsmE	16S rRNA modification		1NXZ
+COG1387	ER	Histidinol phosphatase or related hydrolase of the PHP family	HIS2	Histidine biosynthesis		1M65
+COG1388	M	LysM repeat	LysM			1E0G
+COG1391	O	Glutamine synthetase adenylyltransferase	GlnE1			1V4A
+COG1392	P	Phosphate transport regulator YkaA, distantly related to PhoU, UPF0111/DUF47 family	YkaA			2IIU
+COG1393	P	Arsenate reductase or related protein, glutaredoxin family	ArsC			1I9D
+COG1395	K	Predicted transcriptional regulator				
+COG1396	K	Transcriptional regulator, contains XRE-family HTH domain	HipB			1ADR
+COG1398	I	Fatty-acid desaturase	OLE1			4YMK
+COG1399	J	23S rRNA accumulation protein YceD (essential in plants, uncharacterized in bacteria)	YceD		27574185	
+COG1404	O	Serine protease, subtilisin family	AprE			1SCJ
+COG1406	N	Chemotaxis protein CheX, a CheY~P-specific phosphatase	CheX			3H2D
+COG1409	T	3',5'-cyclic AMP phosphodiesterase CpdA	CpdA			2ZO9
+COG1410	E	Methionine synthase I, cobalamin-binding domain	MetH2	Methionine biosynthesis		4DJD
+COG1414	K	DNA-binding transcriptional regulator, IclR family	IclR			1MKM
+COG1418	JR	HD superfamily phosphodieaserase, includes HD domain of RNase Y	RnaY		19779461	3DTO
+COG1419	N	Flagellar biosynthesis GTPase FlhF	FlhF			3SYN
+COG1426	D	Cytoskeletal protein RodZ, contains Xre-like HTH and DUF4115 domains	RodZ			3FYM
+COG1432	R	NYN domain, predicted PIN-related RNAse, tRNA/rRNA maturation	LabA			2QIP
+COG1433	O	Predicted Fe-Mo cluster-binding protein, NifX family	NifX			1EO1
+COG1434	M	Lipid carrier protein ElyC involved in cell wall biogenesis, DUF218 family	ElyC		24391520	3CA8
+COG1435	F	Thymidine kinase	Tdk	Pyrimidine salvage		1W4R
+COG1437	TR	Adenylate cyclase class IV, CYTH domain (includes archaeal enzymes of unknown function)	CyaB			1YEM
+COG1438	K	Arginine repressor	ArgR			1AOY
+COG1440	G	Phosphotransferase system cellobiose-specific component IIB	CelA			1E2B
+COG1441	H	O-succinylbenzoate synthase	MenC	Menaquinone biosynthesis		1FHU
+COG1444	J	tRNA(Met) C34 N-acetyltransferase TmcA	TmcA	tRNA modification		2ZPA
+COG1445	G	Phosphotransferase system fructose-specific component IIB	FrwB			5DLE
+COG1446	E	Isoaspartyl peptidase or L-asparaginase, Ntn-hydrolase superfamily	IaaA			1APY
+COG1447	G	Phosphotransferase system cellobiose-specific component IIA	CelC			1E2A
+COG1448	E	Aspartate/aromatic aminotransferase	TyrB	Isoleucine, leucine, valine biosynthesis		1AAM
+COG1450	U	Type II secretory pathway component GspD/PulD (secretin)	PulD			5TCQ
+COG1451	R	UTP pyrophosphatase, metal-dependent hydrolase family	YgjP		27941785	4JIU
+COG1452	M	LPS assembly outer membrane protein LptD (organic solvent tolerance protein OstA)	LptD			4N4R
+COG1454	C	Alcohol dehydrogenase, class IV	EutG			6AHC
+COG1455	G	Phosphotransferase system cellobiose-specific component IIC	CelB			3QNQ
+COG1457	F	Purine-cytosine permease or related protein	CodB			
+COG1459	NUW	Type II secretory pathway, component PulF	PulF			2VMA
+COG1463	M	Periplasmic subunit MlaD of the ABC-type intermembrane phospholipid transporter Mla	MlaD			5UW8
+COG1464	P	ABC-type metal ion transport system, periplasmic component/surface antigen	NlpA			1P99
+COG1466	L	DNA polymerase III, delta subunit	HolA			3ZH9
+COG1470	S	Uncharacterized membrane protein				1EUT
+COG1472	G	Periplasmic beta-glucosidase and related glycosidases	BglX			2X40
+COG1474	L	Cdc6-related protein, AAA superfamily ATPase	CDC6			1FNN
+COG1475	D	Chromosome segregation protein Spo0J, contains ParB-like nuclease domain	Spo0J			1R71
+COG1476	K	DNA-binding transcriptional regulator, XRE-family HTH domain	XRE			1UTX
+COG1477	HO	FAD:protein FMN transferase ApbE	ApbE		23558683;30154099	1VRM
+COG1482	G	Mannose-6-phosphate isomerase, class I	ManA			1PMI
+COG1485	D	Cell division protein ZapE (Z ring-associated ATPase), AFG1 superfamily	ZapE			
+COG1486	G	Alpha-galactosidase/6-phospho-beta-glucosidase, family 4 of glycosyl hydrolase	CelF			1OBB
+COG1488	H	Nicotinic acid phosphoribosyltransferase	PncB	NAD biosynthesis		1VLP
+COG1489	GT	DNA-binding protein, stimulates sugar fermentation	SfsA			4DA2
+COG1490	J	D-aminoacyl-tRNA deacylase	Dtd		10918062;16902403;24302572	1J7G
+COG1492	H	Cobyric acid synthase	CobQ	Cobalamine/B12 biosynthesis		
+COG1494	G	Fructose-1,6-bisphosphatase/sedoheptulose 1,7-bisphosphatase or related protein	GlpX			1NI9
+COG1495	O	Disulfide bond formation protein DsbB	DsbB			2LTQ
+COG1496	P	Copper oxidase (laccase) domain	YfiH			1RV9
+COG1502	I	Phosphatidylserine/phosphatidylglycerophosphate/cardiolipin synthase	Cls	Phospholipid biosynthesis		1BYR
+COG1505	E	Prolyl endopeptidase PreP, S9A serine peptidase family	PreP			1E5T
+COG1508	K	DNA-directed RNA polymerase specialized sigma subunit, sigma54 homolog	RpoN	RNA polymerase		5BYH
+COG1509	E	L-lysine 2,3-aminomutase (EF-P beta-lysylation pathway)	EpmB			2A5H
+COG1516	NU	Flagellin-specific chaperone FliS	FliS			1ORJ
+COG1519	M	3-deoxy-D-manno-octulosonic-acid transferase	KdtA	Lipid A biosynthesis		2XCI
+COG1520	M	Outer membrane protein assembly factor BamB, contains PQQ-like beta-propeller repeat	PQQ			6TJG
+COG1522	K	DNA-binding transcriptional regulator, Lrp family	Lrp			1I1G
+COG1523	G	Pullulanase/glycogen debranching enzyme	PulA			2WSK
+COG1524	T	c-di-AMP phosphodiesterase AtaC or nucleotide pyrophosphatase, AlkP superfamily	AtaC		32188788	1EI6
+COG1526	C	Formate dehydrogenase assembly factor FdhD, a sulfurtransferase	FdhD			2PW9
+COG1528	P	Ferritin	FtnA		24380371	1AEW
+COG1530	J	Ribonuclease G or E	CafA			1SLJ
+COG1534	J	RNA-binding protein YhbY	YhbY			1JO0
+COG1536	N	Flagellar motor switch protein FliG	FliG			4FHR
+COG1538	M	Outer membrane protein TolC	TolC			1EK9
+COG1539	H	Dihydroneopterin aldolase	FolB	Folate biosynthesis		1B9L
+COG1540	E	5-oxoprolinase subunit A	PxpA		28830929	1V6T
+COG1541	H	Phenylacetate-coenzyme A ligase PaaK, adenylate-forming domain family	PaaK			2Y4O
+COG1544	J	Ribosome-associated translation inhibitor RaiA	RaiA			1IMU
+COG1546	H	Nicotinamide mononucleotide (NMN) deamidase PncC	PncC	NAD biosynthesis		2A9S
+COG1551	T	sRNA-binding carbon storage regulator CsrA	CsrA			1T3O
+COG1553	P	Sulfur relay (sulfurtransferase) complex TusBCD TusD component, DsrE family	DsrE			1JX7
+COG1555	L	DNA uptake protein ComE or related DNA-binding protein	ComEA			2DUY
+COG1558	N	Flagellar basal body rod protein FlgC	FlgC			
+COG1559	M	Endolytic transglycosylase MltG, terminates peptidoglycan polymerization	MltG		26507882	2R1F
+COG1560	I	Palmitoleoyl-ACP: Kdo2-lipid-IV acyltransferase (lipid A biosynthesis)	LpxP	Lipid A biosynthesis	11830595	5F2T
+COG1561	S	Uncharacterized stationary-phase protein YicC, UPF0701 family	YicC		1925027	
+COG1566	V	Multidrug resistance efflux pump EmrA	EmrA			4TKO
+COG1570	L	Exonuclease VII, large subunit	XseA			
+COG1573	L	Uracil-DNA glycosylase	Udg4			3IKB
+COG1574	R	Predicted amidohydrolase YtcJ	YtcJ			3ICJ
+COG1575	H	1,4-dihydroxy-2-naphthoate polyprenyltransferase	MenA	Menaquinone biosynthesis		
+COG1576	J	23S rRNA pseudoU1915 N3-methylase RlmH	RlmH	23S rRNA modification		1NS5
+COG1579	R	Predicted nucleic acid-binding protein DR0291, contains C4-type Zn-ribbon domain	DR0291			4ILO
+COG1580	N	Flagellar basal body-associated protein FliL	FliL			
+COG1584	C	Succinate-acetate transporter SatP	SatP		23844911	5YS3
+COG1585	O	Membrane protein implicated in regulation of membrane protease activity	YbbJ			2EXD
+COG1587	H	Uroporphyrinogen-III synthase	HemD	Heme biosynthesis		1JR2
+COG1589	D	Cell division septal protein FtsQ	FtsQ			1YR1
+COG1593	G	TRAP-type C4-dicarboxylate transport system, large permease component	DctQ			
+COG1595	K	DNA-directed RNA polymerase specialized sigma subunit, sigma24 family	RpoE	RNA polymerase		2Q1Z
+COG1596	M	Periplasmic protein Wza involved in polysaccharide export, contains SLBB domain of the beta-grasp fold	Wza		17250770	2J58
+COG1597	IR	Phosphatidylglycerol kinase, diacylglycerol kinase family	LCB5		17351295	2BON
+COG1600	J	Epoxyqueuosine reductase QueG (queuosine biosynthesis)	QueG	tRNA modification	2150253	5D08
+COG1605	E	Chorismate mutase	PheA	Aromatic amino acid biosynthesis		1ECM
+COG1607	I	Acyl-CoA hydrolase	YciA			5DM5
+COG1609	K	DNA-binding transcriptional regulator, LacI/PurR family	PurR			1BDH
+COG1610	R	Uncharacterized conserved protein YqeY, may have tRNA amino acid amidase activity	YqeY			1NG6
+COG1611	F	Nucleotide monophosphate nucleosidase PpnN/YdgH, Lonely Guy (LOG) family	PpnN		25728768;27941785;31023582;31420341	2PMB
+COG1612	H	Heme A synthase	CtaA			6A2J
+COG1620	C	L-lactate permease	LldP			
+COG1622	C	Heme/copper-type cytochrome/quinol oxidase, subunit 2	CyoA			1CYW
+COG1629	P	Outer membrane receptor protein, Fe transport	CirA			1BY3
+COG1638	G	TRAP-type C4-dicarboxylate transport system, periplasmic component	DctP			2CEX
+COG1639	T	HD-like signal output (HDOD) domain, no enzymatic activity	HDOD			1VQR
+COG1640	G	4-alpha-glucanotransferase	MalQ			1CWY
+COG1643	J	HrpA-like RNA helicase	HrpA			5N8R
+COG1648	H	Siroheme synthase (precorrin-2 oxidase/ferrochelatase domain)	CysG2	Heme biosynthesis		1PJQ
+COG1651	O	Protein thiol-disulfide isomerase DsbC	DsbG			2HI7
+COG1652	P	Cytoplasmic potassium-binding protein Kbp/XkdP/YgaU, contains LysM domain	XkdP		27112601	5FIM
+COG1653	G	ABC-type glycerol-3-phosphate transport system, periplasmic component	UgpB			2Z8D
+COG1654	K	Biotin operon repressor	BirA			1BIA
+COG1660	T	RNase adaptor protein RapZ for GlmZ sRNA degradation, contains a P-loop ATPase domain	RapZ		23475961	5O5O
+COG1661	R	Predicted DNA-binding protein with PD1-like DNA-binding motif, PPC/DUF296 domain	AF0104			2DT4
+COG1663	M	Tetraacyldisaccharide-1-P 4'-kinase (Lipid A 4'-kinase)	LpxK	Lipid A biosynthesis		4EHW
+COG1666	T	Cyclic di-GMP-binding protein YajQ, UPF0234 family	YajQ		25329577	1IN0
+COG1670	JO	Protein N-acetyltransferase, RimJ/RimL family	RimL			1S7F
+COG1671	S	Uncharacterized conserved protein YaiI, UPF0178 family	YaiI			
+COG1674	D	DNA segregation ATPase FtsK/SpoIIIE or related protein	FtsK			2IUT
+COG1677	N	Flagellar hook-basal body complex protein FliE	FliE			
+COG1678	K	Putative transcriptional regulator, AlgH/UPF0301 family	AlgH			2AJ2
+COG1680	V	CubicO group peptidase, beta-lactamase class C family	AmpC			1BLS
+COG1683	S	Uncharacterized conserved protein YbbK, DUF523 family	YbbK			
+COG1684	N	Flagellar biosynthesis protein FliR	FliR			6S3R
+COG1686	M	D-alanyl-D-alanine carboxypeptidase	DacC			1HD8
+COG1694	V	NTP pyrophosphatase, house-cleaning of non-canonical NTPs	MazG			1VMG
+COG1695	K	DNA-binding transcriptional regulator, PadR family	PadR		19096365	1XMA
+COG1702	T	Phosphate starvation-inducible protein PhoH, predicted ATPase	PhoH		8444794;12762842	3B85
+COG1704	M	Magnetosome formation protein MamQ, lipoprotein antigen LemA family	LemA		14638756;20212111;26884433	2ETD
+COG1705	MN	Flagellum-specific peptidoglycan hydrolase FlgJ	FlgJ			2ZYC
+COG1706	N	Flagellar basal body P-ring protein FlgI	FlgI			
+COG1714	S	Uncharacterized membrane protein YckC, RDD family	YckC			
+COG1715	V	Restriction endonuclease Mrr	Mrr			
+COG1720	J	tRNA (Thr-GGU) A37 N6-methylase	TrmO	tRNA modification	22905870	1XQB
+COG1721	S	Uncharacterized conserved protein, DUF58 family, contains vWF domain	YeaD2			
+COG1722	L	Exonuclease VII small subunit	XseB			1VP7
+COG1725	K	DNA-binding transcriptional regulator YhcF, GntR family	YhcF			4R1H
+COG1726	C	Na+-transporting NADH:ubiquinone oxidoreductase, subunit NqrA	NqrA	Na+-translocating NADH dehydrogenase		4P6V
+COG1729	D	Cell division protein CpoB, coordinates peptidoglycan biosynthesis and outer membrane constriction	CpoB		25951518	2WZ7
+COG1734	K	RNA polymerase-binding transcription factor DksA	DksA			1TJL
+COG1737	K	DNA-binding transcriptional regulator, MurR/RpiR family, contains HTH and SIS domains	RpiR			2O3F
+COG1738	J	Queuosine precursor transporter YhhQ, DUF165 family	YhhQ		31481610	
+COG1739	R	Putative translation regulator, IMPACT (imprinted ancient) protein family	YIH1		15126500	1VI7
+COG1741	R	Redox-sensitive bicupin YhaK, pirin superfamily	YhaK		18561187	1J1L
+COG1748	E	Saccharopine dehydrogenase, NADP-dependent	Lys9	Lysine biosynthesis		1E5L
+COG1749	N	Flagellar hook protein FlgE	FlgE			3A69
+COG1752	R	Predicted acylesterase/phospholipase RssA, containd patatin domain	RssA			5FQU
+COG1754	S	Uncharacterized C-terminal domain of topoisomerase IA				
+COG1757	C	Na+/H+ antiporter NhaC/MleN	NhaC			
+COG1758	K	DNA-directed RNA polymerase, subunit K/omega	RpoZ	RNA polymerase		3LU0
+COG1760	E	L-serine deaminase	SdaA			4RQO
+COG1762	GT	Phosphotransferase system mannitol/fructose-specific IIA domain (Ntr-type)	PtsN			2OQ3
+COG1763	H	Molybdopterin-guanine dinucleotide biosynthesis protein	MobB	Molybdopterin biosynthesis	32239579	1NP6
+COG1764	V	Organic hydroperoxide reductase OsmC/OhrA	OsmC			1QWI
+COG1765	R	Uncharacterized OsmC-related protein	YhfA			1LQL
+COG1766	NU	Flagellar biosynthesis/type III secretory pathway M-ring protein FliF/YscJ	FliF			6SCN
+COG1770	E	Protease II	PtrB			4BP9
+COG1776	T	Phosphoaspartate phosphatase CheC, specific for CheY-P	CheC			2F9Z
+COG1781	F	Aspartate carbamoyltransferase, regulatory subunit	PyrI			1NBE
+COG1785	PR	Alkaline phosphatase	PhoA	Folate biosynthesis		1AJA
+COG1792	DZ	Cell shape-determining protein MreC	MreC			2J5U
+COG1793	L	ATP-dependent DNA ligase	CDC9			1A0I
+COG1801	R	Sugar isomerase-related protein YecE, UPF0759/DUF72 family	YecE			1VPQ
+COG1802	K	DNA-binding transcriptional regulator, GntR family	GntR			3FMS
+COG1803	G	Methylglyoxal synthase	MgsA		9665712	1S8A
+COG1805	C	Na+-transporting NADH:ubiquinone oxidoreductase, subunit NqrB	NqrB	Na+-translocating NADH dehydrogenase		4P6V
+COG1806	T	Regulator of PEP synthase PpsR, kinase-PPPase family (combines ADP:protein kinase and phosphorylase activities)	PpsR			5D0N
+COG1807	M	PMT family glycosyltransferase ArnT/Agl22, involved in glycosylation of proteins and lipid IVA	ArnT		16226890;31233657;32706435	5EZM
+COG1815	N	Flagellar basal body rod protein FlgB	FlgB			
+COG1816	F	Adenosine deaminase	Add	Menaquinone biosynthesis		1A4L
+COG1819	G	UDP:flavonoid glycosyltransferase YjiC, YdhE family	YjiC		23974133	2ACV
+COG1820	G	N-acetylglucosamine-6-phosphate deacetylase	NagA			1O12
+COG1823	E	L-cystine transporter TcyP, sodium:dicarboxylate symporter family	TcyP			
+COG1825	J	Ribosomal protein L25 (general stress protein Ctc)	RplY	Ribosome 50S subunit		1B75
+COG1826	U	Twin-arginine protein secretion pathway components TatA and TatB	TatA			2L16
+COG1835	M	Peptidoglycan/LPS O-acetylase OafA/YrhL, contains acyltransferase and SGNH-hydrolase domains	OafA			
+COG1838	C	Tartrate dehydratase beta subunit/Fumarate hydratase class I, C-terminal domain	FumA	TCA cycle		5L2R
+COG1840	P	ABC-type Fe3+ transport system, periplasmic component	AfuA			6IVY
+COG1841	J	Ribosomal protein L30/L7E	RpmD	Ribosome 50S subunit		1VS6
+COG1842	KT	Phage shock protein A	PspA			4WHE
+COG1843	N	Flagellar hook-capping protein FlgD	FlgD			6IEF
+COG1845	C	Heme/copper-type cytochrome/quinol oxidase, subunit 3	CyoC			1QLE
+COG1846	K	DNA-binding transcriptional regulator, MarR family	MarR			1JGS
+COG1854	T	S-ribosylhomocysteine lyase LuxS, autoinducer biosynthesis	LuxS			5E68
+COG1858	O	Cytochrome c peroxidase	MauG			1EB7
+COG1862	U	Protein translocase subunit YajC	YajC			
+COG1864	F	DNA/RNA endonuclease G, NUC1	NUC1			1G8T
+COG1866	C	Phosphoenolpyruvate carboxykinase, ATP-dependent	PckA	Gluconeogenesis		1AQ2
+COG1868	N	Flagellar motor switch protein FliM	FliM			2HP7
+COG1869	G	D-ribose pyranose/furanose isomerase RbsD	RbsD			1OGC
+COG1872	S	Uncharacterized conserved protein YggU, UPF0235/DUF167 family	YggU			1JRM
+COG1875	R	Predicted ribonuclease YlaK, contains NYN-type RNase and PhoH-family ATPase domains	YlaK		17114934	
+COG1876	M	LD-carboxypeptidase LdcB, LAS superfamily	LdcB		24909784	4D0Y
+COG1879	G	ABC-type sugar transport system, periplasmic component, contains N-terminal xre family HTH domain	RbsB			1BA2
+COG1881	R	Uncharacterized conserved protein, phosphatidylethanolamine-binding protein (PEBP) family	PEBP			1A44
+COG1882	C	Pyruvate-formate lyase	PflD	Pyruvate oxidation		1CM5
+COG1883	C	Na+-transporting oxaloacetate/methylmalonyl-CoA decarboxylase, beta subunit	OadB			
+COG1886	NU	Flagellar motor switch/type III secretory pathway protein FliN	FliN			1O9Y
+COG1893	H	Ketopantoate reductase	PanE	Pantothenate/CoA biosynthesis		1BG6
+COG1896	FR	5'-deoxynucleotidase YfbR and related HD superfamily hydrolases	YfbR			2PAQ
+COG1897	E	Homoserine O-succinyltransferase	MetA	Methionine biosynthesis		2GHR
+COG1898	M	dTDP-4-dehydrorhamnose 3,5-epimerase or related enzyme	RfbC			1DZR
+COG1901	J	tRNA pseudouridine-54 N-methylase	TrmY	tRNA modification		2QMM
+COG1902	C	2,4-dienoyl-CoA reductase or related NADH-dependent reductase, Old Yellow Enzyme (OYE) family	FadH			1BWK
+COG1904	G	Glucuronate isomerase	UxaC			1J5S
+COG1914	P	Mn2+ or Fe2+ transporter, NRAMP family	MntH			5KTE
+COG1917	R	Cupin domain protein related to quercetin dioxygenase	QdoI			2H0V
+COG1918	P	Fe2+ transport protein FeoA	FeoA			2GCX
+COG1923	T	sRNA-binding regulator protein Hfq	Hfq			1HK9
+COG1925	TG	HPr or related phosphotransfer protein	PtsH			1CM2
+COG1929	G	Glycerate kinase	GlxK	Non-phosphorylated Entner-Doudoroff pathway		1TO6
+COG1932	HE	Phosphoserine aminotransferase	SerC	Serine biosynthesis		1BJN
+COG1934	M	Lipopolysaccharide export system protein LptA	LptA			2R19
+COG1940	GK	Sugar kinase of the NBD/HSP70 family, may contain an N-terminal HTH domain	NagC			1WOQ
+COG1946	I	Acyl-CoA thioesterase	TesB			1C8U
+COG1947	I	4-diphosphocytidyl-2C-methyl-D-erythritol kinase	IspE	Isoprenoid biosynthesis		1OJ4
+COG1949	A	Oligoribonuclease (3'-5' exoribonuclease)	Orn			1YTA
+COG1951	C	Tartrate dehydratase alpha subunit/Fumarate hydratase class I, N-terminal domain	TtdA	TCA cycle	15613473	5L2R
+COG1952	U	Preprotein translocase subunit SecB	SecB			1OZB
+COG1956	VT	GAF domain-containing protein, putative methionine-R-sulfoxide reductase	MsrC			1F5M
+COG1959	K	DNA-binding transcriptional regulator, IscR family	IscR			1XD7
+COG1960	I	Acyl-CoA dehydrogenase related to the alkylation response protein AidB	CaiA	Fatty acid biosynthesis		1BUC
+COG1961	L	Site-specific DNA recombinase SpoIVCA/DNA invertase PinE	SpoIVCA			1GDT
+COG1965	P	Fe-S cluster assembly protein CyaY, frataxin homolog	CyaY	Cobalamine/B12 biosynthesis		1EKG
+COG1966	CE	Carbon starvation protein CstA (peptide/pyruvate transporter)	CstA		26497384;29358499	
+COG1968	I	Undecaprenyl pyrophosphate phosphatase	UppP			5OON
+COG1972	F	Nucleoside permease NupC	NupC			3TIJ
+COG1974	KT	SOS-response transcriptional repressor LexA (RecA-mediated autopeptidase)	LexA			1AY9
+COG1977	H	Molybdopterin synthase sulfur carrier subunit MoaD	MoaD	Molybdopterin biosynthesis	32239579	1FM0
+COG1979	C	Alcohol dehydrogenase YqhD, Fe-dependent ADH family	YqdH			1OJ7
+COG1982	E	Arginine/lysine/ornithine decarboxylase	LdcC			1C4K
+COG1983	KT	Phage shock protein PspC (stress-responsive transcriptional regulator)	PspC			
+COG1984	E	5-oxoprolinase subunit C/Allophanate hydrolase subunit 2	PxpC		28830929	3MML
+COG1985	H	Pyrimidine reductase, riboflavin biosynthesis	RibD	Riboflavin/FAD biosynthesis		2O7P
+COG1986	FV	Non-canonical (house-cleaning) NTP pyrophosphatase, all-alpha NTP-PPase family	YjjX			1U14
+COG1987	N	Flagellar biosynthesis protein FliQ	FliQ			6F2D
+COG1988	R	Membrane-bound metal-dependent hydrolase YbcI, DUF457 family	YbcI			
+COG1989	NU	Prepilin signal peptidase PulO (type II secretory pathway) or related peptidase	PulO			
+COG1995	H	4-hydroxy-L-threonine phosphate dehydrogenase PdxA	PdxA	Pyridoxal phosphate biosynthesis		1PS6
+COG1999	O	Cytochrome oxidase Cu insertion factor, SCO1/SenC/PrrC family	Sco1			1ON4
+COG2003	L	DNA repair protein RadC, contains a helix-hairpin-helix DNA-binding motif	RadC		9695921	2QLC
+COG2008	E	Threonine aldolase	GLY1			4LNJ
+COG2009	C	Succinate dehydrogenase/fumarate reductase, cytochrome b subunit	SdhC		18511537	2WU2
+COG2010	C	Cytochrome c, mono- and diheme variants	CccA			1A2S
+COG2011	E	ABC-type methionine transport system, permease component	MetP			6CVL
+COG2017	G	Galactose mutarotase or related enzyme	GalM			1LUR
+COG2020	O	Protein-S-isoprenylcysteine O-methyltransferase Ste14	STE14			5V7P
+COG2022	H	Thiazole synthase ThiGH, ThiG subunit (thiamin biosynthesis)	ThiG	Thiamine biosynthesis		1TYG
+COG2025	C	Electron transfer flavoprotein, alpha subunit FixB	FixB			1EFP
+COG2027	M	D-alanyl-D-alanine carboxypeptidase	DacB			1W5D
+COG2030	I	Acyl-CoA dehydratase PaaZ	MaoC			5ZY8
+COG2032	P	Cu/Zn superoxide dismutase	SodC			1ESO
+COG2035	S	Uncharacterized membrane protein, DUF368 family				
+COG2038	H	NaMN:DMB phosphoribosyltransferase	CobT	Cobalamine/B12 biosynthesis		1D0S
+COG2039	O	Pyrrolidone-carboxylate peptidase (N-terminal pyroglutamyl peptidase)	Pcp			1AUG
+COG2041	C	Molybdopterin-dependent catalytic subunit of periplasmic DMSO/TMAO and protein-methionine-sulfoxide reductases	MsrP		26641313;32750406	1OGP
+COG2049	E	5-oxoprolinase subunit B/Allophanate hydrolase subunit 1	PxpB		28830929	2KWA
+COG2050	Q	Acyl-CoA thioesterase PaaI, contains HGG motif	PaaI			1PSU
+COG2051	J	Ribosomal protein S27E	RPS27A	Archaeal ribosomal proteins		1QXF
+COG2056	E	Predicted histidine transporter YuiF, NhaC family	YuiF		15135544	
+COG2059	P	Chromate transport protein ChrA	ChrA			
+COG2062	T	Phosphohistidine phosphatase SixA	SixA			1UJB
+COG2063	N	Flagellar basal body L-ring protein FlgH	FlgH			
+COG2064	W	Flp pilus assembly protein TadC	TadC			
+COG2066	E	Glutaminase	GlsA			1MKI
+COG2067	I	Long-chain fatty acid transport protein	FadL			1T16
+COG2070	R	NAD(P)H-dependent flavin oxidoreductase YrpB, nitropropane dioxygenase family	YrpB			
+COG2071	E	Gamma-glutamyl-gamma-aminobutyrate hydrolase PuuD (putrescine degradation), contains GATase1-like domain	PuuD			1L9X
+COG2076	V	Multidrug transporter EmrE and related cation transporters	EmrE			2I68
+COG2081	R	Predicted flavoprotein YhiN	YhiN			3V76
+COG2084	I	3-hydroxyisobutyrate dehydrogenase or related beta-hydroxyacid dehydrogenase	MmsB			1I36
+COG2086	C	Electron transfer flavoprotein, alpha and beta subunits	FixA			5OL2
+COG2087	H	Adenosyl cobinamide kinase/adenosyl cobinamide phosphate guanylyltransferase	CobU	Cobalamine/B12 biosynthesis		1C9K
+COG2089	M	Sialic acid synthase SpsE, contains C-terminal SAF domain	SpsE			1VLI
+COG2095	E	Small neutral amino acid transporter SnatA, MarC family	MarC		17954692;12761179	
+COG2096	H	Cob(II)alamin adenosyltransferase	PduO	Cobalamine/B12 biosynthesis		1NOG
+COG2102	J	Diphthamide synthase (EF-2-diphthine--ammonia ligase)	Dph6			2D13
+COG2103	M	N-acetylmuramic acid 6-phosphate (MurNAc-6-P) etherase	MurQ		10095793	4S12
+COG2104	H	Sulfur carrier protein ThiS (thiamine biosynthesis)	ThiS	Thiamine biosynthesis		1F0Z
+COG2105	E	Predicted gamma-glutamylamine cyclotransferase YtfP, GGCT/AIG2-like family	YtfP		16754964;20110353	1V30
+COG2109	H	ATP:corrinoid adenosyltransferase	BtuR	Cobalamine/B12 biosynthesis		4HUT
+COG2110	J	O-acetyl-ADP-ribose deacetylase (regulator of RNase III), contains Macro domain	YmdB			1HJZ
+COG2113	E	ABC-type proline/glycine betaine transport system, periplasmic component	ProX			1R9L
+COG2116	P	Formate/nitrite transporter FocA, FNT family	FocA			3KCU
+COG2119	R	Putative Ca2+/H+ antiporter, TMEM165/GDT1 family	Gdt1		23569283	
+COG2127	O	ATP-dependent Clp protease adapter protein ClpS	ClpS			1LZW
+COG2130	QR	NADPH-dependent curcumin reductase CurA	CurA		21467222	1V3T
+COG2131	F	Deoxycytidylate deaminase	ComEB		25746996;31954084	2HVV
+COG2133	G	Glucose/arabinose dehydrogenase, beta-propeller fold	YliI			1C9U
+COG2137	O	SOS response regulatory protein OraA/RecX, interacts with RecA	RecX			3C1D
+COG2142	C	Succinate dehydrogenase, hydrophobic anchor subunit	SdhD			2WS3
+COG2145	H	Hydroxyethylthiazole kinase, sugar kinase family	ThiM	Thiamine biosynthesis		1C3Q
+COG2146	PQ	Ferredoxin subunit of nitrite reductase or a ring-hydroxylating dioxygenase	NirD		23844911	1FQT
+COG2148	M	Sugar transferase involved in LPS biosynthesis (colanic, teichoic acid)	WcaJ			5W7L
+COG2153	R	Predicted N-acyltransferase, GNAT family	ElaA			1XEB
+COG2154	H	Pterin-4a-carbinolamine dehydratase	PhhB			1DCH
+COG2160	G	L-arabinose isomerase	AraA			2AJT
+COG2161	V	Antitoxin component YafN of the YafNO toxin-antitoxin module, PHD/YefM family	StbD			2A6Q
+COG2162	Q	Arylamine N-acetyltransferase	NhoA			1E2T
+COG2165	NUW	Type II secretory pathway, pseudopilin PulG	PulG			1AY2
+COG2166	O	Sulfur transfer protein SufE, Fe-S cluster assembly	SufE			1MZG
+COG2168	J	Sulfur transfer complex TusBCD TusB component, DsrH family	TusB			1RHX
+COG2169	L	Methylphosphotriester-DNA--protein-cysteine methyltransferase (N-terminal fragment of Ada), contains Zn-binding and two AraC-type DNA-binding domains	AdaA			1ADN
+COG2171	E	Tetrahydrodipicolinate N-succinyltransferase	DapD	Lysine biosynthesis		3BXY
+COG2172	T	Anti-sigma regulatory factor (Ser/Thr protein kinase)	RsbW			1TIL
+COG2176	L	DNA polymerase III, alpha subunit (gram-positive type)	PolC			
+COG2177	D	Cell division protein FtsX	FtsX			
+COG2182	G	Maltose-binding periplasmic protein MalE	MalE			1T0K
+COG2183	K	Transcriptional accessory protein Tex/SPT6	Tex			2OCE
+COG2186	K	DNA-binding transcriptional regulator, FadR family	FadR			1E2X
+COG2188	K	DNA-binding transcriptional regulator, GntR family	MngR			2WV0
+COG2190	G	Phosphotransferase system IIA component	NagE			1AX3
+COG2193	P	Bacterioferritin (cytochrome b1)	Bfr			4E6K
+COG2194	M	Phosphoethanolamine transferase for periplasmic glucans OpgE, AlkP superfamily	OpgE			5ZZU
+COG2195	E	Di- or tripeptidase	PepD2			2QYV
+COG2197	TK	DNA-binding response regulator, NarL/FixJ family, contains REC and HTH domains	CitB			1A04
+COG2198	T	HPt (histidine-containing phosphotransfer) domain	HPtr			3IQT
+COG2199	T	GGDEF domain, diguanylate cyclase (c-di-GMP synthetase) or its enzymatically inactive variants	GGDEF			6D9M
+COG2200	T	EAL domain, c-di-GMP-specific phosphodiesterase class I (or its enzymatically inactive variant)	EAL			2BAS
+COG2201	T	Chemotaxis response regulator CheB, contains REC and protein-glutamate methylesterase domains	CheB			1A2O
+COG2202	T	PAS domain	PAS			2MWG
+COG2203	T	GAF domain	GAF			
+COG2204	T	DNA-binding transcriptional response regulator, NtrC family, contains REC, AAA-type ATPase, and a Fis-type DNA-binding domains	AtoC			1ZY2
+COG2205	T	K+-sensing histidine kinase KdpD	KdpD			2KSF
+COG2206	T	HD-GYP domain, c-di-GMP phosphodiesterase class II (or its inactivated variant)	HDGYP		23475961	5Z7C
+COG2207	K	AraC-type DNA-binding domain and AraC-containing proteins	AraC			1BL0
+COG2208	TK	Phosphoserine phosphatase RsbU, regulator of sigma subunit	RsbU			5UCG
+COG2209	C	Na+-transporting NADH:ubiquinone oxidoreductase, subunit NqrE	NqrE	Na+-translocating NADH dehydrogenase		4P6V
+COG2211	G	Na+/melibiose symporter or related transporter	MelB			4M64
+COG2213	G	Phosphotransferase system, mannitol-specific IIBC component	MtlA			1VRV
+COG2217	P	Cation-transporting P-type ATPase	ZntA			4BBJ
+COG2220	G	L-ascorbate lactonase UlaG, metallo-beta-lactamase superfamily	UlaG			2WYM
+COG2223	P	Nitrate/nitrite transporter NarK	NarK			4JR9
+COG2224	C	Isocitrate lyase	AceA	TCA cycle, glyoxylate bypass		1DQU
+COG2225	C	Malate synthase	AceB	TCA cycle, glyoxylate bypass		1D8C
+COG2226	H	Ubiquinone/menaquinone biosynthesis C-methylase UbiE/MenG	UbiE	Biotin biosynthesis		4OBW
+COG2227	H	2-polyprenyl-3-methyl-5-hydroxy-6-metoxy-1,4-benzoquinol methylase	UbiG	Ubiquinone biosynthesis		1BHJ
+COG2230	I	Cyclopropane fatty-acyl-phospholipid synthase and related methyltransferases	Cfa			5Z9O
+COG2233	F	Xanthine/uracil permease	UraA	Pyrimidine degradation		3QE7
+COG2235	E	Arginine deiminase	ArcA			2A9G
+COG2239	P	Mg/Co/Ni transporter MgtE (contains CBS domain)	MgtE			2YVX
+COG2240	H	Pyridoxal/pyridoxine/pyridoxamine kinase	PdxK	Pyridoxal phosphate biosynthesis	19096365;23189126	5ZW9
+COG2244	M	Membrane protein involved in the export of O-antigen and teichoic acid	RfbX			
+COG2249	R	Putative NADPH-quinone reductase (modulator of drug activity B)	MdaB			1D4A
+COG2252	F	Xanthine/guanine/uracil/vitamin C permease GhxP/GhxQ, nucleobase:cation symporter 2 ( NCS2) family	NCS2		24169576;24214977	
+COG2255	L	Holliday junction resolvasome RuvABC, ATP-dependent DNA helicase subunit RuvB	RuvB			1HQC
+COG2256	L	Replication-associated recombination protein RarA (DNA-dependent ATPase)	RarA			3PVS
+COG2258	FV	N-hydroxylaminopurine reductase YiiM, contains MOSC domain	YiiM		18312271;29459651	1O65
+COG2259	S	Uncharacterized membrane protein YphA, DoxX/SURF4 family	DoxX			
+COG2261	R	Uncharacterized membrane protein YeaQ/YmgE, transglycosylase-associated protein family	YeaQ			
+COG2262	J	50S ribosomal subunit-associated GTPase HflX	HflX		22905870	2QTF
+COG2264	J	Ribosomal protein L11 methylase PrmA	PrmA			3GRZ
+COG2265	J	tRNA/tmRNA/rRNA uracil-C5-methylase, TrmA/RlmC/RlmD family	TrmA	tRNA modification		1UWV
+COG2267	I	Lysophospholipase, alpha-beta hydrolase superfamily	PldB			5O7G
+COG2268	S	Uncharacterized membrane protein YqiK, contains Band7/PHB/SPFH domain	YqiK			1WIN
+COG2269	J	Elongation factor P--beta-lysine ligase (EF-P beta-lysylation pathway)	EpmA		20729861	3A5Z
+COG2271	G	Sugar phosphate permease	UhpC			1PW4
+COG2274	V	ABC-type bacteriocin/lantibiotic exporters, contain an N-terminal double-glycine peptidase domain	SunT			3K8U
+COG2303	IR	Choline dehydrogenase or related flavoprotein	BetA	Non-phosphorylated Entner-Doudoroff pathway		1B4V
+COG2315	K	Predicted DNA-binding protein with ‘double-wing’ structural motif, MmcQ/YjbR family	MmcQ		17266124	2A1V
+COG2317	O	Zn-dependent carboxypeptidase, M32 family	YpwA			1K9X
+COG2319	R	WD40 repeat	WD40			3UVN
+COG2326	C	Polyphosphate kinase 2, PPK2 family	PPK2			3CZP
+COG2327	M	Polysaccharide pyruvyl transferase family protein WcaK (colanic acid biosynthesis)	WcaK			
+COG2332	CO	Cytochrome c biogenesis protein CcmE	CcmE			1J6Q
+COG2333	U	DNA uptake channel protein ComEC C-terminal domain, metallo-beta-lactamase superfamily	ComEC			
+COG2334	T	Ser/Thr protein kinase RdoA involved in Cpx stress response, MazF antagonist	SrkA	Threonine biosynthesis		1ZYL
+COG2336	V	Antitoxin component MazE of the MazEF toxin-antitoxin module	MazE			1MVF
+COG2340	DR	Spore germination protein YkwD and related proteins with CAP (CSP/antigen 5/PR1) domain	YkwD		31199835	1CFE
+COG2345	K	Predicted transcriptional regulator, ArsR family				
+COG2350	QR	YciI superfamily enzyme, includes 5-CHQ dehydrochlorinase, contains active-site pHis	YciI		15779043;23955343	1MWQ
+COG2352	C	Phosphoenolpyruvate carboxylase	Ppc	Urea cycle		1FIY
+COG2353	R	Polyisoprenoid-binding periplasmic protein YceI	YceI		15741337;20236316	1WUB
+COG2354	L	Membrane protein MutK/YedI, may be involved in DNA repair	MutK		9922251;10411738;31497001	
+COG2356	L	Endonuclease I	EndA			1OUO
+COG2358	R	TRAP-type uncharacterized transport system, periplasmic component	Imp			1US4
+COG2360	O	Leu/Phe-tRNA-protein transferase	Aat			2CXA
+COG2363	S	Uncharacterized membrane protein YgdD, TMEM256/DUF423 family	YgdD			
+COG2367	V	Beta-lactamase class A	PenP			6W34
+COG2374	R	Predicted extracellular nuclease				
+COG2375	P	NADPH-dependent ferric siderophore reductase, contains FAD-binding and SIP domains	ViuB			2GPJ
+COG2376	G	Dihydroxyacetone kinase	DAK1	Isoprenoid biosynthesis		1UN8
+COG2377	M	1,6-Anhydro-N-acetylmuramate kinase	AnmK		15901686	3CQY
+COG2378	K	Predicted DNA-binding transcriptional regulator YobV, contains HTH and WYL domains	YobV			
+COG2386	O	ABC-type transport system involved in cytochrome c biogenesis, permease component	CcmB			
+COG2388	R	Predicted acetyltransferase, GNAT superfamily	YidJ			1R57
+COG2390	K	DNA-binding transcriptional regulator LsrR, DeoR family	DeoR		23974133;24893262	2GNP
+COG2391	R	Uncharacterized membrane protein YedE/YeeE, contains two sulfur transport domains	YedE			
+COG2423	E	Ornithine cyclodeaminase/archaeal alanine dehydrogenase, mu-crystallin family	OCDMu	Proline biosynthesis		2I99
+COG2425	S	Uncharacterized conserved protein, contains a von Willebrand factor type A (vWA) domain	ViaA			
+COG2431	E	Lysine export protein LysO/YbjE, DUF340 family	LysO		25845847	
+COG2440	C	Ferredoxin-like protein FixX	FixX			
+COG2453	T	Protein-tyrosine phosphatase	CDC14			1D5R
+COG2501	J	Ribosome-associated protein YbcJ, S4-like RNA-binding protein	YbcJ			1P9K
+COG2509	R	FAD-dependent dehydrogenase				3NLC
+COG2513	G	2-Methylisocitrate lyase and related enzymes, PEP mutase family	PrpB			1XG3
+COG2515	E	1-aminocyclopropane-1-carboxylate deaminase/D-cysteine desulfhydrase, PLP-dependent ACC family	Acd			4D97
+COG2518	O	Protein-L-isoaspartate O-methyltransferase	Pcm		24909784	3LBF
+COG2524	K	Predicted transcriptional regulator, contains C-terminal CBS domains				
+COG2606	J	Cys-tRNA(Pro) deacylase, prolyl-tRNA editing enzyme YbaK/EbsC	EbsC			1DBU
+COG2609	C	Pyruvate dehydrogenase complex, dehydrogenase (E1) component	AceE	Pyruvate oxidation		1L8A
+COG2610	G	H+/gluconate symporter GntT or related permease, GntP/DsdX family	GntT			
+COG2703	T	Hemerythrin				1A7D
+COG2704	G	Anaerobic C4-dicarboxylate transporter	DcuA			
+COG2706	G	6-phosphogluconolactonase, cycloisomerase 2 family	Pgl			1JOF
+COG2716	E	Glycine cleavage system regulator GcvR	GcvR			1U8S
+COG2718	R	Uncharacterized conserved protein YeaH/YhbH, required for sporulation, DUF444 family	YeaH			
+COG2719	D	Stage V sporulation protein SpoVR/YcgB, involved in spore cortex formation (function unknown)	SpoVR			
+COG2723	G	Beta-glucosidase/6-phospho-beta-glucosidase/beta-galactosidase	BglB			4HZ6
+COG2731	G	Beta-galactosidase, beta subunit	EbgC			1JOP
+COG2747	KN	Negative regulator of flagellin synthesis (anti-sigma28 factor)	FlgM			
+COG2755	DI	Lysophospholipase L1 or related esterase. Includes spore coat protein LipC/YcsK	TesA			1BWP
+COG2759	F	Formyltetrahydrofolate synthetase	MIS1			1EG7
+COG2764	C	Zn-dependent glyoxalase, PhnB family	PhnB		28034013	5KEF
+COG2766	T	Predicted Ser/Thr protein kinase	PrkA			
+COG2770	T	HAMP domain	HAMP			
+COG2771	K	DNA-binding transcriptional regulator, CsgD family	CsgD			
+COG2801	X	Transposase InsO and inactivated derivatives	Tra5			
+COG2802	S	Uncharacterized conserved protein, LON_N-like domain, ASCH/PUA-like superfamily	LON/PUA			1ZBO
+COG2804	NUW	Type II secretory pathway ATPase GspE/PulE or T4P pilus assembly pathway ATPase PilB	PulE			4KSR
+COG2805	NW	Type IV pilus assembly protein PilT, pilus retraction ATPase	PilT			5FL3
+COG2812	L	DNA polymerase III, gamma/tau subunits	DnaX			1A5T
+COG2813	J	16S rRNA G1207 methylase RsmC	RsmC	16S rRNA modification		1DUS
+COG2814	G	Predicted arabinose efflux permease AraJ, MFS family	AraJ			4LDS
+COG2816	F	NADH pyrophosphatase NudC, Nudix superfamily	NPY1			
+COG2818	L	3-methyladenine DNA glycosylase Tag	Tag			1LMZ
+COG2820	F	Uridine phosphorylase	Udp	Pyrimidine salvage		1K3F
+COG2821	M	Membrane-bound lytic murein transglycosylase	MltA			2AE0
+COG2823	M	Osmotically-inducible protein OsmY, contains BON domain	OsmY		12878000	
+COG2824	R	Uncharacterized Zn-ribbon-containing protein	PhnA			2AKK
+COG2825	MO	Periplasmic chaperone for outer membrane proteins, Skp family	HlpA			1SG2
+COG2826	X	Transposase and inactivated derivatives, IS30 family	Tra8			
+COG2827	L	Predicted endonuclease, GIY-YIG superfamily	YhbQ			1YWL
+COG2828	C	2-Methylaconitate cis-trans-isomerase PrpF (2-methyl citrate pathway)	PrpF		17567742	2H9F
+COG2829	M	Outer membrane phospholipase A	PldA			1FW2
+COG2832	S	Uncharacterized membrane protein YbaN, DUF454 family	YbaN			
+COG2834	M	Outer membrane lipoprotein-sorting protein	LolA			1IWL
+COG2836	S	Uncharacterized membrane protein, DsbD domain	DsbD		17768248	
+COG2837	P	Periplasmic deferrochelatase/peroxidase EfeB	EfeB			2D3Q
+COG2838	C	Monomeric isocitrate dehydrogenase	IcdM	TCA cycle		1ITW
+COG2840	L	DNA-nicking endonuclease, Smr domain	SmrA		12730195	3QD7
+COG2841	S	Uncharacterized conserved protein YdcH, DUF465 family	YdcH			1ZHC
+COG2844	OT	UTP:GlnB (protein PII) uridylyltransferase	GlnD			
+COG2847	P	Copper(I)-binding protein				1X9L
+COG2853	M	Lipoprotein subunit MlaA of the ABC-type intermembrane phospholipid transporter Mla	MlaA			5NUQ
+COG2854	M	Periplasmic subunit MlaC of the ABC-type intermembrane phospholipid transporter Mla	MlaC		19383799	2QGU
+COG2855	S	Uncharacterized membrane protein YadS, UPF0324 family	YeiH			
+COG2857	C	Cytochrome c1	CYT1			
+COG2859	M	Outer membrane channel-forming protein BP26/OMP28, SIMPL family	SIMPL		23353825;32703422	4HVZ
+COG2860	S	Uncharacterized membrane protein YeiH	YadS			5WUC
+COG2863	C	Cytochrome c553	CytC553			6Q2U
+COG2864	C	Cytochrome b subunit of formate dehydrogenase	FdnI			1KQF
+COG2866	M	Murein tripeptide amidase MpaA	MpaA			1ARL
+COG2867	J	Ribosome association toxin PasT (RatA) of the RatAB toxin-antitoxin module	PasT		21323758	1T17
+COG2869	C	Na+-transporting NADH:ubiquinone oxidoreductase, subunit NqrC	NqrC	Na+-translocating NADH dehydrogenase		4P6V
+COG2870	M	ADP-heptose synthase, bifunctional sugar kinase/adenylyltransferase	RfaE			5X9Q
+COG2871	C	Na+-transporting NADH:ubiquinone oxidoreductase, subunit NqrF	NqrF	Na+-translocating NADH dehydrogenase		4P6V
+COG2872	J	Ser-tRNA(Ala) deacylase AlaX (editing enzyme)	AlaX			2E1B
+COG2873	E	O-acetylhomoserine/O-acetylserine sulfhydrylase, pyridoxal phosphate-dependent	MET17	Methionine biosynthesis		2CTZ
+COG2877	M	3-deoxy-D-manno-octulosonic acid (KDO) 8-phosphate synthase	KdsA	Lipid A biosynthesis		1G7U
+COG2878	C	Na+-translocating ferredoxin:NAD+ oxidoreductase RNF, RnfB subunit	RnfB	Na+-translocating Fd:NADH oxidoreductase	24045950	
+COG2882	N	Flagellar biosynthesis chaperone FliJ	FliJ			3AJW
+COG2884	D	Cell division ATPase FtsE	FtsE			
+COG2885	M	Outer membrane protein OmpA and related peptidoglycan-associated (lipo)proteins	OmpA			1OAP
+COG2888	R	Predicted RNA-binding protein involved in translation, contains  Zn-ribbon domain, DUF1610 family				
+COG2890	J	Methylase of polypeptide chain release factors	HemK			1NV8
+COG2891	M	Cell shape-determining protein MreD	MreD			
+COG2894	D	Septum site-determining ATPase MinD	MinD			4V02
+COG2895	P	Sulfate adenylyltransferase subunit 1, EFTu-like GTPase family	CysN	Cysteine biosynthesis		1ZUN
+COG2896	H	GTP 3',8-cyclase (molybdenum cofactor biosynthesis protein MoaA)	MoaA	Molybdopterin biosynthesis		1TV7
+COG2897	P	3-mercaptopyruvate sulfurtransferase SseA, contains two rhodanese domains	SseA			1BOH
+COG2900	S	Uncharacterized coiled-coil protein SlyX (sensitive to lysis X)	SlyX			3EFG
+COG2901	K	DNA-binding protein Fis (factor for inversion stimulation)	Fis			1ETK
+COG2902	E	NAD-specific glutamate dehydrogenase	Gdh2			
+COG2904	J	NADPH-dependent 7-cyano-7-deazaguanine reductase QueF, N-terminal domain	QueFN			3BP1
+COG2905	T	Signal-transduction protein containing cAMP-binding, CBS, and nucleotidyltransferase domains				
+COG2906	P	Bacterioferritin-associated ferredoxin	Bfd			6E6R
+COG2907	R	Predicted flavin-containing amine oxidase	Ppro0129			
+COG2908	M	UDP-2,3-diacylglucosamine pyrophosphatase LpxH	LpxH			5WLY
+COG2909	K	ATP-, maltotriose- and DNA-dependent transcriptional regulator MalT	MalT			
+COG2911	U	Autotransporter translocation and assembly protein TamB	TamB			5VTG
+COG2912	T	Regulator of sirC expression, contains transglutaminase-like and TPR domains	SirB1			
+COG2913	M	Outer membrane protein assembly factor BamE, lipoprotein component of the BamABCDE complex	BamE			2KM7
+COG2914	V	Putative antitoxin component PasI (RatB) of the RatAB toxin-antitoxin module, ubiquitin-RnfH superfamily	PasI		23055930	2HJ1
+COG2915	XT	Regulator of phage lambda lysogenization HflD, binds to CII and stimulates its degradation	HflD			1QZ4
+COG2916	K	DNA-binding protein H-NS	Hns			1HNR
+COG2917	D	Intracellular septation protein A	YciB			
+COG2918	H	Gamma-glutamylcysteine synthetase	GshA			1V4G
+COG2919	D	Cell division protein FtsB	FtsB			4IFF
+COG2920	J	Sulfur transfer complex TusBCD TusE component, DsrC family (tRNA 2-thiouridine synthesizing protein C)	TusE			1JI8
+COG2921	T	Putative lipoate-binding regulatory protein, UPF0250 family	YbeD		15547281	1RWU
+COG2922	S	Uncharacterized conserved protein Smg, DUF494 family	Smg			
+COG2923	J	Sulfur transfer complex TusBCD TusC component, DsrF family	DsrF			2D1P
+COG2924	PO	Fe-S cluster biosynthesis and repair protein YggX	YggX		24421039	1T07
+COG2925	L	Exonuclease I (degrades ssDNA)	SbcB			1FXX
+COG2926	S	Uncharacterized conserved protein YeeX, DUF496 family	YeeX			
+COG2927	L	DNA polymerase III, chi subunit	HolC			1EM8
+COG2930	I	Lipid-binding SYLF domain, Ysc84/FYVE family	SYLF		21624956	
+COG2931	Q	Ca2+-binding protein, RTX toxin-related			15135544	1AF0
+COG2933	J	23S rRNA C2498 (ribose-2'-O)-methylase RlmM	RlmM	23S rRNA modification		4AUK
+COG2935	O	Arginyl-tRNA--protein-N-Asp/Glu arginylyltransferase	Ate1			
+COG2937	I	Glycerol-3-phosphate O-acyltransferase	PlsB	Phospholipid biosynthesis		
+COG2938	O	Succinate dehydrogenase flavin-adding protein, antitoxin component of the CptAB toxin-antitoxin module	SdhE			1PUZ
+COG2942	G	Mannose or cellobiose epimerase, N-acyl-D-glucosamine 2-epimerase family	YihS			2ZBL
+COG2946	L	DNA relaxase NicK	NicK			4CWC
+COG2947	R	Predicted RNA-binding protein, contains EVE domain	EVE		32652237	1ZCE
+COG2949	M	Uncharacterized periplasmic protein SanA, affects membrane permeability for vancomycin	SanA			
+COG2951	M	Membrane-bound lytic murein transglycosylase B	MltB			1D0K
+COG2956	M	Lipopolysaccharide biosynthesis regulator YciM/LapB, contains six TPR domains and a C-terminal metal-binding domain	LapB		24187084;24266962	4ZLH
+COG2957	E	Agmatine/peptidylarginine deiminase	AguA			1VKP
+COG2959	R	Proteobacterial HemX domain, involved in 2-ketogluconate production (unrelated to B. subtilis HemX, COG0755, no evidence of involvement in heme biosynthesis)	HemX		26256849	
+COG2960	H	Ubiquinone biosynthesis accessory factor UbiK	UbiK		28559279	
+COG2961	J	23S rRNA A2030 N6-methylase RlmJ	RlmJ	23S rRNA modification		2OO3
+COG2962	R	Membrane protein RarD, contains two EamA domains, drug/metabolite transporter family	RarD		26335199	
+COG2963	X	Transposase InsE and inactivated derivatives	InsE		23818957	2JN6
+COG2964	K	Predicted transcriptional regulator YheO, contains PAS and DNA-binding HTH domains	YheO			
+COG2965	L	Primosomal replication protein N	PriB			2PNH
+COG2966	S	Uncharacterized membrane protein YjjP, DUF1212 family	YjjP			
+COG2967	P	Uncharacterized conserved protein ApaG affecting Mg2+/Co2+ transport	ApaG			1TZA
+COG2968	S	Uncharacterized conserved protein YggE, contains kinase-interacting SIMPL domain	YggE			4HVZ
+COG2969	O	Stringent starvation protein B, binds SsrA peptide	SspB			1OU8
+COG2971	G	BadF-type ATPase, related to human N-acetylglucosamine kinase	BadF		17954692;12761179;12761179	
+COG2972	T	Sensor histidine kinase YesM	YesM			
+COG2973	K	Trp operon repressor	TrpR			1CO0
+COG2974	L	DNA recombination-dependent growth factor RdgC	RdgC			2OWL
+COG2975	O	Fe-S-cluster formation regulator IscX/YfhJ	IscX		16698547	1UJ8
+COG2976	T	Putative negative regulator of RcsB-dependent stress response, UPF0070 family	YfgM		23091052	
+COG2978	H	p-Aminobenzoyl-glutamate transporter AbgT	AbgT		17307853	4R0C
+COG2979	S	Uncharacterized membrane protein YebE, DUF533 family	YebE			
+COG2980	M	Outer membrane lipoprotein LptE/RlpB (LPS assembly)	LptE			2JXP
+COG2981	EP	Sulfate transporter CysZ	CysZ		24657232	3TX3
+COG2982	M	Uncharacterized conserved protein AsmA involved in outer membrane biogenesis	AsmA			
+COG2983	R	Uncharacterized cysteine cluster protein YcgN, CxxCxxCC family	YcgN			
+COG2984	R	ABC-type uncharacterized transport system, periplasmic component				3LFT
+COG2985	R	Uncharacterized membrane protein YbjL, putative transporter	YbjL			
+COG2986	E	Histidine ammonia-lyase	HutH			1B8F
+COG2987	E	Urocanate hydratase	HutU			1UWK
+COG2988	E	Succinylglutamate desuccinylase	AstE			1YW4
+COG2989	M	Murein L,D-transpeptidase YcbB/YkuD	YcbB		18456808	6NTW
+COG2990	S	Outer membrane protein VirK/YbjX involved in antimicrobial peptide resistance, DUF535 family	VirK			
+COG2991	CO	Na+-NQR maturation protein NqrM	NqrM	Na+-translocating NADH dehydrogenase	26644436	
+COG2992	R	Uncharacterized FlgJ-related protein	Bax			
+COG2993	C	Cbb3-type cytochrome oxidase, cytochrome c subunit FixO	CcoO			3MK7
+COG2995	M	Intermembrane transporter PqiABC subunit PqiA	PqiA		27795327	
+COG2996	R	Predicted RNA-binding protein YitL, contains S1 domains, virulence factor B family	CvfB			3GO5
+COG2998	P	ABC-type tungstate transport system, permease component TupA	TupB			
+COG2999	O	Glutaredoxin 2	GrxB			1G7O
+COG3000	I	Sterol desaturase/sphingolipid hydroxylase, fatty acid hydroxylase superfamily	ERG3			4ZR0
+COG3001	G	Fructosamine-3-kinase	FN3K			3F7W
+COG3004	CP	Na+/H+ antiporter NhaA	NhaA		25746996	1ZCD
+COG3005	C	Tetraheme cytochrome c subunit NapC of nitrate or TMAO reductase	NapC			
+COG3006	D	Chromosome condensin MukBEF, kleisin-like MukF subunit	MukF			1T98
+COG3007	I	Trans-2-enoyl-CoA reductase				3S8M
+COG3008	M	Intermembrane transporter PqiABC subunit PqiB	PqiB		27795327;28819315	5UVN
+COG3009	M	Intermembrane transporter PqiABC lipoprotein subunit PqiC	PqiC		27795327	6OSX
+COG3011	R	Predicted thiol-disulfide oxidoreductase YuxK, DCC family	YuxK		15236740	
+COG3012	S	Uncharacterized conserved protein YchJ, contains N- and C-terminal SEC-C domains	YchJ			2I9W
+COG3013	S	Uncharacterized conserved protein YfbU, UPF0304 family	YfbU			1WPB
+COG3014	S	Uncharacterized conserved protein				
+COG3015	MV	Uncharacterized lipoprotein NlpE involved in copper resistance	CutF			2Z4H
+COG3016	R	Putative heme-binding protein PhuW	PhuW		16950397	2G5G
+COG3017	M	Outer membrane lipoprotein LolB, involved in outer membrane biogenesis	LolB			1IWM
+COG3018	N	Flagellar basal body lipoprotein FlgP, LPP20 family	FlgP		17041040;19592588;30559113	
+COG3019	S	Uncharacterized metal-binding protein, DUF411 family				
+COG3021	R	Uncharacterized conserved protein YafD, endonuclease/exonuclease/phosphatase (EEP) superfamily	YafD			
+COG3022	L	DNA-binding protein YaaA associated with the oxidative stress response	YaaA		21378183;32796037	5CAJ
+COG3023	M	N-acetyl-anhydromuramyl-L-alanine amidase AmpD	AmpD			2Y28
+COG3024	L	Endogenous inhibitor of DNA gyrase, YacG/DUF329 family	YacG		18586829	1LV3
+COG3025	P	Inorganic triphosphatase YgiF, contains CYTH and CHAD domains	PPPi		22984449	5A60
+COG3026	T	RseB, negative regulator of sigma E activity	RseB			2P4B
+COG3027	D	Cell division protein ZapA, inhibits GTPase activity of FtsZ	ZapA			1T3U
+COG3028	J	Ribosomal 50S subunit-associated protein YjgA, DUF615 family	YjgA		16980477	2P0T
+COG3029	C	Fumarate reductase subunit C	FrdC			4KX6
+COG3030	R	FxsA protein affecting phage T7 exclusion by the F plasmid, UPF0716 family	FxsA			
+COG3031	U	Type II secretory pathway, component PulC	PulC			2LNV
+COG3033	E	Tryptophanase	TnaA			1AX4
+COG3034	M	Murein L,D-transpeptidase YafK	YafK			4XZZ
+COG3036	J	Stalled ribosome alternative rescue factor ArfA	ArfA			
+COG3037	G	Ascorbate-specific PTS system IIC component UlaA	UlaA			4RP8
+COG3038	C	Cytochrome b561	CybB			5OC0
+COG3040	M	Bacterial lipocalin Blc	Blc			1QWD
+COG3042	R	Putative hemolysin	Hlx			
+COG3043	CP	Nitrate reductase cytochrome c-type subunit NapB	NapB			1JNI
+COG3044	R	Predicted ATPase of the ABC class				4YIX
+COG3045	T	Periplasmic catabolite regulation protein CreA (function unknown)	CreA			
+COG3046	R	Uncharacterized conserved protein related to deoxyribodipyrimidine photolyase				3ZXS
+COG3047	M	Outer membrane protein OmpW	OmpW			2F1T
+COG3048	E	D-serine dehydratase	DsdA			3R0Z
+COG3050	L	DNA polymerase III, psi subunit	HolD			3SXU
+COG3054	R	Predicted transcriptional regulator YtfJ	YtfJ			
+COG3056	S	Uncharacterized lipoprotein YajG	YajG			
+COG3057	L	Negative regulator of replication initiation SeqA	SeqA			3FMT
+COG3060	KE	Transcriptional regulator MetJ (met regulon)	MetJ			1CMA
+COG3061	D	Cell division protein YtfB/OapA (opacity-associated protein A)	OapA		29686141	
+COG3062	O	Cytoplasmic chaperone NapD for the signal peptide of periplasmic nitrate reductase NapAB	NapD		24314029	2JSX
+COG3063	NW	Type IV pilus assembly protein PilF/PilW	PilF		16403447	2VQ2
+COG3064	M	Membrane protein TolA involved in colicin uptake	TolA			1S62
+COG3065	M	Starvation-inducible outer membrane lipoprotein Slp	Slp			
+COG3066	L	DNA mismatch repair protein MutH	MutH			1AZO
+COG3067	CP	Na+/H+ antiporter NhaB	NhaB			
+COG3068	S	Uncharacterized conserved protein YjaG, DUF416 family	YjaG			2Q9R
+COG3069	C	C4-dicarboxylate transporter DcuC	DcuC			
+COG3070	K	Transcriptional regulator of competence genes, TfoX/Sxy family	TfoX			2OD0
+COG3071	S	Uncharacterized protein HemY, contains HemY_N domain and TPR repeats (unrelated to protoporphyrinogen oxidase HemY)	HemYx			
+COG3072	T	Adenylate cyclase, class I	CyaA			
+COG3073	T	RseA, negative regulator of sigma E activity	RseA			1OR7
+COG3074	D	Cell division protein ZapB, interacts with FtsZ	ZapB			2JEE
+COG3076	J	Regulator of RNase E activity RraB	RraB			1NXI
+COG3078	J	Ribosome assembly protein YihI, activator of Der GTPase	YihI		20434458	
+COG3079	S	Uncharacterized conserved protein YgfB, UPF0149 family	YgfB			1IZM
+COG3080	C	Fumarate reductase subunit D	FrdD			1KF6
+COG3081	L	dsDNA-binding nucleoid-associated protein YejK/NdpA	NdpA		24043617	
+COG3082	S	Uncharacterized conserved protein YejL, UPF0352 family	YejL			2JPQ
+COG3083	MT	Periplasmic protein PbgA/YejM, regulator of the LPS biosynthesis, AlkP superfamily	YejM		31611279;32291302;32540932	5I5D
+COG3084	S	Uncharacterized conserved protein YihD, DUF1040 family	YihD			2KO6
+COG3085	S	Uncharacterized conserved protein YifE, UPF0438 family	YifE			
+COG3086	T	RseC, positive regulator of sigma E activity	RseC			
+COG3087	D	Cell division protein FtsN	FtsN			1UTA
+COG3088	CO	Cytochrome c-type biogenesis protein CcmH/NrfF	NrfF			2HL7
+COG3089	S	Uncharacterized conserved protein YheU, UPF0270 family	YheU			1Y0N
+COG3090	G	TRAP-type C4-dicarboxylate transport system, small permease component YiaM	DctM			
+COG3091	R	Predicted Zn-dependent metalloprotease, SprT family	SprT			
+COG3092	S	Uncharacterized membrane protein YfbV, UPF0208 family	YfbV			
+COG3094	S	Uncharacterized membrane protein SirB2	SirB2			
+COG3095	D	Chromosome condensin MukBEF, MukE localization factor	MukE			3RPU
+COG3096	D	Chromosome condensin MukBEF, ATPase and DNA-binding subunit MukB	MukB			1QHL
+COG3097	S	Uncharacterized conserved protein YqfB, UPF0267 family	YqfB			1TE7
+COG3098	S	Uncharacterized conserved protein YqcC, DUF446 family	YqcC			2HGK
+COG3099	S	Uncharacterized conserved protein YciU, UPF0263 family	YciU			1NNV
+COG3100	S	Uncharacterized conserved protein YcgL, UPF0745 family	YcgL		17221885	2H7A
+COG3101	J	Elongation factor P hydroxylase EpmC (EF-P beta-lysylation pathway)	EpmC			3WTR
+COG3102	R	Uncharacterized conserved protein YecM, predicted metalloenzyme	YecM		12660999	1K4N
+COG3103	R	Uncharacterized conserved protein YgiM, contains N-terminal SH3 domain, DUF1202 family	YgiM			2KQ8
+COG3104	E	Dipeptide/tripeptide permease	PTR2			2XUT
+COG3105	S	Uncharacterized membrane-anchored protein YhcB, DUF1043 family	YhcB			
+COG3106	T	Ras-like GTP-binding stress-induced protein YcjX,  DUF463 family	YcjX		31202886	6NZ4
+COG3107	M	Outer membrane lipoprotein LpoA, binds and activates PBP1a	LpoA		21183074	2MHK
+COG3108	S	Uncharacterized conserved protein YcbK, DUF882 family	YcbK			
+COG3109	T	sRNA-binding protein ProQ	ProQ			1DVO
+COG3110	S	Uncharacterized conserved protein YccT, UPF0319 family	YccT			
+COG3111	S	Predicted periplasmic protein YdeI with OB-fold, BOF family	YdeI		15178340	1NNX
+COG3112	S	Uncharacterized conserved protein YacL, UPF0231 family	YacL			
+COG3113	M	Binding protein subunit MlaB of the ABC-type intermembrane phospholipid transporter Mla, contains STAS domain	MlaB			
+COG3114	U	Heme exporter protein D	CcmD			
+COG3115	D	Cell division protein ZipA, interacts with FtsZ	ZipA			1F46
+COG3116	D	Cell division protein FtsL, interacts with FtsB and FtsQ	FtsL			
+COG3117	M	Lipopolysaccharide export system protein LptC	YrbK			3MY2
+COG3118	O	Chaperedoxin CnoX, contains thioredoxin-like and TPR-like domains, YbbN/TrxSC family	CnoX		21498507;29754824	3QDN
+COG3119	P	Arylsulfatase A or related enzyme, AlkP superfamily	AslA			1E1Z
+COG3120	L	Macrodomain Ter protein organizer, MatP/YcbG family	MatP			3VEA
+COG3121	W	P pilus assembly protein, chaperone PapD	FimC			1BF8
+COG3122	S	Uncharacterized conserved protein YaiL, DUF2058 family	YaiL			
+COG3123	F	Pyrimidine/purine nucleoside phosphorylase YaiE/PpnP, UPF0345/DUF1255 family	PpnP		27941785	2OYZ
+COG3124	I	Acyl carrier protein phosphodiesterase	AcpH		16107329	
+COG3125	C	Heme/copper-type cytochrome/quinol oxidase, subunit 4	CyoD			
+COG3126	S	Uncharacterized lipoprotein YbaY	YbaY			5WEC
+COG3127	Q	Predicted ABC-type transport system involved in lysophospholipase L1 biosynthesis, permease component	YbbP			
+COG3129	J	23S rRNA A1618 N6-methylase RlmF	RlmF	23S rRNA modification	18021804	2H00
+COG3130	J	Ribosome modulation factor	Rmf			2JRM
+COG3132	S	Uncharacterized conserved protein YceH, UPF0502 family	YceH			3BZ6
+COG3133	M	Outer membrane lipoprotein SlyB	SlyB			
+COG3134	S	Uncharacterized conserved protein YcfJ, contains glycine zipper 2TM domain	YcfJ			
+COG3137	M	Putative salt-induced outer membrane protein YdiY	YdiY			
+COG3138	E	Arginine/ornithine N-succinyltransferase beta subunit	AstA			1YLE
+COG3139	S	Uncharacterized conserved protein YeaC, DUF1315 family	yeaC			
+COG3140	S	Uncharacterized conserved protein YoaH, UPF0181 family	yoaH		20729861;23239623;22706199	
+COG3141	L	dsDNA-binding SOS-regulon protein YebG, induction by DNA damage requires cAMP	YebG		9368369;21697094	3ERM
+COG3142	P	Copper homeostasis protein CutC	CutC			1TWD
+COG3143	NT	Phosphoaspartate phosphatase CheZ, dephosphorylates CheY~P	CheZ			1KMI
+COG3144	N	Flagellar hook-length control protein FliK	FliK			2RRL
+COG3145	L	Alkylated DNA repair dioxygenase AlkB	AlkB			3KHC
+COG3147	D	Cell division protein DedD (periplasmic protein involved in septation)	DedD			
+COG3148	J	tRNA U47 aminocarboxypropyltransferaseTapT/TuaA/ YfiP, DTW domain	TapT		31804502;31863583	
+COG3149	U	Type II secretory pathway, component PulM	PulM			1UV7
+COG3150	R	Predicted esterase YcpF, UPF0227 family	YcfP			4FLE
+COG3151	S	Uncharacterized conserved protein YqiB, DUF1249 family	yqiB			
+COG3152	S	Uncharacterized membrane protein YhaH, DUF805 family	yhaH			
+COG3153	R	Predicted N-acetyltransferase YhbS	yhbS			4ZBG
+COG3154	H	Ubiquinone biosynthesis accessory factor UbiT, lipid carrier SCP2 domain	UbiT		31289180	1C44
+COG3155	V	Glyoxalase ElbB, DJ-1 superfamily	ElbB		26678554	1VHQ
+COG3156	U	Type II secretory pathway, component PulK	PulK			5VTM
+COG3157	U	Type VI protein secretion system component Hcp (secreted cytotoxin)	Hcp			1Y12
+COG3159	S	Uncharacterized conserved protein YigA, DUF484 family	YigA			3E98
+COG3160	K	Regulator of sigma D	Rsd			2P7V
+COG3161	H	4-hydroxybenzoate synthetase (chorismate-pyruvate lyase)	UbiC	Ubiquinone biosynthesis		1FW9
+COG3164	S	Uncharacterized conserved protein YhdP, contains DUF3971 and AsmA2 domains	YhdR			
+COG3165	H	Ubiquinone biosynthesis protein UbiJ, contains SCP2 domain	UbiJ		24142253;28559279	
+COG3166	NW	Type IV pilus assembly protein PilN	PilN			
+COG3167	NW	Type IV pilus assembly protein PilO	PilO			2RJZ
+COG3168	NW	Type IV pilus assembly protein PilP	PilP			2IVW
+COG3170	NW	Type IV pilus assembly protein FimV	FimV			
+COG3171	S	Uncharacterized conserved protein YggL, DUF469 family	YggL			
+COG3174	P	Membrane component of predicted Mg2+ transport system, contains DUF4010 domain	MgtC			
+COG3175	CO	Cytochrome c oxidase assembly protein Cox11	COX11			1SO9
+COG3176	R	Putative hemolysin				
+COG3181	C	Tripartite-type tricarboxylate transporter, extracytoplasmic receptor component TctC	TctC			2DVZ
+COG3182	S	PepSY-associated TM region	PiuB		15124630	
+COG3185	ER	4-hydroxyphenylpyruvate dioxygenase and related hemolysins	HppD			
+COG3186	E	Phenylalanine-4-hydroxylase	PhhA			1PHZ
+COG3187	O	Heat shock protein HslJ	HslJ			2KTS
+COG3188	NW	Outer membrane usher protein FimD/PapC	FimD			2KT6
+COG3190	N	Flagellar biogenesis protein FliO	FliO			
+COG3197	O	Cytochrome oxidase maturation protein, CcoS/FixS family	FixS			
+COG3198	S	Uncharacterized conserved protein				
+COG3201	H	Nicotinamide riboside transporter PnuC	PnuC			4QTN
+COG3203	M	Outer membrane porin OmpC/OmpF/PhoE	OmpC			1PHO
+COG3205	S	Uncharacterized membrane protein, DUF2061 family			15901686	
+COG3206	M	Exopolysaccharide export protein/domain GumC/Wzc1	GumC		15003255;23089617	
+COG3209	R	Uncharacterized conserved protein RhaS, contains 28 RHS repeats	RhsA			4IGL
+COG3211	R	Secreted phosphatase, PhoX family	PhoX			3ZWU
+COG3212	O	PepSY domain containing protein, regulator of zincin peptidase activity	YkoI		15124630	4EXR
+COG3213	T	Nitric oxide response protein NnrS	NnrS		26452555;29934335;31481951	
+COG3216	S	Uncharacterized conserved protein, DUF2062 family				
+COG3217	FV	N-hydroxylaminopurine reductase subunit YcbX, contains MOSC domain	YcbX		18312271;20118259	
+COG3220	S	Uncharacterized conserved protein, UPF0276 family				3BWW
+COG3221	P	ABC-type phosphate/phosphonate transport system, periplasmic component	PhnD			3S4U
+COG3227	O	Zn-dependent metalloprotease (Neutral protease B)	LasB			3NQY
+COG3232	E	5-carboxymethyl-2-hydroxymuconate isomerase	HpaF			1OTG
+COG3235	S	Uncharacterized membrane protein				
+COG3236	HV	N-glycosidase YbiA/RibX (riboflavin biosynthesis, damage control), NADAR superfamily	RibX		22399070;25431972	2B3W
+COG3240	IR	Phospholipase/lecithinase/hemolysin				6JL1
+COG3241	C	Azurin	BlueCu			
+COG3242	S	Uncharacterized conserved protein YjeT, DUF2065 family	yjeT			
+COG3243	I	Poly-beta-hydroxybutyrate synthase	PhaC			5XAV
+COG3245	C	Cytochrome c5	CytC5			1CC5
+COG3246	S	Uncharacterized conserved protein, DUF849 family				3C6C
+COG3248	M	Nucleoside-specific outer membrane channel protein Tsx	Tsx			1TLW
+COG3249	S	Uncharacterized conserved protein, DUF2066 domain				
+COG3250	G	Beta-galactosidase/beta-glucuronidase	LacZ		19291314	5N6U
+COG3258	P	Thiosulfate dehydrogenase TsdA, contains C-terminal cytochrome c domain	TsdA		32457501	
+COG3263	CP	NhaP-type Na+/H+ and K+/H+ antiporter with C-terminal TrkAC and CorC domains	NhaP2			
+COG3264	M	Small-conductance mechanosensitive channel MscK	MscK			
+COG3265	G	Gluconate kinase	GntK	Non-phosphorylated Entner-Doudoroff pathway		1KO4
+COG3266	D	Cell division protein DamX, binds to the septal ring, contains C-terminal SPOR domain	DamX			
+COG3267	UW	Type II secretory pathway ATPase component GspA/ExeA/MshM	ExeA		21378198	
+COG3268	S	Uncharacterized conserved protein, related to short-chain dehydrogenases				
+COG3270	J	Ribosome biogenesis protein, NOL1/NOP2/FMU family	Ncl1		9767141	2FRX
+COG3272	S	Uncharacterized conserved protein YbgA, DUF1722 family	YbgA			
+COG3274	M	Surface polysaccharide O-acyltransferase WecH	WecH		16936038	
+COG3275	T	Sensor histidine kinase, LytS/YehU family	LytS			
+COG3278	C	Cbb3-type cytochrome oxidase, subunit 1	CcoN			3MK7
+COG3279	KT	DNA-binding response regulator, LytR/AlgR family	LytT			3BS1
+COG3283	KE	Transcriptional regulator TyrR of aromatic amino acids metabolism	TyrR			1G2H
+COG3284	K	Transcriptional regulator DhaR of acetoin/glycerol metabolism	AcoR			4LRX
+COG3287	T	FIST domain protein MJ1623, contains FIST_N and FIST_C domains	FIST		17855421	
+COG3288	C	NAD/NADP transhydrogenase alpha subunit	PntA			1F8G
+COG3290	T	Sensor histidine kinase DipB regulating citrate/malate metabolism	CitA			
+COG3291	S	Uncharacterized conserved protein, PKD repeat domain				2KZW
+COG3292	T	Periplasmic ligand-binding sensor domain				4A2L
+COG3295	S	Uncharacterized conserved protein				
+COG3297	U	Type II secretory pathway, component PulL	PulL		11679764	2W7V
+COG3301	P	Nitrite/polysulfide reductase, membrane component NrfD/PsrC	NrfD		11856339;22040142	
+COG3302	C	DMSO reductase anchor subunit DmsC	DmsC			
+COG3303	P	Formate-dependent nitrite reductase, periplasmic cytochrome c552 subunit	NrfA			2J7A
+COG3304	S	Uncharacterized membrane protein YccF, DUF307 family	YccF			
+COG3306	M	Glycosyltransferase involved in LPS biosynthesis, GR25 family				
+COG3307	M	O-antigen ligase	RfaL			
+COG3308	S	Uncharacterized membrane protein				
+COG3310	S	Uncharacterized conserved protein, DUF1415 family				
+COG3311	KX	DNA-binding transcriptional regulator AlpA	AlpA			
+COG3312	C	FoF1-type ATP synthase accessory protein AtpI	AtpI	FoF1-type ATP synthase	18083842;23123906	
+COG3313	R	Predicted Fe-S protein YdhL, DUF1289 family	YdhL			
+COG3314	DE	Spore dipicolinate transporter SpoVV/YjiH/YlbJ, contains nucleoside recognition GATE domain	SpoVV		28945739	
+COG3315	Q	O-Methyltransferase involved in polyketide biosynthesis	YktD			1RJD
+COG3317	M	Outer membrane beta-barrel protein assembly factor BamC	BamC		21823654;28760846	2LAE
+COG3318	S	Uncharacterized conserved protein YecA, UPF0149 family, contains C-terminal Zn-binding SEC-C motif	YecA			
+COG3322	T	Extracellular (periplasmic) sensor domain CHASE (specificity unknown)	CHASE4			
+COG3324	R	Lactoylglutathione lyase-related enzyme, vicinal oxygen chelate (VOC) family	VOC		31710815	3OXH
+COG3325	G	Chitinase, GH18 family	ChiA			1E15
+COG3333	R	TctA family transporter			14499931	
+COG3338	P	Carbonic anhydrase	Cah		12730195	1KOP
+COG3339	S	Uncharacterized membrane protein YkvA, DUF1232 family	YkvA			
+COG3340	E	Peptidase E	PepE			1FY2
+COG3345	G	Alpha-galactosidase	GalA			2XN0
+COG3346	O	Cytochrome oxidase assembly protein ShyY1	Shy1			
+COG3367	R	Uncharacterized conserved protein, NAD-dependent epimerase/dehydratase family				2G0T
+COG3369	S	Uncharacterized conserved protein, contains Zn-finger domain of CDGSH type				2QD0
+COG3381	O	Cytoplasmic chaperone TorD involved in molybdoenzyme TorA maturation	TorD			1N1C
+COG3383	R	Predicted molibdopterin-dependent oxidoreductase YjgC	YjgC			1AA6
+COG3394	G	Chitooligosaccharide deacetylase ChbG, YdjC/CelG family	ChbG		18177738;22797760	2I5I
+COG3397	R	Predicted carbohydrate-binding protein, contains CBM5 and CBM33 domains				4YN1
+COG3408	G	Glycogen debranching enzyme (alpha-1,6-glucosidase)	GDB1			5D06
+COG3414	G	Phosphotransferase system, galactitol-specific IIB component	SgaB			5GQS
+COG3417	M	Outer membrane lipoprotein LpoB, binds and activates PBP1b	LpoB			4Q6L
+COG3418	NU	Flagellar biosynthesis/type III secretory pathway chaperone FlgN	FlgN			2FUP
+COG3434	T	c-di-GMP phosphodiesterase YuxH/PdeH, contains EAL and HDOD domains	YuxH		23893111	
+COG3437	T	Response regulator c-di-GMP phosphodiesterase, RpfG family, contains REC and HD-GYP domains	RpfG			
+COG3439	S	Uncharacterized conserved protein, DUF302 family				1J3M
+COG3445	H	Autonomous glycyl radical cofactor GrcA	GrcA			6OWR
+COG3448	T	CBS-domain-containing membrane protein				
+COG3449	L	DNA gyrase inhibitor GyrI/SbmC	SbmC			1JYH
+COG3452	T	Extracellular (periplasmic) sensor domain CHASE (specificity unknown)	CHASE			
+COG3455	U	Type VI protein secretion system component TssL/VasF/DotU	DotU		25471186	3U66
+COG3456	TU	Predicted component of the type VI protein secretion system, contains a FHA domain			16698547	1DMZ
+COG3459	G	Cellobiose phosphorylase			17307853	1V7V
+COG3467	V	Nitroimidazole reductase NimA or a related FMN-containing flavoprotein, pyridoxamine 5'-phosphate oxidase superfamily	NimA			1W3O
+COG3469	G	Chitinase	Chi1			4AXN
+COG3474	C	Cytochrome c2	Cyc7			1YEA
+COG3475	I	Phosphorylcholine metabolism protein LicD	LicD			
+COG3485	Q	Protocatechuate 3,4-dioxygenase beta subunit	PcaH			1DLM
+COG3487	S	Imelysin-like iron-regulated protein IrpA, duplicated M75 peptidase-like domain	IrpA		21799754	
+COG3488	R	Uncharacterized conserved protein with two CxxC motifs, DUF1111 family				
+COG3489	R	Imelysin-like iron-regulated protein IrpA, duplicated M75 peptidase-like domain	IrpA2		21799754	
+COG3490	S	Uncharacterized conserved protein, DUF1513 domain				
+COG3491	Q	Isopenicillin N synthase and related dioxygenases	PcbC			1BK0
+COG3492	S	Uncharacterized conserved protein, DUF1244 family				2O35
+COG3495	S	Uncharacterized conserved protein, DUF3299 family			21378183	4HSP
+COG3496	S	Uncharacterized conserved protein, DUF1365 family				
+COG3501	UXR	Uncharacterized conserved protein VgrG, implicated in type VI secretion and phage assembly	VgrG		16980477	6SJL
+COG3508	Q	Homogentisate 1,2-dioxygenase	HmgA			1EY2
+COG3515	U	Type VI protein secretion system component TssA1/VasJ/EvfE, contains ImpA_N domain	TssA1			6RIU
+COG3516	U	Predicted component TssA of the type VI protein secretion system	TssB			5N8N
+COG3517	U	Predicted component TssB of the type VI protein secretion system, VipA/VipB/TssB family				5MYU
+COG3518	U	Predicted component of the type VI protein secretion system				
+COG3519	U	Type VI protein secretion system component VasA	VasA			
+COG3520	U	Predicted component of the type VI protein secretion system				6N38
+COG3521	U	Predicted component of the type VI protein secretion system				3RX9
+COG3522	U	Predicted component of the type VI protein secretion system				5M2Y
+COG3523	U	Type VI protein secretion system component VasK	IcmF			
+COG3525	G	N-acetyl-beta-hexosaminidase	Chb		18063573	3RPM
+COG3526	R	Predicted selenoprotein, Rdx family				2FA8
+COG3528	S	Uncharacterized conserved protein, DUF2219 family				3FID
+COG3529	R	Predicted nucleic-acid-binding protein, contains Zn-ribbon domain				
+COG3530	S	Uncharacterized conserved protein, DUF3820 family				
+COG3531	O	Predicted protein-disulfide isomerase, contains CxxC motif			24314029	5HFG
+COG3540	P	Phosphodiesterase/alkaline phosphatase D	PhoD			2YEQ
+COG3547	X	Transposase				
+COG3550	T	Serine/threonine protein kinase HipA, toxin component of the HipAB toxin-antitoxin module	HipA			2WIU
+COG3568	R	Metal-dependent hydrolase, endonuclease/exonuclease/phosphatase family	ElsH		15178340	
+COG3571	R	Predicted hydrolase of the alpha/beta-hydrolase fold				
+COG3593	L	Predicted ATP-dependent endonuclease of the OLD family, contains P-loop ATPase and TOPRIM domains	YbjD			
+COG3604	KT	FhlA-type transcriptional regulator, contains GAF, AAA-type ATPase, and DNA-binding Fis domains	FhlA			
+COG3605	T	Signal transduction protein containing GAF and PtsI domains	PtsP			
+COG3608	R	Predicted deacylase				3CDX
+COG3610	S	Uncharacterized membrane protein YjjB, DUF3815 family	YjjB			
+COG3614	T	Extracytoplasmic sensor domain CHASE1 (specificity unknown)	CHASE1			3T4J
+COG3619	S	Uncharacterized membrane protein YoaK, UPF0700 family	YoaK			
+COG3620	K	Predicted transcriptional regulator, contains an XRE-type HTH domain (archaeal members contain CBS pair)	AF2118			
+COG3630	C	Na+-transporting oxaloacetate/methylmalonyl-CoA decarboxylase, gamma subunit	OadG			
+COG3631	R	Ketosteroid isomerase-related protein	YesE			1Z1S
+COG3633	E	Na+/serine and Na+/threonine symporter SstT	SstT			
+COG3634	V	Alkyl hydroperoxide reductase subunit AhpF	AhpF			4YKG
+COG3637	M	Opacity protein LomR and related surface antigens	LomR			1Q9F
+COG3647	S	Uncharacterized membrane protein YjdF	YjdF			
+COG3650	S	Uncharacterized membrane protein				
+COG3656	S	Predicted periplasmic protein				
+COG3667	P	Uncharacterized conserved protein involved in copper resistance	PcoB			
+COG3668	X	Plasmid stabilization system protein ParE	ParE			3KXE
+COG3672	O	Predicted transglutaminase-like protein				4FGO
+COG3675	I	Predicted lipase	Lip2			1DT3
+COG3677	X	Transposase InsA	InsA			
+COG3678	O	Periplasmic chaperone Spy, Spy/CpxP family	CpxP			3ITF
+COG3681	E	L-cysteine desulfidase YhaM	CdsB		21169490	
+COG3691	S	Uncharacterized conserved protein YfcZ, UPF0381/DUF406 family	YfcZ			2JZ5
+COG3695	K	Alkylated DNA nucleotide flippase Atl1, participates in nucleotide excision repair, Ada-like DNA-binding domain	Atl1		19516334	2KIF
+COG3696	P	Cu/Ag efflux pump CusA	CusA			3K07
+COG3706	TK	Two-component response regulator, PleD family, consists of two REC domains and a diguanylate cyclase (GGDEF) domain	PleD			1W25
+COG3707	TK	Two-component response regulator, AmiR/NasT family, consists of REC and RNA-binding antiterminator (ANTAR) domains	AmiR		16936038	1QO0
+COG3708	K	Predicted transcriptional regulator YdeE, contains AraC-type DNA-binding domain	YdeE			
+COG3710	K	DNA-binding winged helix-turn-helix (wHTH) domain	CadC1			
+COG3713	M	Outer membrane scaffolding protein for murein synthesis, MipA/OmpV family	OmpV			
+COG3714	S	Uncharacterized membrane protein YhhN	YhhN			
+COG3721	P	Putative heme iron utilization protein	HugX			2HQV
+COG3722	K	DNA-binding transcriptional regulator, MltR family	MtlR			3BRJ
+COG3726	S	Uncharacterized membrane protein Smp affecting hemolysin expression	AhpA			
+COG3735	S	Uncharacterized conserved protein YbaP, TraB family	TraB			
+COG3745	UW	Flp pilus assembly protein CpaB	CpaB			
+COG3751	JO	Proline 4-hydroxylase (includes Rps23 Pro-64 3,4-dihydroxylase Tpa1), contains SM-20 domain	EGL9			2G19
+COG3755	S	Uncharacterized conserved protein YecT, DUF1311 family	YecT			3GI7
+COG3766	S	Uncharacterized membrane protein YjfL, UPF0719 family	YjfL			
+COG3768	S	Uncharacterized membrane protein YcjF, UPF0283 family	YcjF			
+COG3770	M	Murein endopeptidase MepA (D-alanyl-D-alanine-endopeptidase)	MepA			1TZP
+COG3771	S	Lipopolysaccharide assembly protein YciS/LapA, DUF1049 family	YciS		24722986	
+COG3776	S	Uncharacterized conserved protein YhhL, DUF1145 family	YhhL			
+COG3782	S	Uncharacterized conserved protein, DUF1853 domain				
+COG3783	C	Soluble cytochrome b562	CybC			1APC
+COG3788	S	Uncharacterized membrane protein YecN, MAPEG domain	YecN			
+COG3790	S	Predicted membrane protein, encoded in cydAB operon	YbgE			
+COG3791	S	Uncharacterized conserved protein				1X6M
+COG3800	R	Predicted transcriptional regulator				6CYJ
+COG3803	S	Uncharacterized conserved protein, DUF924 family				2I6H
+COG3805	Q	Aromatic ring-cleaving dioxygenase	DodA			2NYH
+COG3806	T	Anti-sigma factor ChrR, cupin superfamily	ChrR			2Q1Z
+COG3832	I	Chalcone/flavanone-binding protein YndB, AHSA1/START/SRPBCC domain	YndB		20818668	2KTE
+COG3833	G	ABC-type maltose transport system, permease component MalG	MalG			2R6G
+COG3835	KT	Sugar diacid utilization regulator CdaR	CdaR			
+COG3839	G	ABC-type sugar transport system, ATPase component MalK	MalK			2ONK
+COG3840	H	ABC-type thiamine transport system, ATPase component ThiQ	ThiQ			
+COG3842	E	ABC-type Fe3+/spermidine/putrescine transport systems, ATPase component	PotA			1Z47
+COG3847	UW	Flp pilus assembly protein, pilin Flp	Flp			
+COG3850	T	Signal transduction histidine kinase NarQ, nitrate/nitrite-specific	NarQ			
+COG3851	T	Signal transduction histidine kinase UhpB, glucose-6-phosphate specific	UhpB			
+COG3852	T	Signal transduction histidine kinase NtrB, nitrogen specific	NtrB		23893111	
+COG3911	R	Predicted ATPase				
+COG3913	TU	Regulator of T6SS expression TagF, TagF/ImpM/SciT family (unrelated to teichoic acid polymerase TagF of B.subtilis, COG1887)	SciT		30659530	2QNU
+COG3915	S	Uncharacterized conserved protein				
+COG3923	L	Primosomal replication protein N''	PriC			2NCJ
+COG3930	S	Uncharacterized conserved protein, DUF1704 domain				
+COG3934	G	Endo-1,4-beta-mannosidase				3PZ9
+COG3938	E	Proline racemase/hydroxyproline epimerase	PrdF		17849014	1TM0
+COG3945	R	Hemerythrin domain				
+COG3950	R	Predicted ATP-binding protein involved in virulence				
+COG3951	N	Rod binding protein domain	FlgJ1			
+COG3954	G	Phosphoribulokinase	PrkB			1A7J
+COG3956	R	Uncharacterized conserved protein YabN, contains tetrapyrrole methylase and MazG-like pyrophosphatase domain	YabN			
+COG3965	P	Predicted Co/Zn/Cd cation transporter, cation efflux family				
+COG3977	E	Alanine-alpha-ketoisovalerate (or valine-pyruvate) aminotransferase	AvtA			3G7Q
+COG3978	E	Acetolactate synthase small subunit, contains ACT domain	IlvM			
+COG3979	G	Chitodextrinase				1WVU
+COG4067	S	Uncharacterized conserved protein				
+COG4096	V	Type I site-specific restriction endonuclease, part of a restriction-modification system	HsdR		21169490	3H1T
+COG4097	P	Predicted ferric reductase				
+COG4102	S	Uncharacterized conserved protein, DUF1501 family				
+COG4103	P	Tellurite resistance protein TerB	TerB2		23044854	2JXU
+COG4104	U	Zn-binding Pro-Ala-Ala-Arg (PAAR) domain, involved in Type VI secretion	PAAR			4JIV
+COG4105	M	Outer membrane protein assembly factor BamD, BamD/ComL family	BamD			2YHC
+COG4106	C	Trans-aconitate methyltransferase	Tam			2P35
+COG4108	J	Peptide chain release factor RF-3	PrfC	Translation factors		3UOQ
+COG4115	V	Toxin component of the Txe-Axe toxin-antitoxin module, Txe/YoeB family				2A6Q
+COG4120	R	ABC-type uncharacterized transport system, permease component				
+COG4121	J	tRNA U34 5-methylaminomethyl-2-thiouridine-forming methyltransferase MnmC	MnmC	tRNA modification		3AWI
+COG4123	J	tRNA1(Val) A37 N6-methylase TrmN6	TrmN6	tRNA modification		
+COG4125	S	Uncharacterized membrane protein				
+COG4128	R	Zona occludens toxin, predicted ATPase	Zot			
+COG4132	R	ABC-type uncharacterized transport system, permease component				
+COG4133	O	ABC-type transport system involved in cytochrome c biogenesis, ATPase component	CcmA			
+COG4134	R	ABC-type uncharacterized transport system YnjBCD, periplasmic component	YnjB			
+COG4135	R	ABC-type uncharacterized transport system YnjBCD, permease component	YnjC			
+COG4136	R	ABC-type uncharacterized transport system YnjBCD, ATPase component	YnjD			
+COG4137	R	ABC-type uncharacterized transport system, permease component	YpjD			
+COG4138	H	ABC-type cobalamin transport system, ATPase component BtuD	BtuD			4FI3
+COG4139	H	ABC-type cobalamin transport system, permease component BtuC	BtuC			1L7V
+COG4143	H	ABC-type thiamine transport system, periplasmic component TbpA	TbpA			2QRY
+COG4147	C	Na+(or H+)/acetate symporter ActP	ActP			
+COG4148	P	ABC-type molybdate transport system, ATPase component ModC	ModC	Molybdopterin biosynthesis		
+COG4149	P	ABC-type molybdate transport system, permease component ModB	ModB	Molybdopterin biosynthesis		
+COG4160	E	ABC-type arginine/histidine transport system, permease component	ArtM			
+COG4161	E	ABC-type arginine transport system, ATPase component	ArtP			
+COG4166	E	ABC-type oligopeptide transport system, periplasmic component	OppA			1B05
+COG4167	V	ABC-type antimicrobial peptide export system, ATPase component SapF	SapF			
+COG4168	V	ABC-type antimicrobial peptide export system, permease component SapB	SapB			
+COG4170	V	ABC-type antimicrobial peptide export system, ATPase component SapD	SapD			
+COG4171	V	ABC-type antimicrobial peptide export system, permease component SapC	SapC			
+COG4172	Q	ABC-type microcin C transport system, duplicated ATPase component YejF	YejF		17873039	
+COG4174	Q	ABC-type microcin C transport system, permease component YejB	YejB		17873039	
+COG4175	E	ABC-type proline/glycine betaine transport system, ATPase component	ProV			
+COG4176	E	ABC-type proline/glycine betaine transport system, permease component	ProW			
+COG4177	E	ABC-type branched-chain amino acid transport system, permease component	LivM			
+COG4181	Q	Predicted ABC-type transport system involved in lysophospholipase L1 biosynthesis, ATPase component	YbbA			
+COG4191	T	Signal transduction histidine kinase regulating C4-dicarboxylate transport system				4GCZ
+COG4192	T	Signal transduction histidine kinase regulating phosphoglycerate transport system				
+COG4206	H	Outer membrane cobalamin receptor protein BtuB	BtuB			1NQE
+COG4215	E	ABC-type arginine transport system, permease component	ArtQ			
+COG4221	C	NADP-dependent 3-hydroxy acid dehydrogenase YdfG	YdfG	Pyrimidine degradation		3P19
+COG4230	E	Delta 1-pyrroline-5-carboxylate dehydrogenase	PutA2			5KF6
+COG4232	O	Thiol:disulfide interchange protein DsbD	DsbD			1JPE
+COG4233	OC	Thiol-disulfide interchange protein, contains DsbC and DsbD domains				
+COG4235	CO	Cytochrome c-type biogenesis protein CcmH/NrfG	NrfG			
+COG4238	M	Outer membrane murein-binding lipoprotein Lpp	Lpp			1EQ7
+COG4239	Q	ABC-type microcin C transport system, permease component YejE	YejE			
+COG4258	R	Predicted exporter				
+COG4261	R	Predicted acyltransferase, LPLAT superfamily				
+COG4264	P	Siderophore synthetase component IucA/IucC/SbnC	IucA		19775248	2W02
+COG4283	R	Uncharacterized conserved protein DfsB/IRC4, DUF1706 (PF08020) domain	DfsB		26804569	5COG
+COG4314	P	Nitrous oxide reductase accessory protein NosL	NosL			2HPU
+COG4321	R	Predicted DNA-binding protein, contains ribbon-helix-helix (RHH) domain				3KK4
+COG4325	S	Uncharacterized membrane protein				
+COG4326	D	Stage 0 sporulation-control protein Spo0M	Spo0M			5CL2
+COG4327	S	Uncharacterized membrane protein, DUF4212 domain				
+COG4338	S	Uncharacterized conserved protein, DUF2256 family				
+COG4340	R	Predicted dioxygenase, 2-oxoglutarate and Fe-dependent (2OG-Fe) dioxygenase superfamily				3PL0
+COG4392	E	Branched-chain amino acid transport protein	AzlD2			
+COG4395	I	Predicted lipid-binding transport protein, Tim44 family	Tim44			2CW9
+COG4405	R	Predicted RNA-binding protein YhfF, contains PUA-like ASCH domain	YhfF			
+COG4412	O	Bacillopeptidase F, M6 metalloprotease family				
+COG4445	J	tRNA isopentenyl-2-thiomethyl-A-37 hydroxylase MiaE (synthesis of 2-methylthio-cis-ribozeatin)	MiaE	tRNA modification		2ITB
+COG4446	S	Uncharacterized conserved protein, DUF1499 family				
+COG4454	R	Uncharacterized copper-binding protein, cupredoxin-like subfamily				
+COG4455	R	Protein of avirulence locus involved in temperature-dependent protein secretion	ImpE			1ZBP
+COG4459	C	Periplasmic nitrate reductase system, NapE component	NapE			
+COG4519	S	Uncharacterized conserved protein				3KE2
+COG4531	P	ABC-type Zn2+ transport system, periplasmic component/surface adhesin ZnuA	ZnuA			2OGW
+COG4533	K	DNA-binding transcriptional regulator SgrR of sgrS sRNA, contains a MarR-type HTH domain and a periplasmic-type solute-binding domain	SgrR			
+COG4535	P	Mg2+ and Co2+ transporter CorC, contains CBS pair and CorC-HlyC domains	CorC		1779764	4HG0
+COG4536	P	Mg2+ and Co2+ transporter CorB, contains DUF21, CBS pair, and CorC-HlyC domains	CorB		1779764	
+COG4539	I	2-hydroxy fatty acid dioxygenase MPO1 (alpha-oxidation of fatty acids)	MPO1		30530523	
+COG4541	S	Uncharacterized membrane protein				
+COG4544	S	Uncharacterized conserved protein				
+COG4558	P	ABC-type hemin transport system, periplasmic component	ChuT			3MD9
+COG4559	P	ABC-type hemin transport system, ATPase component				4G1U
+COG4564	T	Signal transduction histidine kinase				2QHK
+COG4565	KT	DNA-binding response regulator DpiB of citrate/malate metabolism	CitB			
+COG4566	TK	DNA-binding response regulator, FixJ family, consists of REC and HTH domains	FixJ			1YIO
+COG4568	K	Transcriptional antiterminator Rof (Rho-off)	Rof			1SG5
+COG4580	G	Maltoporin (phage lambda and maltose receptor)	LamB			1MPR
+COG4582	D	Cell division protein ZapD, interacts with FtsZ	ZapD			2OEZ
+COG4590	R	ABC-type uncharacterized transport system, permease component				
+COG4591	M	ABC-type transport system involved in lipoprotein release, permease component LolC	LolE			6F49
+COG4594	P	ABC-type Fe3+-citrate transport system, periplasmic component	FecB			
+COG4597	E	ABC-type amino acid transport system, permease component	BatB			
+COG4598	E	ABC-type histidine transport system, ATPase component	HisP			1B0U
+COG4604	P	ABC-type enterochelin transport system, ATPase component	CeuD			
+COG4605	P	ABC-type enterochelin transport system, permease component	CeuC			
+COG4606	P	ABC-type enterochelin transport system, permease component	CeuB			
+COG4607	P	ABC-type enterochelin transport system, periplasmic component	CeuA			3ZKW
+COG4618	U	ABC-type protease/lipase transport system, ATPase and permease components	ArpD			5L22
+COG4623	MT	Membrane-bound lytic murein transglycosylase MltF	MltF			4OWD
+COG4628	S	Uncharacterized conserved protein, DUF2132 family				
+COG4635	H	Protoporphyrinogen IX oxidase, menaquinone-dependent (flavodoxin domain)	HemG		17873039	
+COG4648	S	Uncharacterized membrane protein				
+COG4651	P	Predicted Kef-type K+ transport protein, K+/H+ antiporter domain	RosB			
+COG4656	C	Na+-translocating ferredoxin:NAD+ oxidoreductase  RNF, RnfC subunit	RnfC	Na+-translocating Fd:NADH oxidoreductase		
+COG4657	C	Na+-translocating ferredoxin:NAD+ oxidoreductase RNF, RnfA subunit	RnfA	Na+-translocating Fd:NADH oxidoreductase		
+COG4658	C	Na+-translocating ferredoxin:NAD+ oxidoreductase  RNF, RnfD subunit	RnfD	Na+-translocating Fd:NADH oxidoreductase		
+COG4659	C	Na+-translocating ferredoxin:NAD+ oxidoreductase RNF, RnfG subunit	RnfG	Na+-translocating Fd:NADH oxidoreductase		
+COG4660	C	Na+-translocating ferredoxin:NAD+ oxidoreductase  RNF, RnfE subunit	RnfE	Na+-translocating Fd:NADH oxidoreductase		
+COG4662	P	ABC-type tungstate transport system, periplasmic component	TupA			
+COG4663	Q	TRAP-type mannitol/chloroaromatic compound transport system, periplasmic component	FcbT1			2HZK
+COG4664	Q	TRAP-type mannitol/chloroaromatic compound transport system, large permease component	FcbT3			
+COG4665	Q	TRAP-type mannitol/chloroaromatic compound transport system, small permease component	FcbT2			
+COG4666	R	TRAP-type uncharacterized transport system, fused permease components				
+COG4667	I	Predicted phospholipase, patatin/cPLA2 family	YjjU			
+COG4668	G	Mannitol/fructose-specific phosphotransferase system, IIA domain	MtlA2			1A3A
+COG4669	U	Type III secretory pathway, lipoprotein EscJ	EscJ			1YJ7
+COG4681	S	Uncharacterized conserved protein YaeQ, suppresses RfaH defect	YaeQ		9604894;32214543	2G3W
+COG4688	S	Uncharacterized conserved protein				
+COG4694	J	Wobble nucleotide-excising tRNase	RloC		18681940	
+COG4701	S	Uncharacterized conserved protein				
+COG4706	I	Predicted 3-hydroxylacyl-ACP dehydratase, HotDog domain				
+COG4711	S	Uncharacterized membrane protein				
+COG4720	H	ECF-type riboflavin transporter, membrane (S) component	ECF-S		23584587	4HZU
+COG4736	C	Cbb3-type cytochrome oxidase, subunit 3	CcoQ			
+COG4748	S	Uncharacterized conserved protein, contains restriction enzyme R protein N terminal (HSDR_N) domain				
+COG4764	R	Predicted transglycosylase, contains SLT domain	SLT			
+COG4770	I	Acetyl/propionyl-CoA carboxylase, alpha subunit	PccA			3U9S
+COG4771	P	Outer membrane receptor for ferrienterochelin and colicins	FepA		16468998	2HDF
+COG4772	P	Outer membrane receptor for Fe3+-dicitrate	FecA			1KMP
+COG4773	P	Outer membrane receptor for ferric coprogen and ferric-rhodotorulic acid	FhuE			3EFM
+COG4774	P	Outer membrane receptor for monomeric catechols	Fiu			
+COG4775	M	Outer membrane protein assembly factor BamA	BamA			5EKQ
+COG4776	K	Exoribonuclease II	Rnb			2ID0
+COG4783	MO	Outer membrane protein chaperone/metalloprotease BepA/YfgC, contains M48 and TPR domains	BepA		24003122	6AIT
+COG4785	M	Lipoprotein NlpI, contains TPR repeats	NlpI			5WQL
+COG4786	N	Flagellar basal body rod protein FlgG	FlgG			6JZR
+COG4787	N	Flagellar basal body rod protein FlgF	FlgF			
+COG4789	U	Type III secretory pathway, component EscV	EscV			2X49
+COG4790	U	Type III secretory pathway, EscR/YscR component	EscR			6R6B
+COG4791	U	Type III secretory pathway, EscT/YscT component	EscT			6R6B
+COG4792	U	Type III secretory pathway, EscU/YscU component	EscU			2JLH
+COG4794	U	Type III secretory pathway, EscS/YscS component	EscS			6R6B
+COG4795	U	Type II secretory pathway, PulJ/GspJ component	PulJ			
+COG4796	U	Type II secretory pathway, component HofQ	HofQ			4AV2
+COG4799	I	Acetyl-CoA carboxylase, carboxyltransferase component	MmdA			1OD2
+COG4874	S	Uncharacterized conserved protein				
+COG4886	K	Leucine-rich repeat (LRR) protein	LRR			4OW2
+COG4928	R	Predicted P-loop ATPase, KAP-like				
+COG4935	O	Regulatory P domain of the subtilisin-like proprotein convertases and other proteases				1OT5
+COG4942	D	Septal ring factor EnvC, activator of murein hydrolases AmiA and AmiB	EnvC			
+COG4943	T	Redox-sensing c-di-GMP phosphodiesterase, contains CSS-motif and EAL domains	YjcC		29514851	
+COG4948	MR	L-alanine-DL-glutamate epimerase or related enzyme of enolase superfamily	RspA	Non-phosphorylated Entner-Doudoroff pathway		1BKH
+COG4960	OT	Flp pilus assembly protein, peptidase CpaA	CpaA		19493340	3S0X
+COG4961	UW	Flp pilus assembly protein TadG, includes N-terminal TadE domain	TadG		12010986	
+COG4962	UW	Pilus assembly protein, ATPase of CpaF family	CpaF			
+COG4963	UW	Flp pilus assembly ATPase CpaE/TadZ, contains N-terminal REC/TadZ_N domain	CpaE			4LDA
+COG4964	UW	Flp pilus assembly protein, secretin CpaC	CpaC			
+COG4965	UW	Flp pilus assembly protein TadB	TadB			
+COG4966	NW	Type IV pilus assembly protein PilW	PilW			
+COG4967	NW	Type IV pilus assembly protein PilV	PilV			
+COG4968	NW	Type IV pilus assembly protein PilE	PilE			2NBA
+COG4969	NW	Type IV pilus assembly protein, major pilin PilA	PilA			1AY2
+COG4970	NW	Type IV pilus assembly protein FimT	FimT		17322192;28771515	
+COG4972	NW	Type IV pilus assembly protein, ATPase PilM	PilM			2YCH
+COG4973	L	Site-specific recombinase XerC	XerC			
+COG4974	L	Site-specific recombinase XerD	XerD			1A0P
+COG4976	R	Predicted methyltransferase, contains TPR repeat				
+COG4977	K	Transcriptional regulator GlxA, contains an amidase domain and an AraC-type DNA-binding HTH domain	GlxA			
+COG4985	P	ABC-type phosphate transport system, auxiliary component PstA	PstA			
+COG4987	CO	ABC-type transport system involved in cytochrome bd biosynthesis, fused ATPase and permease components	CydC			
+COG4988	CO	ABC-type transport system involved in cytochrome bd biosynthesis, ATPase and permease components	CydD			
+COG4989	R	Predicted oxidoreductase YdhF	YdhF			1UR3
+COG4992	E	Acetylornithine/succinyldiaminopimelate/putrescine aminotransferase	ArgD	Arginine biosynthesis		2E54
+COG4999	T	Uncharacterized domain of signal transduction histidine kinase BarA	BarA5			
+COG5000	T	Signal transduction histidine kinase NtrY involved in nitrogen fixation and metabolism regulation	NtrY			
+COG5001	T	Cyclic di-GMP metabolism protein, combines GGDEF and EAL domains with a 6TM membrane domain				
+COG5002	T	Sensor histidine kinase WalK	WalK			4I5S
+COG5007	T	Acid stress protein IbaG/YrbA, BolA-like family	IbaG		22534295	1NY8
+COG5008	NW	Type IV pilus assembly protein, ATPase PilU	PilU			
+COG5009	M	Membrane carboxypeptidase/penicillin-binding protein	MrcA			3D0F
+COG5010	UW	Flp pilus assembly protein TadD, contains TPR repeats	TadD			3WXX
+COG5016	C	Pyruvate/oxaloacetate carboxyltransferase	OadA1	Urea cycle	18681940	2NX9
+COG5018	T	3'-5' exonuclease KapD, inhibitor of KinA-controlled sporulation	KapD			
+COG5266	R	Uncharacterized protein, contains GH25 family domain				
+COG5267	S	Uncharacterized conserved protein, DUF1800 family				
+COG5338	S	Uncharacterized conserved protein				
+COG5339	S	Uncharacterized conserved protein YdgA, DUF945 family	YdgA			
+COG5340	V	Abortive phage infection protein AbiEi, antitoxin conponent of an AbiEi-AbiEii TA system	AbiEi		24465005;29518409	
+COG5351	S	Uncharacterized conserved protein, DUF2169 domain				
+COG5361	X	Uncharacterized conserved protein				2P3Y
+COG5373	S	Uncharacterized membrane protein				
+COG5380	O	Lipase chaperone LimK	LimK			
+COG5404	D	Cell division inhibitor SulA, prevents FtsZ ring assembly	SulA			1OFT
+COG5405	O	ATP-dependent protease HslVU (ClpYQ), peptidase subunit	HslV			5JI3
+COG5413	S	Uncharacterized integral membrane protein				
+COG5430	W	Fimbrial subunit ScuA/B, ScuA/B/SCPU domain	SCPU		30228191;31396168	6FQA
+COG5453	S	Uncharacterized conserved protein				
+COG5457	S	Uncharacterized conserved protein YjiS, DUF1127 family	YjiS			
+COG5460	S	Uncharacterized conserved protein, DUF2164 family				
+COG5463	S	Uncharacterized conserved protein YgiB, UPF0441/DUF1190 family, involved in bioifilm formation	YgiB			
+COG5473	S	Uncharacterized membrane protein				
+COG5504	R	Predicted Zn-dependent protease YjaZ, DUF2268 family	YjaZ			
+COG5567	S	Small periplasmic lipoprotein YifL (function unknown)	YifL			
+COG5569	P	Periplasmic Cu and Ag efflux protein CusF	CusF			
+COG5572	S	Uncharacterized membrane protein				
+COG5589	S	Uncharacterized conserved protein, DUF2390 domain				
+COG5595	R	Predicted  nucleic acid-binding protein, contains Zn-ribbon domain				
+COG5607	S	CHAD domain, binds inorganic polyphosphates	CHAD		12456267;31133615	3E0S
+COG5613	U	Type III secretion system effector SseC (host membrane pore formation)	SseC			
+COG5616	T	TolB amino-terminal domain (function unknown)	TolBN		10673426;24821816	1C5K
+COG5621	R	Predicted lipocalin, contains AttH/CrtC domain	CrtC		20944205	2ICH
+COG5633	S	Uncharacterized conserved protein YcfL	YcfL			
+COG5640	O	Secreted trypsin-like serine protease				
+COG5642	S	Uncharacterized conserved protein, DUF2384 family				
+COG5654	S	Uncharacterized protein, contains RES domain	RES			
+COG5943	V	CRISPR-Cas system type I-F effector complex large subunit Cas8f	Cas8f	CRISPR-Cas system		

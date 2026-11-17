@@ -1,0 +1,7 @@
+# 0-order Markov frequencies from promoter_windows.fasta and promoter_windows_split_units.fasta
+# seqs: 3318    min: 202    max: 600    avg: 599.8    sum: 1990006    alph: DNA
+# order 0
+A 2.888e-01
+C 2.112e-01
+G 2.112e-01
+T 2.888e-01

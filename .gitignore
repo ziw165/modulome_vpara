@@ -1,0 +1,18 @@
+# notebook state, not results
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# scratch output. Everything a notebook produces that the paper uses is committed under data/
+scratch/
+*.tmp
+*.log
+
+# platform noise
+.DS_Store
+Thumbs.db
+
+# working backups. The apply scripts that maintain data/ write a timestamped copy beside each file
+# they rewrite; those copies carry the pre-edit text and must never be published.
+*.before_*
+*.prev

@@ -1,0 +1,8 @@
+Query_ID	Target_ID	Optimal_offset	p-value	E-value	q-value	Overlap	Query_consensus	Target_consensus	Orientation
+SVGCTWCTCDAAATMTRRBCVTGASBRAATAAWAATBRRG	lacI	-16	7.22125e-06	0.00452772	0.00905544	21	GAGCTACTCTAAATATAATCATGAGTGAATAAAAATTAGG	AAATGTGAGCGAATAACAATT	+
+SVGCTWCTCDAAATMTRRBCVTGASBRAATAAWAATBRRG	LacI_Enterobacteriales	-16	5.12735e-05	0.0321485	0.0321485	21	GAGCTACTCTAAATATAATCATGAGTGAATAAAAATTAGG	AAATGTGAGCGAATAACAATT	+
+SVGCTWCTCDAAATMTRRBCVTGASBRAATAAWAATBRRG	MX000137	-16	0.000106202	0.0665884	0.0443923	21	GAGCTACTCTAAATATAATCATGAGTGAATAAAAATTAGG	AATAGTGAGCGGAAAACAATT	+
+
+# Tomtom (Motif Comparison Tool): Version 5.5.9 compiled on May 27 2026 at 12:41:21
+# The format of this file is described at https://meme-suite.org/meme/doc/tomtom-output-format.html.
+# tomtom -no-ssc -min-overlap 5 -dist pearson -thresh 0.05 -oc tomtom/4 meme/4.txt collectf.meme prodoric_2021.9.meme regtransbase.meme dpinteract.meme tomtom/fliA_MX000132.meme

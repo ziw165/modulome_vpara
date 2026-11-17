@@ -1,0 +1,408 @@
+********************************************************************************
+MEME - Motif discovery tool
+********************************************************************************
+MEME version 5.5.9 (Release date: Fri Nov 21 15:33:51 2025 -0800)
+
+For further information on how to interpret these results please access https://meme-suite.org/meme.
+To get a copy of the MEME Suite software please access https://meme-suite.org.
+
+********************************************************************************
+
+
+********************************************************************************
+REFERENCE
+********************************************************************************
+If you use this program in your research, please cite:
+
+Timothy L. Bailey and Charles Elkan,
+"Fitting a mixture model by expectation maximization to
+discover motifs in biopolymers",
+Proceedings of the Second International Conference on Intelligent Systems
+for Molecular Biology, pp. 28-36, AAAI Press, Menlo Park, California, 1994.
+********************************************************************************
+
+
+********************************************************************************
+TRAINING SET
+********************************************************************************
+PRIMARY SEQUENCES= upstream/16.fasta
+CONTROL SEQUENCES= --none--
+ALPHABET= ACGT
+Sequence name            Weight Length  Sequence name            Weight Length  
+-------------            ------ ------  -------------            ------ ------  
+TU1ZLK-1139              1.0000    600  TU1ZLK-1168              1.0000    600  
+TU1ZLK-1175              1.0000    600  TU1ZLK-1204              1.0000    600  
+TU1ZLK-1262              1.0000    600  TU1ZLK-1491              1.0000    600  
+TU1ZLK-1558              1.0000    600  TU1ZLK-1562              1.0000    600  
+TU1ZLK-1563              1.0000    600  TU1ZLK-1632              1.0000    600  
+TU1ZLK-1669              1.0000    600  TU1ZLK-1673              1.0000    600  
+TU1ZLK-1763              1.0000    600  TU1ZLK-1780              1.0000    600  
+TU1ZLK-1805              1.0000    600  TU1ZLK-1820              1.0000    600  
+TU1ZLK-1950              1.0000    600  TU1ZLK-2073              1.0000    600  
+TU1ZLK-2078              1.0000    600  TU1ZLK-2116              1.0000    600  
+TU1ZLK-2118              1.0000    600  TU1ZLK-212               1.0000    600  
+TU1ZLK-2250              1.0000    600  TU1ZLK-2307              1.0000    600  
+TU1ZLK-2347              1.0000    600  TU1ZLK-2349              1.0000    600  
+TU1ZLK-2389              1.0000    600  TU1ZLK-2564              1.0000    600  
+TU1ZLK-2575              1.0000    600  TU1ZLK-2657              1.0000    600  
+TU1ZLK-2844              1.0000    600  TU1ZLK-2858              1.0000    600  
+TU1ZLK-2872              1.0000    600  TU1ZLK-2892              1.0000    600  
+TU1ZLK-2977              1.0000    600  TU1ZLK-3117              1.0000    600  
+TU1ZLK-313               1.0000    600  TU1ZLK-314               1.0000    600  
+TU1ZLK-3217              1.0000    600  TU1ZLK-3226              1.0000    600  
+TU1ZLK-3241              1.0000    600  TU1ZLK-3283              1.0000    600  
+TU1ZLK-349               1.0000    600  TU1ZLK-386               1.0000    600  
+TU1ZLK-491               1.0000    600  TU1ZLK-534               1.0000    600  
+TU1ZLK-535               1.0000    600  TU1ZLK-561               1.0000    600  
+TU1ZLK-562               1.0000    600  TU1ZLK-58                1.0000    600  
+TU1ZLK-612               1.0000    600  TU1ZLK-667               1.0000    600  
+TU1ZLK-703               1.0000    600  TU1ZLK-76                1.0000    600  
+TU1ZLK-841               1.0000    600  TU1ZLK-882               1.0000    600  
+TU1ZLK-910               1.0000    600  
+********************************************************************************
+
+********************************************************************************
+COMMAND LINE SUMMARY
+********************************************************************************
+This information can also be useful in the event you wish to report a
+problem with the MEME software.
+
+command: meme upstream/16.fasta -dna -revcomp -mod zoops -nmotifs 5 -minw 6 -maxw 40 -evt 0.001 -nostatus -oc meme/16
+model:  mod=         zoops    nmotifs=      1000    evt=         0.001
+objective function:           em=       E-value of product of p-values
+                              starts=   E-value of product of p-values
+strands: + -
+width:  minw=            6    maxw=           40
+nsites: minsites=        2    maxsites=       57    wnsites=       0.8
+theta:  spmap=         uni    spfuzz=        0.5
+em:     prior=   dirichlet    b=            0.01    maxiter=        50
+        distance=    1e-05
+trim:   wg=             11    ws=              1    endgaps=       yes
+data:   n=           34200    N=              57
+sample: seed=            0    hsfrac=          0
+        searchsize=  34200    norand=         no    csites=       1000
+Letter frequencies in dataset:
+A 0.294 C 0.206 G 0.206 T 0.294 
+Background letter frequencies (from file dataset with add-one prior applied):
+A 0.294 C 0.206 G 0.206 T 0.294 
+Background model order: 0
+********************************************************************************
+
+
+********************************************************************************
+MOTIF TTGATTTRGATCAAT MEME-1	width =  15  sites =  42  llr = 457  E-value = 5.4e-022
+********************************************************************************
+--------------------------------------------------------------------------------
+	Motif TTGATTTRGATCAAT MEME-1 Description
+--------------------------------------------------------------------------------
+Simplified        A  1:15:::427::a71
+pos.-specific     C  :::212:112:a::2
+probability       G  :191:::351:::1:
+matrix            T  98:297911:a::27
+
+         bits    2.3                
+                 2.1            *   
+                 1.8            **  
+                 1.6   *       ***  
+Relative         1.4   * * *   ***  
+Entropy          1.1 *** * *   ***  
+(15.7 bits)      0.9 *** ***  ****  
+                 0.7 *** ***  ****  
+                 0.5 *** *** *******
+                 0.2 ***************
+                 0.0 ---------------
+
+Multilevel           TTGATTTAGATCAAT
+consensus               C C GAC   T 
+sequence                T           
+                                    
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif TTGATTTRGATCAAT MEME-1 sites sorted by position p-value
+--------------------------------------------------------------------------------
+Sequence name            Strand  Start   P-value                 Site    
+-------------            ------  ----- ---------            ---------------
+TU1ZLK-2872                  -    363  1.23e-08 GGAATGAGTC TTGCTTTAGATCAAT TTACACTAGT
+TU1ZLK-2073                  +    150  1.23e-08 GGAATGAGTC TTGCTTTAGATCAAT TTACACTAGT
+TU1ZLK-1673                  +    263  1.23e-08 TCTAACTTTG TTGCTTTAGATCAAT CCCACATCAT
+TU1ZLK-313                   +    407  3.36e-08 ATGGGTAAAC TTGCTCTGGATCAAT TTCGTTCTAG
+TU1ZLK-882                   -    416  5.37e-08 CGCCGAGATC TTGATTTTGATCAAT TGTAATTTCA
+TU1ZLK-535                   -    364  5.37e-08 CTTGAAAACA TTGATTTTGATCAAT AAAGATCGGC
+TU1ZLK-2977                  +    385  2.01e-07 ATGGGCAAGC TTGTTTTGAATCAAT AAAAACGCTA
+TU1ZLK-2118                  +    389  2.01e-07 TAAACCACAT TTGTTTTAGATCAAC TTTGATCTGG
+TU1ZLK-2116                  -    318  2.01e-07 TAAACCACAT TTGTTTTAGATCAAC TTTGATCTGG
+TU1ZLK-667                   -    274  5.76e-07 CAATAAGAAT TTGCTTTGAATCATT TTTTCATCAG
+TU1ZLK-1139                  +    428  5.76e-07 CATGCCTGCC TTGTTTTAGGTCAAT AGCGTATCTG
+TU1ZLK-841                   +    391  8.32e-07 TGTACATCAG TTGACTTGAATCAAT TGAGGGTGGA
+TU1ZLK-1563                  -    285  8.32e-07 TTTAGGGTGA TTGATTTAGATCACT TTAAGAATAG
+TU1ZLK-2564                  -    376  9.43e-07 GAACAGAATT TTGCTTTTCATCAAT AAAAAAAGAG
+TU1ZLK-910                   +    427  1.31e-06 GGCAGGCGGA TTGATTTTGATCATC TCTCTAGCAC
+TU1ZLK-2844                  -    339  1.64e-06 GTGAAAAAAA TTGACTTGGATCAGT TCTCACACTC
+TU1ZLK-58                    +    333  2.49e-06 TTTTCACAAA TTGATTTCCATCAAA ATAGTAGGGT
+TU1ZLK-3117                  -    407  2.75e-06 TAATGCTTTA TTAATCTGAATCAAT TAATCCGTGT
+TU1ZLK-2307                  -    330  3.04e-06 GGCAATATAA TGAATCTGGATCAAT AGAAAGGTCA
+TU1ZLK-1780                  -    370  3.04e-06 AACGAAATTT TGGTCTTAGATCAAT GAACTGGAAT
+TU1ZLK-3283                  -    401  3.38e-06 ATAATGAAGA TTGATCTGTCTCATT GGAGGAGACA
+TU1ZLK-386                   +    384  3.72e-06 AAATTATTAT TTGTTTTAGATCATG CAAGTCCCAG
+TU1ZLK-2389                  +    390  3.72e-06 AGTCCGTTCT ATGATTTAGGTCAAT TTTTGGCTGG
+TU1ZLK-2858                  +    393  4.48e-06 ACTACACAAA TTGATCTCCATCAGT CTGTGCTCCA
+TU1ZLK-3226                  +    320  4.92e-06 AGAAATAATA TTGCTTTAAATCAGC ACCTTAAATT
+TU1ZLK-2347                  -    160  5.40e-06 CACGGACGAA TTAATCTGGCTCATT GGAGATCGGT
+TU1ZLK-1805                  +    314  5.40e-06 GTTGGCTTTT TTAATCTGGATCAAA TTACCGTAAG
+TU1ZLK-562                   +    422  6.48e-06 GAATTTGTAA TTGATTTACATCATG TATTAATTTT
+TU1ZLK-212                   +    237  8.38e-06 TCAACTGCAC AGGATTTCGCTCAAT CAGTTTAGTG
+TU1ZLK-491                   +    423  1.08e-05 TCTAATTTTG ATGGTCTAGCTCAAT AAGTTTTACC
+TU1ZLK-1491                  +    399  1.08e-05 TATGGAATCT TTGATTTCACACAAT GAATGGAAGG
+TU1ZLK-2349                  -    412  1.38e-05 TGACCTAAGT TAGGTTTAGCTCAAT AAACTCAATA
+TU1ZLK-76                    -    418  1.49e-05 TAGATAACTC TTGATCCACATCATT ACCGTGTTGC
+TU1ZLK-2657                  +     90  2.03e-05 CAAATCTTTT TGGGTTCAGCTCAAT GGCGATATCG
+TU1ZLK-2078                  +    380  2.03e-05 GTGTGAAAAA TTGACTTCTATCAAA CATAACCCCT
+TU1ZLK-1820                  -     58  2.35e-05 AAAATAGTAA TTGTTATCAATCATT AGATAATAAA
+TU1ZLK-1669                  +    321  2.72e-05 CATTGGTCTG CTGTTTTGGCTCAAA GAGCTTAATC
+TU1ZLK-612                   +    169  3.13e-05 ATTTTTATTT TTGCTTTGTATGAAC TGAATAAGTA
+TU1ZLK-1763                  -    500  3.35e-05 ACGTTCTTGA TTAATTTGTGTCATT TGGGTGTCTC
+TU1ZLK-3241                  -    397  3.85e-05 CTTCATTTCA TGGTTATAAATCAAC GCTCAATTCG
+TU1ZLK-3217                  -    143  4.12e-05 GCAGACAAAC TGGCTCTGACACAAT CGGCGACAAG
+TU1ZLK-1204                  -    429  5.34e-05 CCTATCTATT TTGATTATTATCAAC TTCATTTCAC
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif TTGATTTRGATCAAT MEME-1 block diagrams
+--------------------------------------------------------------------------------
+SEQUENCE NAME            POSITION P-VALUE  MOTIF DIAGRAM
+-------------            ----------------  -------------
+TU1ZLK-2872                       1.2e-08  362_[-1]_223
+TU1ZLK-2073                       1.2e-08  149_[+1]_436
+TU1ZLK-1673                       1.2e-08  262_[+1]_323
+TU1ZLK-313                        3.4e-08  406_[+1]_179
+TU1ZLK-882                        5.4e-08  415_[-1]_170
+TU1ZLK-535                        5.4e-08  363_[-1]_222
+TU1ZLK-2977                         2e-07  384_[+1]_201
+TU1ZLK-2118                         2e-07  388_[+1]_197
+TU1ZLK-2116                         2e-07  317_[-1]_268
+TU1ZLK-667                        5.8e-07  273_[-1]_312
+TU1ZLK-1139                       5.8e-07  427_[+1]_158
+TU1ZLK-841                        8.3e-07  390_[+1]_195
+TU1ZLK-1563                       8.3e-07  284_[-1]_301
+TU1ZLK-2564                       9.4e-07  375_[-1]_210
+TU1ZLK-910                        1.3e-06  426_[+1]_159
+TU1ZLK-2844                       1.6e-06  338_[-1]_247
+TU1ZLK-58                         2.5e-06  332_[+1]_253
+TU1ZLK-3117                       2.7e-06  406_[-1]_179
+TU1ZLK-2307                         3e-06  329_[-1]_256
+TU1ZLK-1780                         3e-06  369_[-1]_216
+TU1ZLK-3283                       3.4e-06  400_[-1]_185
+TU1ZLK-386                        3.7e-06  383_[+1]_202
+TU1ZLK-2389                       3.7e-06  389_[+1]_196
+TU1ZLK-2858                       4.5e-06  392_[+1]_193
+TU1ZLK-3226                       4.9e-06  319_[+1]_266
+TU1ZLK-2347                       5.4e-06  159_[-1]_426
+TU1ZLK-1805                       5.4e-06  313_[+1]_272
+TU1ZLK-562                        6.5e-06  421_[+1]_164
+TU1ZLK-212                        8.4e-06  236_[+1]_349
+TU1ZLK-491                        1.1e-05  422_[+1]_163
+TU1ZLK-1491                       1.1e-05  398_[+1]_187
+TU1ZLK-2349                       1.4e-05  411_[-1]_174
+TU1ZLK-76                         1.5e-05  417_[-1]_168
+TU1ZLK-2657                         2e-05  89_[+1]_496
+TU1ZLK-2078                         2e-05  379_[+1]_206
+TU1ZLK-1820                       2.3e-05  57_[-1]_528
+TU1ZLK-1669                       2.7e-05  320_[+1]_265
+TU1ZLK-612                        3.1e-05  168_[+1]_417
+TU1ZLK-1763                       3.4e-05  499_[-1]_86
+TU1ZLK-3241                       3.8e-05  396_[-1]_189
+TU1ZLK-3217                       4.1e-05  142_[-1]_443
+TU1ZLK-1204                       5.3e-05  428_[-1]_157
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif TTGATTTRGATCAAT MEME-1 in BLOCKS format
+--------------------------------------------------------------------------------
+BL   MOTIF TTGATTTRGATCAAT width=15 seqs=42
+TU1ZLK-2872              (  363) TTGCTTTAGATCAAT  1 
+TU1ZLK-2073              (  150) TTGCTTTAGATCAAT  1 
+TU1ZLK-1673              (  263) TTGCTTTAGATCAAT  1 
+TU1ZLK-313               (  407) TTGCTCTGGATCAAT  1 
+TU1ZLK-882               (  416) TTGATTTTGATCAAT  1 
+TU1ZLK-535               (  364) TTGATTTTGATCAAT  1 
+TU1ZLK-2977              (  385) TTGTTTTGAATCAAT  1 
+TU1ZLK-2118              (  389) TTGTTTTAGATCAAC  1 
+TU1ZLK-2116              (  318) TTGTTTTAGATCAAC  1 
+TU1ZLK-667               (  274) TTGCTTTGAATCATT  1 
+TU1ZLK-1139              (  428) TTGTTTTAGGTCAAT  1 
+TU1ZLK-841               (  391) TTGACTTGAATCAAT  1 
+TU1ZLK-1563              (  285) TTGATTTAGATCACT  1 
+TU1ZLK-2564              (  376) TTGCTTTTCATCAAT  1 
+TU1ZLK-910               (  427) TTGATTTTGATCATC  1 
+TU1ZLK-2844              (  339) TTGACTTGGATCAGT  1 
+TU1ZLK-58                (  333) TTGATTTCCATCAAA  1 
+TU1ZLK-3117              (  407) TTAATCTGAATCAAT  1 
+TU1ZLK-2307              (  330) TGAATCTGGATCAAT  1 
+TU1ZLK-1780              (  370) TGGTCTTAGATCAAT  1 
+TU1ZLK-3283              (  401) TTGATCTGTCTCATT  1 
+TU1ZLK-386               (  384) TTGTTTTAGATCATG  1 
+TU1ZLK-2389              (  390) ATGATTTAGGTCAAT  1 
+TU1ZLK-2858              (  393) TTGATCTCCATCAGT  1 
+TU1ZLK-3226              (  320) TTGCTTTAAATCAGC  1 
+TU1ZLK-2347              (  160) TTAATCTGGCTCATT  1 
+TU1ZLK-1805              (  314) TTAATCTGGATCAAA  1 
+TU1ZLK-562               (  422) TTGATTTACATCATG  1 
+TU1ZLK-212               (  237) AGGATTTCGCTCAAT  1 
+TU1ZLK-491               (  423) ATGGTCTAGCTCAAT  1 
+TU1ZLK-1491              (  399) TTGATTTCACACAAT  1 
+TU1ZLK-2349              (  412) TAGGTTTAGCTCAAT  1 
+TU1ZLK-76                (  418) TTGATCCACATCATT  1 
+TU1ZLK-2657              (   90) TGGGTTCAGCTCAAT  1 
+TU1ZLK-2078              (  380) TTGACTTCTATCAAA  1 
+TU1ZLK-1820              (   58) TTGTTATCAATCATT  1 
+TU1ZLK-1669              (  321) CTGTTTTGGCTCAAA  1 
+TU1ZLK-612               (  169) TTGCTTTGTATGAAC  1 
+TU1ZLK-1763              (  500) TTAATTTGTGTCATT  1 
+TU1ZLK-3241              (  397) TGGTTATAAATCAAC  1 
+TU1ZLK-3217              (  143) TGGCTCTGACACAAT  1 
+TU1ZLK-1204              (  429) TTGATTATTATCAAC  1 
+//
+
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif TTGATTTRGATCAAT MEME-1 position-specific scoring matrix
+--------------------------------------------------------------------------------
+log-odds matrix: alength= 4 w= 15 n= 33402 bayes= 9.93871 E= 5.4e-022 
+  -204   -311  -1204    162 
+  -362  -1204    -53    150 
+  -131  -1204    210  -1204 
+    76      6   -153    -46 
+ -1204   -111  -1204    162 
+  -263     21  -1204    128 
+  -362   -211  -1204    166 
+    46    -53     70   -131 
+   -46    -79    141   -131 
+   128      6   -153  -1204 
+  -263  -1204  -1204    169 
+ -1204    225   -311  -1204 
+   176  -1204  -1204  -1204 
+   123   -311   -153    -46 
+  -163    -30   -211    123 
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif TTGATTTRGATCAAT MEME-1 position-specific probability matrix
+--------------------------------------------------------------------------------
+letter-probability matrix: alength= 4 w= 15 nsites= 42 E= 5.4e-022 
+ 0.071429  0.023810  0.000000  0.904762 
+ 0.023810  0.000000  0.142857  0.833333 
+ 0.119048  0.000000  0.880952  0.000000 
+ 0.500000  0.214286  0.071429  0.214286 
+ 0.000000  0.095238  0.000000  0.904762 
+ 0.047619  0.238095  0.000000  0.714286 
+ 0.023810  0.047619  0.000000  0.928571 
+ 0.404762  0.142857  0.333333  0.119048 
+ 0.214286  0.119048  0.547619  0.119048 
+ 0.714286  0.214286  0.071429  0.000000 
+ 0.047619  0.000000  0.000000  0.952381 
+ 0.000000  0.976190  0.023810  0.000000 
+ 1.000000  0.000000  0.000000  0.000000 
+ 0.690476  0.023810  0.071429  0.214286 
+ 0.095238  0.166667  0.047619  0.690476 
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif TTGATTTRGATCAAT MEME-1 regular expression
+--------------------------------------------------------------------------------
+TTG[ACT]T[TC]T[AG][GA][AC]TCA[AT]T
+--------------------------------------------------------------------------------
+
+
+
+
+Time 33.96 secs.
+
+********************************************************************************
+
+
+********************************************************************************
+SUMMARY OF MOTIFS
+********************************************************************************
+
+--------------------------------------------------------------------------------
+	Combined block diagrams: non-overlapping sites with p-value < 0.0001
+--------------------------------------------------------------------------------
+SEQUENCE NAME            COMBINED P-VALUE  MOTIF DIAGRAM
+-------------            ----------------  -------------
+TU1ZLK-1139                      6.75e-04  427_[+1(5.76e-07)]_158
+TU1ZLK-1168                      1.87e-01  600
+TU1ZLK-1175                      5.36e-01  600
+TU1ZLK-1204                      6.06e-02  428_[-1(5.34e-05)]_157
+TU1ZLK-1262                      6.68e-01  600
+TU1ZLK-1491                      1.26e-02  398_[+1(1.08e-05)]_187
+TU1ZLK-1558                      7.74e-01  600
+TU1ZLK-1562                      6.68e-01  600
+TU1ZLK-1563                      9.76e-04  136_[+1(9.78e-05)]_133_\
+    [-1(8.32e-07)]_301
+TU1ZLK-1632                      1.79e-01  600
+TU1ZLK-1669                      3.14e-02  320_[+1(2.72e-05)]_265
+TU1ZLK-1673                      1.45e-05  262_[+1(1.23e-08)]_323
+TU1ZLK-1763                      3.85e-02  499_[-1(3.35e-05)]_86
+TU1ZLK-1780                      3.56e-03  369_[-1(3.04e-06)]_216
+TU1ZLK-1805                      6.31e-03  313_[+1(5.40e-06)]_272
+TU1ZLK-1820                      2.72e-02  57_[-1(2.35e-05)]_155_\
+    [-1(9.78e-05)]_358
+TU1ZLK-1950                      8.06e-01  600
+TU1ZLK-2073                      1.45e-05  149_[+1(1.23e-08)]_436
+TU1ZLK-2078                      2.35e-02  379_[+1(2.03e-05)]_206
+TU1ZLK-2116                      2.36e-04  317_[-1(2.01e-07)]_268
+TU1ZLK-2118                      2.36e-04  388_[+1(2.01e-07)]_197
+TU1ZLK-212                       9.77e-03  236_[+1(8.38e-06)]_349
+TU1ZLK-2250                      6.29e-01  600
+TU1ZLK-2307                      3.56e-03  81_[+1(9.78e-05)]_233_\
+    [-1(3.04e-06)]_256
+TU1ZLK-2347                      6.31e-03  159_[-1(5.40e-06)]_255_\
+    [-1(8.71e-05)]_156
+TU1ZLK-2349                      1.60e-02  411_[-1(1.38e-05)]_174
+TU1ZLK-2389                      4.35e-03  90_[-1(6.86e-05)]_284_\
+    [+1(3.72e-06)]_196
+TU1ZLK-2564                      1.10e-03  375_[-1(9.43e-07)]_210
+TU1ZLK-2575                      8.86e-01  600
+TU1ZLK-2657                      2.35e-02  89_[+1(2.03e-05)]_496
+TU1ZLK-2844                      1.92e-03  338_[-1(1.64e-06)]_247
+TU1ZLK-2858                      5.24e-03  120_[-1(4.69e-05)]_257_\
+    [+1(4.48e-06)]_193
+TU1ZLK-2872                      1.45e-05  362_[-1(1.23e-08)]_223
+TU1ZLK-2892                      7.74e-01  600
+TU1ZLK-2977                      2.36e-04  384_[+1(2.01e-07)]_201
+TU1ZLK-3117                      3.21e-03  406_[-1(2.75e-06)]_179
+TU1ZLK-313                       3.94e-05  406_[+1(3.36e-08)]_179
+TU1ZLK-314                       6.80e-01  600
+TU1ZLK-3217                      4.71e-02  142_[-1(4.12e-05)]_443
+TU1ZLK-3226                      5.75e-03  319_[+1(4.92e-06)]_266
+TU1ZLK-3241                      4.41e-02  396_[-1(3.85e-05)]_189
+TU1ZLK-3283                      3.95e-03  400_[-1(3.38e-06)]_185
+TU1ZLK-349                       5.63e-01  600
+TU1ZLK-386                       4.35e-03  383_[+1(3.72e-06)]_202
+TU1ZLK-491                       1.26e-02  422_[+1(1.08e-05)]_163
+TU1ZLK-534                       9.86e-01  600
+TU1ZLK-535                       6.29e-05  363_[-1(5.37e-08)]_222
+TU1ZLK-561                       7.63e-01  600
+TU1ZLK-562                       7.57e-03  421_[+1(6.48e-06)]_164
+TU1ZLK-58                        2.92e-03  332_[+1(2.49e-06)]_253
+TU1ZLK-612                       3.60e-02  168_[+1(3.13e-05)]_417
+TU1ZLK-667                       6.75e-04  273_[-1(5.76e-07)]_312
+TU1ZLK-703                       9.14e-01  600
+TU1ZLK-76                        1.73e-02  417_[-1(1.49e-05)]_168
+TU1ZLK-841                       9.76e-04  390_[+1(8.32e-07)]_195
+TU1ZLK-882                       6.29e-05  415_[-1(5.37e-08)]_170
+TU1ZLK-910                       1.53e-03  426_[+1(1.31e-06)]_159
+--------------------------------------------------------------------------------
+
+********************************************************************************
+
+
+********************************************************************************
+Stopped because the next motif E-value > 1.00e-03.
+********************************************************************************
+
+CPU: DESKTOP-OMD76K8
+
+********************************************************************************

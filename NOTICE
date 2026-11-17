@@ -1,0 +1,138 @@
+Third-party data and software
+=============================
+
+This repository's own code and its derived tables are under the licence in LICENSE. The material
+below belongs to others. Where a source's terms make redistribution awkward, this repository ships
+the result of using it and not the source itself, and says so.
+
+REDISTRIBUTED IN data/
+----------------------
+
+Reference genome sequence and its 2003 annotation
+    The promoter windows in data/motifs/tu_upstream_windows.fasta, data/motifs/upstream/ and
+    data/promoter_windows.fasta are cut from the two chromosomes of RIMD 2210633, INSDC records
+    BA000031.2 and BA000032.2, assembly GCA_000196095.1 and RefSeq GCF_000196095.1. The gene
+    coordinates and strands in data/gene_info.csv and its `gene_product_2003` column are that
+    record's own annotation, and data/genome_table.csv carries the assembly and BioSample
+    accessions of the genomes searched for the presence of each secretion system, with the metadata
+    those records give. NCBI places no restrictions on the use or distribution of GenBank data.
+    Makino K, Oshima K, Kurokawa K, et al. 2003. Genome sequence of Vibrio parahaemolyticus: a
+    pathogenic mechanism distinct from that of V. cholerae. Lancet 361:743-749.
+    https://doi.org/10.1016/S0140-6736(03)12659-1
+
+COG-2020 functional categories
+    National Center for Biotechnology Information. The category assignment for RIMD 2210633
+    (GCF_000196095.1), one of COG-2020's reference genomes, is carried in the `cog` column of
+    data/gene_info.csv, and data/cog2020/ holds the three release files it is read from: this
+    assembly's 3,843 rows of the membership file, the definitions of the 2,095 COGs those rows
+    name, re-encoded to UTF-8, and the 26-row functional-category table in full.
+    data/cog2020/README.md gives the release directory and the commands that cut them. NCBI places
+    its own database content in the public domain.
+    Galperin MY, Wolf YI, Makarova KS, Vera Alvarez R, Landsman D, Koonin EV. 2021. COG database
+    update. Nucleic Acids Res 49:D274-D281.
+
+Protein identifiers and curated product names
+    data/gene_info.csv carries a UniProt accession for all 4,570 genes. Its `gene_product` column
+    is curated for 621 of them, and where such a name rests on a database record
+    `curation_evidence` names that record: a UniProt entry, an InterPro or Pfam family, an NCBIfam
+    model or a RefSeq protein. UniProt's data are licensed CC BY 4.0; the other resources are NCBI
+    and EMBL-EBI database content used under their own terms.
+    UniProt Consortium. 2025. UniProt: the Universal Protein Knowledgebase in 2025. Nucleic Acids
+    Res 53:D609-D617.
+    https://doi.org/10.1093/nar/gkae1010
+
+RegPrecise 3.0 regulon predictions
+    592 of the 955 interactions in data/TRN.csv are RegPrecise predictions, marked as such in the
+    `source` and `evidence` columns. Each row carries its own citation.
+    Novichkov PS, Kazakov AE, Ravcheev DA, et al. 2013. RegPrecise 3.0. BMC Genomics 14:745.
+
+Curated literature interactions and promoter records
+    The remaining interactions in data/TRN.csv and every row of
+    data/trn_curated_literature_edges.csv were read out of the primary literature on this organism,
+    as were the assay outcomes recorded against them in data/TRN_evidence.csv, the papers listed
+    with their DOIs in data/TRN_sources.tsv, the mapped promoters and binding outcomes in
+    data/promoter_published_record.tsv and the promoter positions behind data/training_sites.tsv.
+    Each row names its source paper, and what is carried over is the measurement it reports. No
+    publisher's file is redistributed here.
+
+Transcription unit identifiers
+    The TU1ZLK- identifiers in data/gene_info.csv and data/transcription_units.tsv are BioCyc's for
+    this organism, as is the grouping of genes into units that both files carry. BioCyc data are
+    redistributed under its terms; only the identifiers and the gene-to-unit mapping appear here.
+    data/gene_info.csv names 3,130 units over the 4,570 analysed genes.
+    data/transcription_units.tsv is the set the promoter scan of notebook 7 ran over, which is the
+    same grouping taken over the whole reference annotation: 3,315 units over 4,828 genes, 3,314 of
+    them carrying a BioCyc identifier. The remaining one is named by a locus tag and is not
+    BioCyc's: it is the fallback for the one annotated gene that BioCyc's unit list does not place.
+    Karp PD, Billington R, Caspi R, et al. 2019. The BioCyc collection of microbial genomes and
+    metabolic pathways. Brief Bioinform 20:1085-1093.
+
+NOT REDISTRIBUTED, used and cited
+---------------------------------
+
+TXSScan 1.1.4
+    Licensed CC BY-NC-SA 4.0. Its ShareAlike term would reach this whole repository, so its 280
+    HMM profiles and its system definitions are NOT included. The notebooks state the version and
+    the source, and the repository carries only the result of the scan.
+    Abby SS, Cury J, Guglielmini J, Neron B, Touchon M, Rocha EPC. 2016. Identification of protein
+    secretion systems in bacterial genomes. Sci Rep 6:23080.
+    https://doi.org/10.1038/srep23080
+
+Position weight matrices
+    The four matches the paper reports are to CollecTF EXPREG_000008b0 (Fur, V. cholerae) and
+    EXPREG_00000e20 (Zur, P. protegens), and to PRODORIC MX000223 (PurR) and MX000132 (FliA,
+    E. coli). None of the four matrices is redistributed here, and neither is any of the four
+    collections the comparison searched: CollecTF, PRODORIC, RegTransBase and DPInteract.
+    PRODORIC is licensed CC BY-NC 4.0, whose non-commercial term cannot be carried inside an
+    MIT-licensed repository, and no licence statement could be found for CollecTF.
+    What is deposited is the comparison. Its tables in data/motifs/tomtom/ hold 100 rows naming 82
+    distinct target matrices from those four collections, 21 of them CollecTF accessions and 31
+    PRODORIC accessions, and each row carries the target's identifier, the consensus string of its
+    matrix, the offset, the orientation, the number of columns the two matrices share and the p, E
+    and q values. A consensus string is one letter for each column of the matrix it is read from,
+    which is a fact about a published matrix and not the matrix. That is what notebook 6 draws the
+    alignment from and asserts every statistic against, and a reader fetches a matrix from its own
+    database by the identifier the table gives.
+    Kilic S, White ER, Sagitova DM, Cornish JP, Erill I. 2014. CollecTF. Nucleic Acids Res
+    42:D156-D160.
+    Dudek CA, Jahn D. 2022. PRODORIC. Nucleic Acids Res 50:D295-D302.
+
+SOFTWARE RELIED ON
+------------------
+
+PyModulon
+    MIT licence. Not vendored; install it from its own distribution.
+    Sastry AV, Poudel S, Rychel K, et al. 2021. Mining all publicly available expression data to
+    compute dynamic microbial transcriptional regulatory networks. bioRxiv.
+
+iModulonMiner, including the OptICA implementation and the MAPPED read-processing pipeline
+    MIT licence, Copyright (c) 2020 Systems Biology Research Group. Not vendored; the notebooks
+    name the stage of it they correspond to.
+    Li G, Burrows JT, Yuan Y, Lou XA, Palsson BO, Zielinski DC. 2026. iModulonMiner 2.0. Nucleic
+    Acids Res.
+
+MEME Suite (MEME, Tomtom, FIMO)
+    Free for non-commercial research use under its own licence. Not redistributed.
+    Bailey TL, Johnson J, Grant CE, Noble WS. 2015. The MEME Suite. Nucleic Acids Res
+    43:W39-W49.
+
+BLAST+
+    Public domain, NCBI. Not redistributed.
+    Camacho C, Coulouris G, Avagyan V, et al. 2009. BLAST+: architecture and applications. BMC
+    Bioinformatics 10:421.
+
+MacSyFinder v2 and HMMER
+    The two programs that ran the TXSScan profiles. Neither is redistributed; each is published
+    under its own licence and installed from its own distribution.
+    Neron B, Denise R, Coluzzi C, Touchon M, Rocha EPC, Abby SS. 2023. MacSyFinder v2: improved
+    modelling and search engine to identify molecular systems in genomes. Peer Community J 3:e28.
+    https://doi.org/10.24072/pcjournal.250
+    Eddy SR. 2011. Accelerated profile HMM searches. PLoS Comput Biol 7:e1002195.
+    https://doi.org/10.1371/journal.pcbi.1002195
+
+RNA-seq data
+    Every RNA-seq run analysed here is public in the NCBI Sequence Read Archive. No new sequencing
+    was generated for this study, and no sequence read is redistributed here. For each of the 280
+    runs, data/sample_table.csv carries its run, experiment, sample and study accessions together
+    with the library, instrument, file and title fields of its INSDC record as the ENA warehouse
+    serves them. The INSDC places no restrictions on the use or distribution of those records.
