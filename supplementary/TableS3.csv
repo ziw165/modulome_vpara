@@ -1,232 +1,956 @@
-sample,project_name,condition,removal_stage,rule_failed,measured_value
-SRX14401034,,,read processing (MAPPED),"failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content",
-SRX14401035,,,read processing (MAPPED),"failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content",
-SRX14401036,,,read processing (MAPPED),"failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content",
-SRX14401037,,,read processing (MAPPED),"failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content",
-SRX14401038,,,read processing (MAPPED),"failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content",
-SRX14401039,,,read processing (MAPPED),"failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content",
-SRX14401040,,,read processing (MAPPED),"failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content",
-SRX14401041,,,read processing (MAPPED),"failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content",
-SRX14401042,,,read processing (MAPPED),"failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content",
-SRX22362652,,,read processing (MAPPED),"failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content",
-SRX22362653,,,read processing (MAPPED),"failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content",
-SRX22362654,,,read processing (MAPPED),"failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content",
-SRX22362655,,,read processing (MAPPED),"failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content",
-SRX22362656,,,read processing (MAPPED),"failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content",
-SRX22362657,,,read processing (MAPPED),"failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content",
-SRX22362658,,,read processing (MAPPED),"failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content",
-SRX22362659,,,read processing (MAPPED),"failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content",
-SRX22362660,,,read processing (MAPPED),"failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content",
-SRX22362661,,,read processing (MAPPED),"failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content",
-SRX22362662,,,read processing (MAPPED),"failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content",
-SRX22362663,,,read processing (MAPPED),"failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content",
-SRX22362664,,,read processing (MAPPED),"failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content",
-SRX22362665,,,read processing (MAPPED),"failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content",
-SRX22362666,,,read processing (MAPPED),"failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content",
-SRX22986301,,,read processing (MAPPED),"failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content",
-SRX22986302,,,read processing (MAPPED),"failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content",
-SRX22986303,,,read processing (MAPPED),"failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content",
-SRX22986304,,,read processing (MAPPED),"failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content",
-SRX22986305,,,read processing (MAPPED),"failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content",
-SRX22986306,,,read processing (MAPPED),"failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content",
-SRX24998765,,,read processing (MAPPED),"failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content",
-SRX24998766,,,read processing (MAPPED),"failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content",
-SRX24998767,,,read processing (MAPPED),"failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content",
-SRX24998768,,,read processing (MAPPED),"failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content",
-SRX24998769,,,read processing (MAPPED),"failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content",
-SRX24998770,,,read processing (MAPPED),"failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content",
-SRX29077653,,,read processing (MAPPED),"failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content",
-SRX29077654,,,read processing (MAPPED),"failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content",
-SRX29077655,,,read processing (MAPPED),"failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content",
-SRX29077656,,,read processing (MAPPED),"failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content",
-SRX29077657,,,read processing (MAPPED),"failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content",
-SRX29077658,,,read processing (MAPPED),"failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content",
-SRX8219416,,,read processing (MAPPED),"failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content",
-SRX8219988,,,read processing (MAPPED),"failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content",
-SRX879542,,,read processing (MAPPED),"failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content",
-SRX879543,,,read processing (MAPPED),"failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content",
-SRX879544,,,read processing (MAPPED),"failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content",
-SRX879545,,,read processing (MAPPED),"failed FastQC: per-base sequence quality, per-sequence quality scores or per-base N content",
-SRX3787393,,,metadata curation,"run deposited twice under a second BioProject, dropped at curation",
-SRX3787394,,,metadata curation,"run deposited twice under a second BioProject, dropped at curation",
-SRX3787395,,,metadata curation,"run deposited twice under a second BioProject, dropped at curation",
-SRX3787396,,,metadata curation,"run deposited twice under a second BioProject, dropped at curation",
-SRX20864258,VpAHPND,VpAHPND_7B_stm,read depth,"fewer than 500,000 reads assigned to coding sequence","151,259 reads"
-SRX20864259,VpAHPND,control_stm,read depth,"fewer than 500,000 reads assigned to coding sequence","82,392 reads"
-SRX3578359,aqueous ozone,aqueous ozone (1) low,read depth,"fewer than 500,000 reads assigned to coding sequence","418,450 reads"
-SRX3578360,aqueous ozone,wt,read depth,"fewer than 500,000 reads assigned to coding sequence","472,259 reads"
-SRX3578361,aqueous ozone,aqueous ozone (10) high,read depth,"fewer than 500,000 reads assigned to coding sequence","153,773 reads"
-SRX6927158,host Infect C.elegans,VC12,read depth,"fewer than 500,000 reads assigned to coding sequence","45,438 reads"
-SRX6927159,host Infect C.elegans,VC12,read depth,"fewer than 500,000 reads assigned to coding sequence","33,445 reads"
-SRX6927160,host Infect C.elegans,VC12,read depth,"fewer than 500,000 reads assigned to coding sequence","46,088 reads"
-SRX6927161,host Infect C.elegans,VC24,read depth,"fewer than 500,000 reads assigned to coding sequence","302,419 reads"
-SRX6927162,host Infect C.elegans,VC24,read depth,"fewer than 500,000 reads assigned to coding sequence","335,390 reads"
-SRX6927163,host Infect C.elegans,VC24,read depth,"fewer than 500,000 reads assigned to coding sequence","384,502 reads"
-SRX6927164,host Infect C.elegans,VC36,read depth,"fewer than 500,000 reads assigned to coding sequence","35,891 reads"
-SRX6927165,host Infect C.elegans,VC36,read depth,"fewer than 500,000 reads assigned to coding sequence","13,129 reads"
-SRX6927166,host Infect C.elegans,VC36,read depth,"fewer than 500,000 reads assigned to coding sequence","11,491 reads"
-SRX6927167,host Infect C.elegans,VC48,read depth,"fewer than 500,000 reads assigned to coding sequence","122,787 reads"
-SRX6927176,host Infect C.elegans,V48,read depth,"fewer than 500,000 reads assigned to coding sequence","195,144 reads"
-SRX6927184,host Infect C.elegans,VC48,read depth,"fewer than 500,000 reads assigned to coding sequence","38,350 reads"
-SRX6927185,host Infect C.elegans,VC48,read depth,"fewer than 500,000 reads assigned to coding sequence","32,214 reads"
-SRX8202597,5HP,sea water,read depth,"fewer than 500,000 reads assigned to coding sequence","243,654 reads"
-SRX8209119,5HP,sea water,read depth,"fewer than 500,000 reads assigned to coding sequence","330,556 reads"
-SRX8213953,5HP,sea water,read depth,"fewer than 500,000 reads assigned to coding sequence","488,411 reads"
-SRX8218980,5HP,spent seawater,read depth,"fewer than 500,000 reads assigned to coding sequence","407,065 reads"
-SRX8896356,VPAHPND,PSU5591_untreated,read depth,"fewer than 500,000 reads assigned to coding sequence","475,330 reads"
-SRX11030881,VpaChn25_0734,com,global correlation,median correlation to all other samples below median - 5 x MAD (cut-off 0.482),r = 0.314
-SRX11030882,VpaChn25_0734,com,global correlation,median correlation to all other samples below median - 5 x MAD (cut-off 0.482),r = 0.317
-SRX13243754,oregano essential oil,oregano essential oil,global correlation,median correlation to all other samples below median - 5 x MAD (cut-off 0.482),r = 0.410
-SRX13243756,oregano essential oil,oregano essential oil,global correlation,median correlation to all other samples below median - 5 x MAD (cut-off 0.482),r = 0.344
-SRX3412344,co-cultivated,wt,global correlation,median correlation to all other samples below median - 5 x MAD (cut-off 0.482),r = 0.400
-SRX3412345,co-cultivated,BS+VP,global correlation,median correlation to all other samples below median - 5 x MAD (cut-off 0.482),r = 0.430
-SRX3412346,co-cultivated,PP+VP,global correlation,median correlation to all other samples below median - 5 x MAD (cut-off 0.482),r = 0.471
-SRX8179218,2HP,sea water,global correlation,median correlation to all other samples below median - 5 x MAD (cut-off 0.482),r = 0.414
-SRX9260878,sequencing2,strain_137_wt,global correlation,median correlation to all other samples below median - 5 x MAD (cut-off 0.482),r = 0.447
-ERX4593095,Nitrite/Nitrate,wt,biological replicate,only sample of its project and condition group,
-SRX10530363,VPA0369,wt,biological replicate,only sample of its project and condition group,
-SRX10530364,VPA0369,VPA0369,biological replicate,only sample of its project and condition group,
-SRX1074993,resveratrol1,resveratrol,biological replicate,only sample of its project and condition group,
-SRX11030880,VpaChn25_0734,com,biological replicate,only sample of its project and condition group,
-SRX11221870,LPS on drug resistance,WTLB,biological replicate,only sample of its project and condition group,
-SRX11221871,LPS on drug resistance,WTPB,biological replicate,only sample of its project and condition group,
-SRX1126044,resveratrol2,wt,biological replicate,only sample of its project and condition group,
-SRX1129579,resveratrol2,resveratrol,biological replicate,only sample of its project and condition group,
-SRX11833300,ampicillin ,wt ,biological replicate,only sample of its project and condition group,
-SRX11833301,ampicillin,1x MIC ampicillin,biological replicate,only sample of its project and condition group,
-SRX12408720,wild plant active compounds,wt ATCC 17802,biological replicate,only sample of its project and condition group,
-SRX12408721,wild plant active compounds,wild plant active compounds ATCC 17802,biological replicate,only sample of its project and condition group,
-SRX12408722,wild plant active compounds,wt B4-10,biological replicate,only sample of its project and condition group,
-SRX12408723,wild plant active compounds,wild plant active compounds B4-10,biological replicate,only sample of its project and condition group,
-SRX13243755,oregano essential oil,oregano essential oil,biological replicate,only sample of its project and condition group,
-SRX14808336,Ampicillin2 B2-28,wt,biological replicate,only sample of its project and condition group,
-SRX14808337,Ampicillin2 B2-28,Ampicillin,biological replicate,only sample of its project and condition group,
-SRX14808338,kanamycin N9-20,wt,biological replicate,only sample of its project and condition group,
-SRX14808339,kanamycin N9-20,kanamycin,biological replicate,only sample of its project and condition group,
-SRX14808340,Ca2+ N10-18,wt,biological replicate,only sample of its project and condition group,
-SRX14808341,Ca2+ N10-18,Ca2,biological replicate,only sample of its project and condition group,
-SRX14808342,Streptomycin N2-5,wt,biological replicate,only sample of its project and condition group,
-SRX14808343,Streptomycin N2-5,Streptomycin,biological replicate,only sample of its project and condition group,
-SRX14867011,biofilm and floating state,wt,biological replicate,only sample of its project and condition group,
-SRX14867012,biofilm and floating state,BF,biological replicate,only sample of its project and condition group,
-SRX18424876,plant extracts CC1,CC1 from P. kleiniana Wight et Arn.,biological replicate,only sample of its project and condition group,
-SRX18424877,plant extracts CC1,wt,biological replicate,only sample of its project and condition group,
-SRX18424989,hypoxic,wt B1-21,biological replicate,only sample of its project and condition group,
-SRX18424990,hypoxic,hypoxic B1-21,biological replicate,only sample of its project and condition group,
-SRX18424991,hypoxic,wt ATCC 17802,biological replicate,only sample of its project and condition group,
-SRX18424992,hypoxic,hypoxic ATCC 17802,biological replicate,only sample of its project and condition group,
-SRX18424993,hypoxic,wt B8-26,biological replicate,only sample of its project and condition group,
-SRX18424994,hypoxic,hypoxic B8-26,biological replicate,only sample of its project and condition group,
-SRX18424995,hypoxic,wt N2-5,biological replicate,only sample of its project and condition group,
-SRX18424996,hypoxic,hypoxic N2-5,biological replicate,only sample of its project and condition group,
-SRX18424997,hypoxic,wt L7-40,biological replicate,only sample of its project and condition group,
-SRX19297931,ampicillin3,wt,biological replicate,only sample of its project and condition group,
-SRX19297932,ampicillin3,AMP,biological replicate,only sample of its project and condition group,
-SRX19511578,protophage gene cluster,WT,biological replicate,only sample of its project and condition group,
-SRX19511579,protophage gene cluster,del_0713_com,biological replicate,only sample of its project and condition group,
-SRX19511580,protophage gene cluster,del_0714_com,biological replicate,only sample of its project and condition group,
-SRX19511581,protophage gene cluster,del_rs25055_com,biological replicate,only sample of its project and condition group,
-SRX19511582,protophage gene cluster,del_all_three_com,biological replicate,only sample of its project and condition group,
-SRX19511583,protophage gene cluster,0713_del,biological replicate,only sample of its project and condition group,
-SRX19511584,protophage gene cluster,0714_del,biological replicate,only sample of its project and condition group,
-SRX19511585,protophage gene cluster,del_rs25055,biological replicate,only sample of its project and condition group,
-SRX19511586,protophage gene cluster,del_all_three,biological replicate,only sample of its project and condition group,
-SRX1959799,Bile Salts,Bile Salts,biological replicate,only sample of its project and condition group,
-SRX20864255,VpAHPND,VpAHPND_J36,biological replicate,only sample of its project and condition group,
-SRX20864256,VpAHPND,VpAHPND_7B,biological replicate,only sample of its project and condition group,
-SRX20864257,VpAHPND,VpAHPND_J36_stm,biological replicate,only sample of its project and condition group,
-SRX21774012,phage gene,VpaChn25_0742 del,biological replicate,only sample of its project and condition group,
-SRX21774013,phage gene,VpaChn25_0743 del,biological replicate,only sample of its project and condition group,
-SRX21774014,phage gene,VpaChn25_0744 del,biological replicate,only sample of its project and condition group,
-SRX21774015,phage gene,VpaChn25_0745 del,biological replicate,only sample of its project and condition group,
-SRX21774016,phage gene,del all four,biological replicate,only sample of its project and condition group,
-SRX21774017,phage gene,wt,biological replicate,only sample of its project and condition group,
-SRX21846142,CC2 ,wt,biological replicate,only sample of its project and condition group,
-SRX21846143,CC2 ,CC2 ,biological replicate,only sample of its project and condition group,
-SRX21871932,plant extracts,wt,biological replicate,only sample of its project and condition group,
-SRX21871933,plant extracts,plant extracts,biological replicate,only sample of its project and condition group,
-SRX23532596,TtrRS (The two-component system TtrRS boosts Vibrio parahaemolyticus colonization by exploiting sulfur compounds in host gut),WT,biological replicate,only sample of its project and condition group,
-SRX23532597,TtrRS (The two-component system TtrRS boosts Vibrio parahaemolyticus colonization by exploiting sulfur compounds in host gut),ttrR,biological replicate,only sample of its project and condition group,
-SRX26723742,solid or on the liquid culture,solid,biological replicate,only sample of its project and condition group,
-SRX26723743,solid or on the liquid culture,liquid,biological replicate,only sample of its project and condition group,
-SRX28265685,under surface condition,HZ,biological replicate,only sample of its project and condition group,
-SRX28265686,under surface condition,RIMD2210633,biological replicate,only sample of its project and condition group,
-SRX28295739,motI,HZ_L,biological replicate,only sample of its project and condition group,
-SRX28295740,motI,HZ_S,biological replicate,only sample of its project and condition group,
-SRX28295741,motI,motI_L,biological replicate,only sample of its project and condition group,
-SRX28295742,motI,motI_S,biological replicate,only sample of its project and condition group,
-SRX8954235,VPAHPND,PSU5591_treated,biological replicate,only sample of its project and condition group,
-SRX9260877,sequencing2,strain_123_wt ,biological replicate,only sample of its project and condition group,
-SRX15487995,sequencing,Sal,replicate agreement,replicates correlate at Pearson r < 0.95,best r = 0.945
-SRX15487998,sequencing,com,replicate agreement,replicates correlate at Pearson r < 0.95,best r = 0.925
-SRX1790932,biofilm and planktonic,Exponential phase ,replicate agreement,replicates correlate at Pearson r < 0.95,best r = 0.927
-SRX1790945,biofilm and planktonic,Exponential phase ,replicate agreement,replicates correlate at Pearson r < 0.95,best r = 0.927
-SRX18799044,CpsQ regulon ,WT,replicate agreement,replicates correlate at Pearson r < 0.95,best r = 0.943
-SRX18799045,CpsQ regulon ,WT,replicate agreement,replicates correlate at Pearson r < 0.95,best r = 0.943
-SRX19683846,L-arabinose (inhibit VP),1% L-arabinose,replicate agreement,replicates correlate at Pearson r < 0.95,best r = 0.935
-SRX19683848,L-arabinose (inhibit VP),1% L-arabinose,replicate agreement,replicates correlate at Pearson r < 0.95,best r = 0.935
-SRX19683849,L-arabinose (inhibit VP),2g/ml chloramphenicol,replicate agreement,replicates correlate at Pearson r < 0.95,best r = 0.919
-SRX19683850,L-arabinose (inhibit VP),2g/ml chloramphenicol,replicate agreement,replicates correlate at Pearson r < 0.95,best r = 0.919
-SRX19841807,temperature (tdh+),5d-30C,replicate agreement,replicates correlate at Pearson r < 0.95,best r = 0.937
-SRX21086207,"VP0877, VP1993 and VPA0388 regulons",mut VP0877,replicate agreement,replicates correlate at Pearson r < 0.95,best r = 0.926
-SRX21086208,"VP0877, VP1993 and VPA0388 regulons",mut VP1993,replicate agreement,replicates correlate at Pearson r < 0.95,best r = 0.938
-SRX22108795,streptomycin resistance strain compare,wt,replicate agreement,replicates correlate at Pearson r < 0.95,best r = 0.944
-SRX25303459,early and mid-exponential growth,Early-exp LBS (LB supplemented with 2% NaCl) to an OD of 0.4 (early) and 2.5 (mid),replicate agreement,replicates correlate at Pearson r < 0.95,best r = 0.946
-SRX25303460,early and mid-exponential growth,Early-exp LBS (LB supplemented with 2% NaCl) to an OD of 0.4 (early) and 2.5 (mid),replicate agreement,replicates correlate at Pearson r < 0.95,best r = 0.946
-SRX26887436,curcumin or epigallocatechin gallate,EGCG4,replicate agreement,replicates correlate at Pearson r < 0.95,best r = 0.949
-SRX28806845,coastal mudflats,KO14,replicate agreement,replicates correlate at Pearson r < 0.95,best r = 0.932
-SRX28806848,coastal mudflats,WT,replicate agreement,replicates correlate at Pearson r < 0.95,best r = 0.946
-SRX7563851,VscF,wt,replicate agreement,replicates correlate at Pearson r < 0.95,best r = 0.932
-SRX7563852,VscF,wt,replicate agreement,replicates correlate at Pearson r < 0.95,best r = 0.926
-SRX7563853,VscF,wt,replicate agreement,replicates correlate at Pearson r < 0.95,best r = 0.932
-SRX7563854,VscF,del vscF,replicate agreement,replicates correlate at Pearson r < 0.95,best r = 0.908
-SRX7563855,VscF,del vscF,replicate agreement,replicates correlate at Pearson r < 0.95,best r = 0.903
-SRX7563856,VscF,del vscF,replicate agreement,replicates correlate at Pearson r < 0.95,best r = 0.908
-SRX8175510,temperature,15 C,replicate agreement,replicates correlate at Pearson r < 0.95,best r = 0.933
-SRX8175513,temperature,37 C,replicate agreement,replicates correlate at Pearson r < 0.95,best r = 0.947
-SRX8177209,2HP,sea water,replicate agreement,replicates correlate at Pearson r < 0.95,best r = 0.910
-SRX8177732,2HP,sea water,replicate agreement,replicates correlate at Pearson r < 0.95,best r = 0.910
-SRX8179595,2HP,spent seawater,replicate agreement,replicates correlate at Pearson r < 0.95,best r = 0.888
-SRX8183975,2HP,spent seawater,replicate agreement,replicates correlate at Pearson r < 0.95,best r = 0.890
-SRX8185793,2HP,spent seawater,replicate agreement,replicates correlate at Pearson r < 0.95,best r = 0.890
-ERX4333953,cadC,del cadC,metadata curation,condition could not be resolved against the deposit,the paper that deposited these data sequenced only wild type with and without pH 5.5
-ERX4333954,cadC,del cadC,metadata curation,condition could not be resolved against the deposit,the paper that deposited these data sequenced only wild type with and without pH 5.5
-ERX4333955,cadC,del cadC,metadata curation,condition could not be resolved against the deposit,the paper that deposited these data sequenced only wild type with and without pH 5.5
-ERX4593096,Nitrite/Nitrate,Nitrite,reference condition,the sample's own reference condition did not survive the checkpoints above,
-ERX4593097,Nitrite/Nitrate,Nitrite,reference condition,the sample's own reference condition did not survive the checkpoints above,
-ERX4593098,Nitrite/Nitrate,Nitrate,reference condition,the sample's own reference condition did not survive the checkpoints above,
-ERX4593099,Nitrite/Nitrate,Nitrate,reference condition,the sample's own reference condition did not survive the checkpoints above,
-SRX13243750,oregano essential oil,wt,reference group,reference group with no test condition beside it,reference arm with no test condition beside it
-SRX13243751,oregano essential oil,wt,reference group,reference group with no test condition beside it,reference arm with no test condition beside it
-SRX13243752,oregano essential oil,wt,reference group,reference group with no test condition beside it,reference arm with no test condition beside it
-SRX13243753,oregano essential oil,wt,reference group,reference group with no test condition beside it,reference arm with no test condition beside it
-SRX15487992,sequencing,wt,metadata curation,condition could not be resolved against the deposit,no publication; conditions Sal and com undefined
-SRX15487993,sequencing,wt,metadata curation,condition could not be resolved against the deposit,no publication; conditions Sal and com undefined
-SRX15487994,sequencing,wt,metadata curation,condition could not be resolved against the deposit,no publication; conditions Sal and com undefined
-SRX15487996,sequencing,Sal,metadata curation,condition could not be resolved against the deposit,no publication; conditions Sal and com undefined
-SRX15487997,sequencing,Sal,metadata curation,condition could not be resolved against the deposit,no publication; conditions Sal and com undefined
-SRX15487999,sequencing,com,metadata curation,condition could not be resolved against the deposit,no publication; conditions Sal and com undefined
-SRX15488000,sequencing,com,metadata curation,condition could not be resolved against the deposit,no publication; conditions Sal and com undefined
-SRX1790946,biofilm and planktonic,Stationary phase,reference condition,the sample's own reference condition did not survive the checkpoints above,
-SRX1790947,biofilm and planktonic,Stationary phase,reference condition,the sample's own reference condition did not survive the checkpoints above,
-SRX1790948,biofilm and planktonic,Biofilm stage,reference condition,the sample's own reference condition did not survive the checkpoints above,
-SRX1790949,biofilm and planktonic,Biofilm stage,reference condition,the sample's own reference condition did not survive the checkpoints above,
-SRX18799046,CpsQ regulon,cpsQ,reference condition,the sample's own reference condition did not survive the checkpoints above,
-SRX18799047,CpsQ regulon,cpsQ,reference condition,the sample's own reference condition did not survive the checkpoints above,
-SRX19683847,L-arabinose (inhibit VP),WT,reference group,reference group with no test condition beside it,reference arm with no test condition beside it
-SRX19683851,L-arabinose (inhibit VP),WT,reference group,reference group with no test condition beside it,reference arm with no test condition beside it
-SRX25303457,early and mid-exponential growth,Mid-exp LBS (LB supplemented with 2% NaCl) to an OD of 0.4 (early) and 2.5 (mid),reference condition,the sample's own reference condition did not survive the checkpoints above,
-SRX25303458,early and mid-exponential growth,Mid-exp LBS (LB supplemented with 2% NaCl) to an OD of 0.4 (early) and 2.5 (mid),reference condition,the sample's own reference condition did not survive the checkpoints above,
-SRX28806846,coastal mudflats,KO14,metadata curation,condition could not be resolved against the deposit,no publication; knockout of an unmapped gene in an O4 isolate
-SRX28806847,coastal mudflats,KO14,metadata curation,condition could not be resolved against the deposit,no publication; knockout of an unmapped gene in an O4 isolate
-SRX28806849,coastal mudflats,WT,metadata curation,condition could not be resolved against the deposit,no publication; knockout of an unmapped gene in an O4 isolate
-SRX28806850,coastal mudflats,WT,metadata curation,condition could not be resolved against the deposit,no publication; knockout of an unmapped gene in an O4 isolate
-SRX8174060,S02,tsb,reference group,reference group with no test condition beside it,reference arm with no test condition beside it
-SRX8174249,S02,tsb,reference group,reference group with no test condition beside it,reference arm with no test condition beside it
-SRX8174523,S02,tsb,reference group,reference group with no test condition beside it,reference arm with no test condition beside it
-SRX8174964,2HP,tsb,reference group,reference group with no test condition beside it,single-condition BioProject PRJNA628080
-SRX8175201,2HP,tsb,reference group,reference group with no test condition beside it,single-condition BioProject PRJNA628080
-SRX8175476,2HP,tsb,reference group,reference group with no test condition beside it,single-condition BioProject PRJNA628080
-SRX8186795,5HP,tsb,reference group,reference group with no test condition beside it,single-condition BioProject PRJNA628841
-SRX8188383,5HP,tsb,reference group,reference group with no test condition beside it,single-condition BioProject PRJNA628841
-SRX8199655,5HP,tsb,reference group,reference group with no test condition beside it,single-condition BioProject PRJNA628841
+regulator,regulator_locus,target_locus,effect,citation
+AphA,VP2762,VP0376,+,"Zhang N, Xu W, Li X, Zhang M, Luo X, Ni B, Lu R, Zhang Y. 2025. J Bacteriol 207(10):e00104-25. doi:10.1128/jb.00104-25"
+AphA,VP2762,VP1688,+,"Zhang Y, Hu L, Qiu Y, Osei-Adjei G, Tang H, Zhang Y, Zhang R, Sheng X, Xu S, Yang W, Yang H, Yin Z, Yang R, Huang X, Zhou D. 2019. Environ Microbiol 21(3):1054-1067. doi:10.1111/1462-2920.14524 | Zhang C, Wang Y, Wang C, Lu J, Yin H, Shi Y, Zhao Z. 2025. mBio 16(12):e02944-25. doi:10.1128/mbio.02944-25"
+AphA,VP2762,VP1689,+,"Zhang Y, Hu L, Qiu Y, Osei-Adjei G, Tang H, Zhang Y, Zhang R, Sheng X, Xu S, Yang W, Yang H, Yin Z, Yang R, Huang X, Zhou D. 2019. Environ Microbiol 21(3):1054-1067. doi:10.1111/1462-2920.14524 | Zhang C, Wang Y, Wang C, Lu J, Yin H, Shi Y, Zhao Z. 2025. mBio 16(12):e02944-25. doi:10.1128/mbio.02944-25"
+AphA,VP2762,VP1690,+,"Zhang Y, Hu L, Qiu Y, Osei-Adjei G, Tang H, Zhang Y, Zhang R, Sheng X, Xu S, Yang W, Yang H, Yin Z, Yang R, Huang X, Zhou D. 2019. Environ Microbiol 21(3):1054-1067. doi:10.1111/1462-2920.14524 | Zhang C, Wang Y, Wang C, Lu J, Yin H, Shi Y, Zhao Z. 2025. mBio 16(12):e02944-25. doi:10.1128/mbio.02944-25"
+AphA,VP2762,VP1691,+,"Zhang Y, Hu L, Qiu Y, Osei-Adjei G, Tang H, Zhang Y, Zhang R, Sheng X, Xu S, Yang W, Yang H, Yin Z, Yang R, Huang X, Zhou D. 2019. Environ Microbiol 21(3):1054-1067. doi:10.1111/1462-2920.14524 | Zhang C, Wang Y, Wang C, Lu J, Yin H, Shi Y, Zhao Z. 2025. mBio 16(12):e02944-25. doi:10.1128/mbio.02944-25"
+AphA,VP2762,VP1692,+,"Zhang Y, Hu L, Qiu Y, Osei-Adjei G, Tang H, Zhang Y, Zhang R, Sheng X, Xu S, Yang W, Yang H, Yin Z, Yang R, Huang X, Zhou D. 2019. Environ Microbiol 21(3):1054-1067. doi:10.1111/1462-2920.14524 | Zhang C, Wang Y, Wang C, Lu J, Yin H, Shi Y, Zhao Z. 2025. mBio 16(12):e02944-25. doi:10.1128/mbio.02944-25"
+AphA,VP2762,VP1693,+,"Zhang Y, Hu L, Qiu Y, Osei-Adjei G, Tang H, Zhang Y, Zhang R, Sheng X, Xu S, Yang W, Yang H, Yin Z, Yang R, Huang X, Zhou D. 2019. Environ Microbiol 21(3):1054-1067. doi:10.1111/1462-2920.14524 | Zhang C, Wang Y, Wang C, Lu J, Yin H, Shi Y, Zhao Z. 2025. mBio 16(12):e02944-25. doi:10.1128/mbio.02944-25"
+AphA,VP2762,VP1694,+,"Zhang Y, Hu L, Qiu Y, Osei-Adjei G, Tang H, Zhang Y, Zhang R, Sheng X, Xu S, Yang W, Yang H, Yin Z, Yang R, Huang X, Zhou D. 2019. Environ Microbiol 21(3):1054-1067. doi:10.1111/1462-2920.14524 | Zhang C, Wang Y, Wang C, Lu J, Yin H, Shi Y, Zhao Z. 2025. mBio 16(12):e02944-25. doi:10.1128/mbio.02944-25"
+AphA,VP2762,VP1695,+,"Zhang Y, Hu L, Qiu Y, Osei-Adjei G, Tang H, Zhang Y, Zhang R, Sheng X, Xu S, Yang W, Yang H, Yin Z, Yang R, Huang X, Zhou D. 2019. Environ Microbiol 21(3):1054-1067. doi:10.1111/1462-2920.14524 | Zhang C, Wang Y, Wang C, Lu J, Yin H, Shi Y, Zhao Z. 2025. mBio 16(12):e02944-25. doi:10.1128/mbio.02944-25"
+AphA,VP2762,VP1696,+,"Zhang Y, Hu L, Qiu Y, Osei-Adjei G, Tang H, Zhang Y, Zhang R, Sheng X, Xu S, Yang W, Yang H, Yin Z, Yang R, Huang X, Zhou D. 2019. Environ Microbiol 21(3):1054-1067. doi:10.1111/1462-2920.14524 | Zhang C, Wang Y, Wang C, Lu J, Yin H, Shi Y, Zhao Z. 2025. mBio 16(12):e02944-25. doi:10.1128/mbio.02944-25"
+AphA,VP2762,VP1697,+,"Zhang Y, Hu L, Qiu Y, Osei-Adjei G, Tang H, Zhang Y, Zhang R, Sheng X, Xu S, Yang W, Yang H, Yin Z, Yang R, Huang X, Zhou D. 2019. Environ Microbiol 21(3):1054-1067. doi:10.1111/1462-2920.14524 | Zhang C, Wang Y, Wang C, Lu J, Yin H, Shi Y, Zhao Z. 2025. mBio 16(12):e02944-25. doi:10.1128/mbio.02944-25"
+AphA,VP2762,VP1698,+,"Zhang Y, Hu L, Qiu Y, Osei-Adjei G, Tang H, Zhang Y, Zhang R, Sheng X, Xu S, Yang W, Yang H, Yin Z, Yang R, Huang X, Zhou D. 2019. Environ Microbiol 21(3):1054-1067. doi:10.1111/1462-2920.14524 | Zhang C, Wang Y, Wang C, Lu J, Yin H, Shi Y, Zhao Z. 2025. mBio 16(12):e02944-25. doi:10.1128/mbio.02944-25"
+AphA,VP2762,VP1699,+,"Zhang Y, Hu L, Qiu Y, Osei-Adjei G, Tang H, Zhang Y, Zhang R, Sheng X, Xu S, Yang W, Yang H, Yin Z, Yang R, Huang X, Zhou D. 2019. Environ Microbiol 21(3):1054-1067. doi:10.1111/1462-2920.14524 | Zhang C, Wang Y, Wang C, Lu J, Yin H, Shi Y, Zhao Z. 2025. mBio 16(12):e02944-25. doi:10.1128/mbio.02944-25"
+AphA,VP2762,VP1700,+,"Zhang Y, Hu L, Qiu Y, Osei-Adjei G, Tang H, Zhang Y, Zhang R, Sheng X, Xu S, Yang W, Yang H, Yin Z, Yang R, Huang X, Zhou D. 2019. Environ Microbiol 21(3):1054-1067. doi:10.1111/1462-2920.14524 | Zhang C, Wang Y, Wang C, Lu J, Yin H, Shi Y, Zhao Z. 2025. mBio 16(12):e02944-25. doi:10.1128/mbio.02944-25"
+ArgR,VP0324,VP2371,+-,RegPrecise
+ArgR,VP0324,VP2652,+-,RegPrecise
+ArgR,VP0324,VP2653,+-,RegPrecise
+ArgR,VP0324,VP2756,+-,RegPrecise
+ArgR,VP0324,VP2757,+-,RegPrecise
+ArgR,VP0324,VP2758,+-,RegPrecise
+ArgR,VP0324,VP2759,+-,RegPrecise
+ArgR,VP0324,VP2760,+-,RegPrecise
+ArgR,VP0324,VP2795,+-,RegPrecise
+ArgR,VP0324,VP2796,+-,RegPrecise
+ArgR,VP0324,VP2797,+-,RegPrecise
+ArgR,VP0324,VPA0636,+-,RegPrecise
+ArgR,VP0324,VPA0637,+-,RegPrecise
+ArgR,VP0324,VPA0638,+-,RegPrecise
+ArgR,VP0324,VPA0639,+-,RegPrecise
+BirA,VP2931,VP1112,-,RegPrecise
+BirA,VP2931,VP1113,-,RegPrecise
+BirA,VP2931,VP1114,-,RegPrecise
+BirA,VP2931,VP1115,-,RegPrecise
+BirA,VP2931,VP1116,-,RegPrecise
+CalR,VP0350,VP0820,-,"Osei-Adjei G, Gao H, Zhang Y, Zhang L, Yang W, Yang H, Yin Z, Huang X, Zhang Y, Zhou D. 2017. Oncotarget 8(39):65809-65822. doi:10.18632/oncotarget.19498 | Chang J, Zhou Y, Zhang M, Li X, Zhang N, Luo X, Ni B, Lu R, Zhang Y. 2025. Appl Environ Microbiol 91(10):e00724-25. doi:10.1128/aem.00724-25"
+CalR,VP0350,VP1655,-,"Osei-Adjei G, Gao H, Zhang Y, Zhang L, Yang W, Yang H, Yin Z, Huang X, Zhang Y, Zhou D. 2017. Oncotarget 8(39):65809-65822. doi:10.18632/oncotarget.19498"
+CalR,VP0350,VP1656,-,"Osei-Adjei G, Gao H, Zhang Y, Zhang L, Yang W, Yang H, Yin Z, Huang X, Zhang Y, Zhou D. 2017. Oncotarget 8(39):65809-65822. doi:10.18632/oncotarget.19498"
+CalR,VP0350,VP1657,-,"Osei-Adjei G, Gao H, Zhang Y, Zhang L, Yang W, Yang H, Yin Z, Huang X, Zhang Y, Zhou D. 2017. Oncotarget 8(39):65809-65822. doi:10.18632/oncotarget.19498"
+CalR,VP0350,VP1658,-,"Osei-Adjei G, Gao H, Zhang Y, Zhang L, Yang W, Yang H, Yin Z, Huang X, Zhang Y, Zhou D. 2017. Oncotarget 8(39):65809-65822. doi:10.18632/oncotarget.19498"
+CalR,VP0350,VP1659,-,"Osei-Adjei G, Gao H, Zhang Y, Zhang L, Yang W, Yang H, Yin Z, Huang X, Zhang Y, Zhou D. 2017. Oncotarget 8(39):65809-65822. doi:10.18632/oncotarget.19498"
+CalR,VP0350,VP1660,-,"Osei-Adjei G, Gao H, Zhang Y, Zhang L, Yang W, Yang H, Yin Z, Huang X, Zhang Y, Zhou D. 2017. Oncotarget 8(39):65809-65822. doi:10.18632/oncotarget.19498"
+CalR,VP0350,VP1661,-,"Osei-Adjei G, Gao H, Zhang Y, Zhang L, Yang W, Yang H, Yin Z, Huang X, Zhang Y, Zhou D. 2017. Oncotarget 8(39):65809-65822. doi:10.18632/oncotarget.19498"
+CalR,VP0350,VP1662,-,"Osei-Adjei G, Gao H, Zhang Y, Zhang L, Yang W, Yang H, Yin Z, Huang X, Zhang Y, Zhou D. 2017. Oncotarget 8(39):65809-65822. doi:10.18632/oncotarget.19498"
+CalR,VP0350,VP1663,-,"Osei-Adjei G, Gao H, Zhang Y, Zhang L, Yang W, Yang H, Yin Z, Huang X, Zhang Y, Zhou D. 2017. Oncotarget 8(39):65809-65822. doi:10.18632/oncotarget.19498"
+CalR,VP0350,VP1664,-,"Osei-Adjei G, Gao H, Zhang Y, Zhang L, Yang W, Yang H, Yin Z, Huang X, Zhang Y, Zhou D. 2017. Oncotarget 8(39):65809-65822. doi:10.18632/oncotarget.19498"
+CalR,VP0350,VP1665,-,"Osei-Adjei G, Gao H, Zhang Y, Zhang L, Yang W, Yang H, Yin Z, Huang X, Zhang Y, Zhou D. 2017. Oncotarget 8(39):65809-65822. doi:10.18632/oncotarget.19498"
+CalR,VP0350,VP1666,-,"Osei-Adjei G, Gao H, Zhang Y, Zhang L, Yang W, Yang H, Yin Z, Huang X, Zhang Y, Zhou D. 2017. Oncotarget 8(39):65809-65822. doi:10.18632/oncotarget.19498"
+CalR,VP0350,VP1667,-,"Osei-Adjei G, Gao H, Zhang Y, Zhang L, Yang W, Yang H, Yin Z, Huang X, Zhang Y, Zhou D. 2017. Oncotarget 8(39):65809-65822. doi:10.18632/oncotarget.19498"
+CalR,VP0350,VP1686,-,"Osei-Adjei G, Gao H, Zhang Y, Zhang L, Yang W, Yang H, Yin Z, Huang X, Zhang Y, Zhou D. 2017. Oncotarget 8(39):65809-65822. doi:10.18632/oncotarget.19498"
+CalR,VP0350,VP1687,-,"Osei-Adjei G, Gao H, Zhang Y, Zhang L, Yang W, Yang H, Yin Z, Huang X, Zhang Y, Zhou D. 2017. Oncotarget 8(39):65809-65822. doi:10.18632/oncotarget.19498"
+CalR,VP0350,VP1688,-,"Osei-Adjei G, Gao H, Zhang Y, Zhang L, Yang W, Yang H, Yin Z, Huang X, Zhang Y, Zhou D. 2017. Oncotarget 8(39):65809-65822. doi:10.18632/oncotarget.19498"
+CalR,VP0350,VP1689,-,"Osei-Adjei G, Gao H, Zhang Y, Zhang L, Yang W, Yang H, Yin Z, Huang X, Zhang Y, Zhou D. 2017. Oncotarget 8(39):65809-65822. doi:10.18632/oncotarget.19498"
+CalR,VP0350,VP1690,-,"Osei-Adjei G, Gao H, Zhang Y, Zhang L, Yang W, Yang H, Yin Z, Huang X, Zhang Y, Zhou D. 2017. Oncotarget 8(39):65809-65822. doi:10.18632/oncotarget.19498"
+CalR,VP0350,VP1691,-,"Osei-Adjei G, Gao H, Zhang Y, Zhang L, Yang W, Yang H, Yin Z, Huang X, Zhang Y, Zhou D. 2017. Oncotarget 8(39):65809-65822. doi:10.18632/oncotarget.19498"
+CalR,VP0350,VP1692,-,"Osei-Adjei G, Gao H, Zhang Y, Zhang L, Yang W, Yang H, Yin Z, Huang X, Zhang Y, Zhou D. 2017. Oncotarget 8(39):65809-65822. doi:10.18632/oncotarget.19498"
+CalR,VP0350,VP1693,-,"Osei-Adjei G, Gao H, Zhang Y, Zhang L, Yang W, Yang H, Yin Z, Huang X, Zhang Y, Zhou D. 2017. Oncotarget 8(39):65809-65822. doi:10.18632/oncotarget.19498"
+CalR,VP0350,VP1694,-,"Osei-Adjei G, Gao H, Zhang Y, Zhang L, Yang W, Yang H, Yin Z, Huang X, Zhang Y, Zhou D. 2017. Oncotarget 8(39):65809-65822. doi:10.18632/oncotarget.19498"
+CalR,VP0350,VP1695,-,"Osei-Adjei G, Gao H, Zhang Y, Zhang L, Yang W, Yang H, Yin Z, Huang X, Zhang Y, Zhou D. 2017. Oncotarget 8(39):65809-65822. doi:10.18632/oncotarget.19498"
+CalR,VP0350,VP1696,-,"Osei-Adjei G, Gao H, Zhang Y, Zhang L, Yang W, Yang H, Yin Z, Huang X, Zhang Y, Zhou D. 2017. Oncotarget 8(39):65809-65822. doi:10.18632/oncotarget.19498"
+CalR,VP0350,VP1697,-,"Osei-Adjei G, Gao H, Zhang Y, Zhang L, Yang W, Yang H, Yin Z, Huang X, Zhang Y, Zhou D. 2017. Oncotarget 8(39):65809-65822. doi:10.18632/oncotarget.19498"
+CalR,VP0350,VP1698,-,"Osei-Adjei G, Gao H, Zhang Y, Zhang L, Yang W, Yang H, Yin Z, Huang X, Zhang Y, Zhou D. 2017. Oncotarget 8(39):65809-65822. doi:10.18632/oncotarget.19498"
+CalR,VP0350,VP1699,-,"Osei-Adjei G, Gao H, Zhang Y, Zhang L, Yang W, Yang H, Yin Z, Huang X, Zhang Y, Zhou D. 2017. Oncotarget 8(39):65809-65822. doi:10.18632/oncotarget.19498"
+CalR,VP0350,VP1700,-,"Osei-Adjei G, Gao H, Zhang Y, Zhang L, Yang W, Yang H, Yin Z, Huang X, Zhang Y, Zhou D. 2017. Oncotarget 8(39):65809-65822. doi:10.18632/oncotarget.19498"
+CalR,VP0350,VP2710,-,"Chang J, Zhou Y, Zhang M, Li X, Zhang N, Luo X, Ni B, Lu R, Zhang Y. 2025. Appl Environ Microbiol 91(10):e00724-25. doi:10.1128/aem.00724-25"
+CalR,VP0350,VPA0184,-,"Chang J, Zhou Y, Zhang M, Li X, Zhang N, Luo X, Ni B, Lu R, Zhang Y. 2025. Appl Environ Microbiol 91(10):e00724-25. doi:10.1128/aem.00724-25"
+CalR,VP0350,VPA0198,-,"Chang J, Zhou Y, Zhang M, Li X, Zhang N, Luo X, Ni B, Lu R, Zhang Y. 2025. Appl Environ Microbiol 91(10):e00724-25. doi:10.1128/aem.00724-25"
+CalR,VP0350,VPA1024,+,"Zhang L, Osei-Adjei G, Zhang Y, Gao H, Yang W, Zhou D, Huang X, Yang H, Zhang Y. 2017. Arch Microbiol 199:931-938. doi:10.1007/s00203-017-1361-6"
+CalR,VP0350,VPA1025,+,"Zhang L, Osei-Adjei G, Zhang Y, Gao H, Yang W, Zhou D, Huang X, Yang H, Zhang Y. 2017. Arch Microbiol 199:931-938. doi:10.1007/s00203-017-1361-6"
+CalR,VP0350,VPA1026,+,"Zhang L, Osei-Adjei G, Zhang Y, Gao H, Yang W, Zhou D, Huang X, Yang H, Zhang Y. 2017. Arch Microbiol 199:931-938. doi:10.1007/s00203-017-1361-6"
+CalR,VP0350,VPA1027,+,"Zhang L, Osei-Adjei G, Zhang Y, Gao H, Yang W, Zhou D, Huang X, Yang H, Zhang Y. 2017. Arch Microbiol 199:931-938. doi:10.1007/s00203-017-1361-6"
+CalR,VP0350,VPA1028,+,"Zhang L, Osei-Adjei G, Zhang Y, Gao H, Yang W, Zhou D, Huang X, Yang H, Zhang Y. 2017. Arch Microbiol 199:931-938. doi:10.1007/s00203-017-1361-6"
+CalR,VP0350,VPA1029,+,"Zhang L, Osei-Adjei G, Zhang Y, Gao H, Yang W, Zhou D, Huang X, Yang H, Zhang Y. 2017. Arch Microbiol 199:931-938. doi:10.1007/s00203-017-1361-6"
+CalR,VP0350,VPA1030,+,"Zhang L, Osei-Adjei G, Zhang Y, Gao H, Yang W, Zhou D, Huang X, Yang H, Zhang Y. 2017. Arch Microbiol 199:931-938. doi:10.1007/s00203-017-1361-6"
+CalR,VP0350,VPA1031,+,"Zhang L, Osei-Adjei G, Zhang Y, Gao H, Yang W, Zhou D, Huang X, Yang H, Zhang Y. 2017. Arch Microbiol 199:931-938. doi:10.1007/s00203-017-1361-6"
+CalR,VP0350,VPA1032,+,"Zhang L, Osei-Adjei G, Zhang Y, Gao H, Yang W, Zhou D, Huang X, Yang H, Zhang Y. 2017. Arch Microbiol 199:931-938. doi:10.1007/s00203-017-1361-6"
+CalR,VP0350,VPA1033,+,"Zhang L, Osei-Adjei G, Zhang Y, Gao H, Yang W, Zhou D, Huang X, Yang H, Zhang Y. 2017. Arch Microbiol 199:931-938. doi:10.1007/s00203-017-1361-6"
+CalR,VP0350,VPA1034,+,"Zhang L, Osei-Adjei G, Zhang Y, Gao H, Yang W, Zhou D, Huang X, Yang H, Zhang Y. 2017. Arch Microbiol 199:931-938. doi:10.1007/s00203-017-1361-6"
+CalR,VP0350,VPA1035,+,"Zhang L, Osei-Adjei G, Zhang Y, Gao H, Yang W, Zhou D, Huang X, Yang H, Zhang Y. 2017. Arch Microbiol 199:931-938. doi:10.1007/s00203-017-1361-6"
+CalR,VP0350,VPA1036,+,"Zhang L, Osei-Adjei G, Zhang Y, Gao H, Yang W, Zhou D, Huang X, Yang H, Zhang Y. 2017. Arch Microbiol 199:931-938. doi:10.1007/s00203-017-1361-6"
+CalR,VP0350,VPA1037,+,"Zhang L, Osei-Adjei G, Zhang Y, Gao H, Yang W, Zhou D, Huang X, Yang H, Zhang Y. 2017. Arch Microbiol 199:931-938. doi:10.1007/s00203-017-1361-6"
+CalR,VP0350,VPA1038,+,"Zhang L, Osei-Adjei G, Zhang Y, Gao H, Yang W, Zhou D, Huang X, Yang H, Zhang Y. 2017. Arch Microbiol 199:931-938. doi:10.1007/s00203-017-1361-6"
+CalR,VP0350,VPA1039,+,"Zhang L, Osei-Adjei G, Zhang Y, Gao H, Yang W, Zhou D, Huang X, Yang H, Zhang Y. 2017. Arch Microbiol 199:931-938. doi:10.1007/s00203-017-1361-6"
+CalR,VP0350,VPA1040,+,"Zhang L, Osei-Adjei G, Zhang Y, Gao H, Yang W, Zhou D, Huang X, Yang H, Zhang Y. 2017. Arch Microbiol 199:931-938. doi:10.1007/s00203-017-1361-6"
+CalR,VP0350,VPA1041,+,"Zhang L, Osei-Adjei G, Zhang Y, Gao H, Yang W, Zhou D, Huang X, Yang H, Zhang Y. 2017. Arch Microbiol 199:931-938. doi:10.1007/s00203-017-1361-6"
+CalR,VP0350,VPA1042,+,"Zhang L, Osei-Adjei G, Zhang Y, Gao H, Yang W, Zhou D, Huang X, Yang H, Zhang Y. 2017. Arch Microbiol 199:931-938. doi:10.1007/s00203-017-1361-6"
+CalR,VP0350,VPA1043,+,"Zhang L, Osei-Adjei G, Zhang Y, Gao H, Yang W, Zhou D, Huang X, Yang H, Zhang Y. 2017. Arch Microbiol 199:931-938. doi:10.1007/s00203-017-1361-6"
+CalR,VP0350,VPA1044,+,"Zhang L, Osei-Adjei G, Zhang Y, Gao H, Yang W, Zhou D, Huang X, Yang H, Zhang Y. 2017. Arch Microbiol 199:931-938. doi:10.1007/s00203-017-1361-6"
+CalR,VP0350,VPA1045,+,"Zhang L, Osei-Adjei G, Zhang Y, Gao H, Yang W, Zhou D, Huang X, Yang H, Zhang Y. 2017. Arch Microbiol 199:931-938. doi:10.1007/s00203-017-1361-6"
+CalR,VP0350,VPA1046,+,"Zhang L, Osei-Adjei G, Zhang Y, Gao H, Yang W, Zhou D, Huang X, Yang H, Zhang Y. 2017. Arch Microbiol 199:931-938. doi:10.1007/s00203-017-1361-6"
+CalR,VP0350,VPA1314,-,"Zhang Y, Zhang Y, Gao H, Zhang L, Yin Z, Huang X, Zhou D, Yang H, Yang W, Wang L. 2017. Gene 613:39-44. doi:10.1016/j.gene.2017.03.001"
+CalR,VP0350,VPA1403,+,"Chang J, Zhou Y, Zhang M, Li X, Zhang N, Luo X, Ni B, Lu R, Zhang Y. 2025. Appl Environ Microbiol 91(10):e00724-25. doi:10.1128/aem.00724-25"
+CalR,VP0350,VPA1429,+,"Chang J, Zhou Y, Zhang M, Li X, Zhang N, Luo X, Ni B, Lu R, Zhang Y. 2025. Appl Environ Microbiol 91(10):e00724-25. doi:10.1128/aem.00724-25"
+CelR,VP2632,VP2632,-,RegPrecise
+CelR,VP2632,VP2633,-,RegPrecise
+CelR,VP2632,VP2634,-,RegPrecise
+CelR,VP2632,VP2635,-,RegPrecise
+CelR,VP2632,VP2636,-,RegPrecise
+CelR,VP2632,VP2637,-,RegPrecise
+CelR,VP2632,VP2638,-,RegPrecise
+CueR,VPA0662,VP0757,+-,RegPrecise
+CueR,VPA0662,VP0758,+-,RegPrecise
+CueR,VPA0662,VPA0479,+-,RegPrecise
+CueR,VPA0662,VPA0480,+-,RegPrecise
+CueR,VPA0662,VPA0481,+-,RegPrecise
+CueR,VPA0662,VPA0482,+-,RegPrecise
+CueR,VPA0662,VPA0483,+-,RegPrecise
+CueR,VPA0662,VPA0484,+-,RegPrecise
+CueR,VPA0662,VPA1012,+-,RegPrecise
+EbgR,VP2402,VP2402,-,RegPrecise
+EbgR,VP2402,VP2403,-,RegPrecise
+EbgR,VP2402,VP2404,-,RegPrecise
+ExsA,VP1699,VP1655,+,"Liu AC, Thomas NA. 2015. Front Microbiol 6:1089. doi:10.3389/fmicb.2015.01089 | Osei-Adjei G, Gao H, Zhang Y, Zhang L, Yang W, Yang H, Yin Z, Huang X, Zhang Y, Zhou D. 2017. Oncotarget 8(39):65809-65822. doi:10.18632/oncotarget.19498"
+ExsA,VP1699,VP1656,+,"Liu AC, Thomas NA. 2015. Front Microbiol 6:1089. doi:10.3389/fmicb.2015.01089 | Osei-Adjei G, Gao H, Zhang Y, Zhang L, Yang W, Yang H, Yin Z, Huang X, Zhang Y, Zhou D. 2017. Oncotarget 8(39):65809-65822. doi:10.18632/oncotarget.19498"
+ExsA,VP1699,VP1657,+,"Liu AC, Thomas NA. 2015. Front Microbiol 6:1089. doi:10.3389/fmicb.2015.01089 | Osei-Adjei G, Gao H, Zhang Y, Zhang L, Yang W, Yang H, Yin Z, Huang X, Zhang Y, Zhou D. 2017. Oncotarget 8(39):65809-65822. doi:10.18632/oncotarget.19498"
+ExsA,VP1699,VP1658,+,"Liu AC, Thomas NA. 2015. Front Microbiol 6:1089. doi:10.3389/fmicb.2015.01089 | Osei-Adjei G, Gao H, Zhang Y, Zhang L, Yang W, Yang H, Yin Z, Huang X, Zhang Y, Zhou D. 2017. Oncotarget 8(39):65809-65822. doi:10.18632/oncotarget.19498"
+ExsA,VP1699,VP1659,+,"Liu AC, Thomas NA. 2015. Front Microbiol 6:1089. doi:10.3389/fmicb.2015.01089 | Osei-Adjei G, Gao H, Zhang Y, Zhang L, Yang W, Yang H, Yin Z, Huang X, Zhang Y, Zhou D. 2017. Oncotarget 8(39):65809-65822. doi:10.18632/oncotarget.19498"
+ExsA,VP1699,VP1660,+,"Liu AC, Thomas NA. 2015. Front Microbiol 6:1089. doi:10.3389/fmicb.2015.01089 | Osei-Adjei G, Gao H, Zhang Y, Zhang L, Yang W, Yang H, Yin Z, Huang X, Zhang Y, Zhou D. 2017. Oncotarget 8(39):65809-65822. doi:10.18632/oncotarget.19498"
+ExsA,VP1699,VP1661,+,"Liu AC, Thomas NA. 2015. Front Microbiol 6:1089. doi:10.3389/fmicb.2015.01089 | Osei-Adjei G, Gao H, Zhang Y, Zhang L, Yang W, Yang H, Yin Z, Huang X, Zhang Y, Zhou D. 2017. Oncotarget 8(39):65809-65822. doi:10.18632/oncotarget.19498"
+ExsA,VP1699,VP1662,+,"Liu AC, Thomas NA. 2015. Front Microbiol 6:1089. doi:10.3389/fmicb.2015.01089 | Osei-Adjei G, Gao H, Zhang Y, Zhang L, Yang W, Yang H, Yin Z, Huang X, Zhang Y, Zhou D. 2017. Oncotarget 8(39):65809-65822. doi:10.18632/oncotarget.19498"
+ExsA,VP1699,VP1663,+,"Liu AC, Thomas NA. 2015. Front Microbiol 6:1089. doi:10.3389/fmicb.2015.01089 | Osei-Adjei G, Gao H, Zhang Y, Zhang L, Yang W, Yang H, Yin Z, Huang X, Zhang Y, Zhou D. 2017. Oncotarget 8(39):65809-65822. doi:10.18632/oncotarget.19498"
+ExsA,VP1699,VP1664,+,"Liu AC, Thomas NA. 2015. Front Microbiol 6:1089. doi:10.3389/fmicb.2015.01089 | Osei-Adjei G, Gao H, Zhang Y, Zhang L, Yang W, Yang H, Yin Z, Huang X, Zhang Y, Zhou D. 2017. Oncotarget 8(39):65809-65822. doi:10.18632/oncotarget.19498"
+ExsA,VP1699,VP1665,+,"Liu AC, Thomas NA. 2015. Front Microbiol 6:1089. doi:10.3389/fmicb.2015.01089 | Osei-Adjei G, Gao H, Zhang Y, Zhang L, Yang W, Yang H, Yin Z, Huang X, Zhang Y, Zhou D. 2017. Oncotarget 8(39):65809-65822. doi:10.18632/oncotarget.19498"
+ExsA,VP1699,VP1666,+,"Liu AC, Thomas NA. 2015. Front Microbiol 6:1089. doi:10.3389/fmicb.2015.01089 | Osei-Adjei G, Gao H, Zhang Y, Zhang L, Yang W, Yang H, Yin Z, Huang X, Zhang Y, Zhou D. 2017. Oncotarget 8(39):65809-65822. doi:10.18632/oncotarget.19498"
+ExsA,VP1699,VP1667,+,"Liu AC, Thomas NA. 2015. Front Microbiol 6:1089. doi:10.3389/fmicb.2015.01089 | Osei-Adjei G, Gao H, Zhang Y, Zhang L, Yang W, Yang H, Yin Z, Huang X, Zhang Y, Zhou D. 2017. Oncotarget 8(39):65809-65822. doi:10.18632/oncotarget.19498"
+ExsA,VP1699,VP1668,+,"Zhou X, Shah DH, Konkel ME, Call DR. 2008. Mol Microbiol 69(3):747-764. doi:10.1111/j.1365-2958.2008.06326.x | Liu AC, Thomas NA. 2015. Front Microbiol 6:1089. doi:10.3389/fmicb.2015.01089"
+ExsA,VP1699,VP1669,+,"Zhou X, Shah DH, Konkel ME, Call DR. 2008. Mol Microbiol 69(3):747-764. doi:10.1111/j.1365-2958.2008.06326.x | Liu AC, Thomas NA. 2015. Front Microbiol 6:1089. doi:10.3389/fmicb.2015.01089"
+ExsA,VP1699,VP1670,+,"Zhou X, Shah DH, Konkel ME, Call DR. 2008. Mol Microbiol 69(3):747-764. doi:10.1111/j.1365-2958.2008.06326.x | Liu AC, Thomas NA. 2015. Front Microbiol 6:1089. doi:10.3389/fmicb.2015.01089"
+ExsA,VP1699,VP1680,+,"Liu AC, Thomas NA. 2015. Front Microbiol 6:1089. doi:10.3389/fmicb.2015.01089"
+ExsA,VP1699,VP1682,+,"Liu AC, Thomas NA. 2015. Front Microbiol 6:1089. doi:10.3389/fmicb.2015.01089"
+ExsA,VP1699,VP1683,+,"Liu AC, Thomas NA. 2015. Front Microbiol 6:1089. doi:10.3389/fmicb.2015.01089"
+ExsA,VP1699,VP1684,+,"Liu AC, Thomas NA. 2015. Front Microbiol 6:1089. doi:10.3389/fmicb.2015.01089"
+ExsA,VP1699,VP1686,+,"Zhou X, Shah DH, Konkel ME, Call DR. 2008. Mol Microbiol 69(3):747-764. doi:10.1111/j.1365-2958.2008.06326.x | Liu AC, Thomas NA. 2015. Front Microbiol 6:1089. doi:10.3389/fmicb.2015.01089"
+ExsA,VP1699,VP1687,+,"Zhou X, Shah DH, Konkel ME, Call DR. 2008. Mol Microbiol 69(3):747-764. doi:10.1111/j.1365-2958.2008.06326.x | Liu AC, Thomas NA. 2015. Front Microbiol 6:1089. doi:10.3389/fmicb.2015.01089"
+ExsA,VP1699,VP1688,+,"Liu AC, Thomas NA. 2015. Front Microbiol 6:1089. doi:10.3389/fmicb.2015.01089 | Osei-Adjei G, Gao H, Zhang Y, Zhang L, Yang W, Yang H, Yin Z, Huang X, Zhang Y, Zhou D. 2017. Oncotarget 8(39):65809-65822. doi:10.18632/oncotarget.19498"
+ExsA,VP1699,VP1689,+,"Liu AC, Thomas NA. 2015. Front Microbiol 6:1089. doi:10.3389/fmicb.2015.01089 | Osei-Adjei G, Gao H, Zhang Y, Zhang L, Yang W, Yang H, Yin Z, Huang X, Zhang Y, Zhou D. 2017. Oncotarget 8(39):65809-65822. doi:10.18632/oncotarget.19498"
+ExsA,VP1699,VP1690,+,"Liu AC, Thomas NA. 2015. Front Microbiol 6:1089. doi:10.3389/fmicb.2015.01089 | Osei-Adjei G, Gao H, Zhang Y, Zhang L, Yang W, Yang H, Yin Z, Huang X, Zhang Y, Zhou D. 2017. Oncotarget 8(39):65809-65822. doi:10.18632/oncotarget.19498"
+ExsA,VP1699,VP1691,+,"Liu AC, Thomas NA. 2015. Front Microbiol 6:1089. doi:10.3389/fmicb.2015.01089 | Osei-Adjei G, Gao H, Zhang Y, Zhang L, Yang W, Yang H, Yin Z, Huang X, Zhang Y, Zhou D. 2017. Oncotarget 8(39):65809-65822. doi:10.18632/oncotarget.19498"
+ExsA,VP1699,VP1692,+,"Liu AC, Thomas NA. 2015. Front Microbiol 6:1089. doi:10.3389/fmicb.2015.01089 | Osei-Adjei G, Gao H, Zhang Y, Zhang L, Yang W, Yang H, Yin Z, Huang X, Zhang Y, Zhou D. 2017. Oncotarget 8(39):65809-65822. doi:10.18632/oncotarget.19498"
+ExsA,VP1699,VP1693,+,"Liu AC, Thomas NA. 2015. Front Microbiol 6:1089. doi:10.3389/fmicb.2015.01089 | Osei-Adjei G, Gao H, Zhang Y, Zhang L, Yang W, Yang H, Yin Z, Huang X, Zhang Y, Zhou D. 2017. Oncotarget 8(39):65809-65822. doi:10.18632/oncotarget.19498"
+ExsA,VP1699,VP1694,+,"Liu AC, Thomas NA. 2015. Front Microbiol 6:1089. doi:10.3389/fmicb.2015.01089 | Osei-Adjei G, Gao H, Zhang Y, Zhang L, Yang W, Yang H, Yin Z, Huang X, Zhang Y, Zhou D. 2017. Oncotarget 8(39):65809-65822. doi:10.18632/oncotarget.19498"
+ExsA,VP1699,VP1695,+,"Liu AC, Thomas NA. 2015. Front Microbiol 6:1089. doi:10.3389/fmicb.2015.01089 | Osei-Adjei G, Gao H, Zhang Y, Zhang L, Yang W, Yang H, Yin Z, Huang X, Zhang Y, Zhou D. 2017. Oncotarget 8(39):65809-65822. doi:10.18632/oncotarget.19498"
+ExsA,VP1699,VP1696,+,"Liu AC, Thomas NA. 2015. Front Microbiol 6:1089. doi:10.3389/fmicb.2015.01089 | Osei-Adjei G, Gao H, Zhang Y, Zhang L, Yang W, Yang H, Yin Z, Huang X, Zhang Y, Zhou D. 2017. Oncotarget 8(39):65809-65822. doi:10.18632/oncotarget.19498"
+ExsA,VP1699,VP1697,+,"Liu AC, Thomas NA. 2015. Front Microbiol 6:1089. doi:10.3389/fmicb.2015.01089 | Osei-Adjei G, Gao H, Zhang Y, Zhang L, Yang W, Yang H, Yin Z, Huang X, Zhang Y, Zhou D. 2017. Oncotarget 8(39):65809-65822. doi:10.18632/oncotarget.19498"
+ExsA,VP1699,VP1698,+,"Liu AC, Thomas NA. 2015. Front Microbiol 6:1089. doi:10.3389/fmicb.2015.01089 | Osei-Adjei G, Gao H, Zhang Y, Zhang L, Yang W, Yang H, Yin Z, Huang X, Zhang Y, Zhou D. 2017. Oncotarget 8(39):65809-65822. doi:10.18632/oncotarget.19498"
+ExsA,VP1699,VP1700,+,"Liu AC, Thomas NA. 2015. Front Microbiol 6:1089. doi:10.3389/fmicb.2015.01089 | Osei-Adjei G, Gao H, Zhang Y, Zhang L, Yang W, Yang H, Yin Z, Huang X, Zhang Y, Zhou D. 2017. Oncotarget 8(39):65809-65822. doi:10.18632/oncotarget.19498"
+ExsA,VP1699,VP1701,+,"Liu AC, Thomas NA. 2015. Front Microbiol 6:1089. doi:10.3389/fmicb.2015.01089"
+ExsA,VP1699,VP1702,+,"Liu AC, Thomas NA. 2015. Front Microbiol 6:1089. doi:10.3389/fmicb.2015.01089"
+ExsA,VP1699,VPA0450,+,"Liu AC, Thomas NA. 2015. Front Microbiol 6:1089. doi:10.3389/fmicb.2015.01089"
+ExsA,VP1699,VPA0451,+,"Liu AC, Thomas NA. 2015. Front Microbiol 6:1089. doi:10.3389/fmicb.2015.01089"
+FabR,VP2941,VP0351,-,RegPrecise
+FabR,VP2941,VP1591,-,RegPrecise
+FabR,VP2941,VP2213,-,RegPrecise
+FabR,VP2941,VP3048,-,RegPrecise
+FabR,VP2941,VPA0603,-,RegPrecise
+FabR,VP2941,VPA0707,-,RegPrecise
+FadR,VP2071,VP0029,+-,RegPrecise
+FadR,VP2071,VP0030,+-,RegPrecise
+FadR,VP2071,VP0834,+-,RegPrecise
+FadR,VP2071,VP1591,+-,RegPrecise
+FadR,VP2071,VP2151,+-,RegPrecise
+FadR,VP2071,VP2208,+-,RegPrecise
+FadR,VP2071,VP2209,+-,RegPrecise
+FadR,VP2071,VP2289,+-,RegPrecise
+FadR,VP2071,VP2947,+-,RegPrecise
+FruR,VPA0814,VPA0811,-,RegPrecise
+FruR,VPA0814,VPA0812,-,RegPrecise
+FruR,VPA0814,VPA0813,-,RegPrecise
+FruR,VPA0814,VPA0814,-,RegPrecise
+Fur,VP0833,VP0074,+-,RegPrecise
+Fur,VP0833,VP0857,+-,RegPrecise
+Fur,VP0833,VP0858,+-,RegPrecise
+Fur,VP0833,VP0859,+-,RegPrecise
+Fur,VP0833,VP1164,+-,RegPrecise
+Fur,VP0833,VP1165,+-,RegPrecise
+Fur,VP0833,VP1609,+-,RegPrecise
+Fur,VP0833,VP1610,+-,RegPrecise
+Fur,VP0833,VP1611,+-,RegPrecise
+Fur,VP0833,VP1920,+-,RegPrecise
+Fur,VP0833,VP1926,+-,RegPrecise
+Fur,VP0833,VP1927,+-,RegPrecise
+Fur,VP0833,VP1928,+-,RegPrecise
+Fur,VP0833,VP2110,+-,RegPrecise
+Fur,VP0833,VP2146,+-,RegPrecise
+Fur,VP0833,VP2161,+-,RegPrecise
+Fur,VP0833,VP2332,+-,RegPrecise
+Fur,VP0833,VP2489,+-,RegPrecise
+Fur,VP0833,VP2490,+-,RegPrecise
+Fur,VP0833,VP2491,+-,RegPrecise
+Fur,VP0833,VP2602,+-,RegPrecise
+Fur,VP0833,VP2603,+-,RegPrecise
+Fur,VP0833,VP2647,+-,RegPrecise
+Fur,VP0833,VP2768,+-,RegPrecise
+Fur,VP0833,VP2769,+-,RegPrecise
+Fur,VP0833,VP2860,+-,RegPrecise
+Fur,VP0833,VP2872,+-,RegPrecise
+Fur,VP0833,VP2873,+-,RegPrecise
+Fur,VP0833,VP2944,+-,RegPrecise
+Fur,VP0833,VPA0002,+-,RegPrecise
+Fur,VP0833,VPA0003,+-,RegPrecise
+Fur,VP0833,VPA0004,+-,RegPrecise
+Fur,VP0833,VPA0150,+-,RegPrecise
+Fur,VP0833,VPA0151,+-,RegPrecise
+Fur,VP0833,VPA0152,+-,RegPrecise
+Fur,VP0833,VPA0153,+-,RegPrecise
+Fur,VP0833,VPA0154,+-,RegPrecise
+Fur,VP0833,VPA0155,+-,RegPrecise
+Fur,VP0833,VPA0156,+-,RegPrecise
+Fur,VP0833,VPA0157,+-,RegPrecise
+Fur,VP0833,VPA0158,+-,RegPrecise
+Fur,VP0833,VPA0159,+-,RegPrecise
+Fur,VP0833,VPA0160,+-,RegPrecise
+Fur,VP0833,VPA0161,+-,RegPrecise
+Fur,VP0833,VPA0162,+-,RegPrecise
+Fur,VP0833,VPA0163,+-,RegPrecise
+Fur,VP0833,VPA0164,+-,RegPrecise
+Fur,VP0833,VPA0165,+-,RegPrecise
+Fur,VP0833,VPA0421,+-,RegPrecise
+Fur,VP0833,VPA0422,+-,RegPrecise
+Fur,VP0833,VPA0423,+-,RegPrecise
+Fur,VP0833,VPA0424,+-,RegPrecise
+Fur,VP0833,VPA0425,+-,RegPrecise
+Fur,VP0833,VPA0426,+-,RegPrecise
+Fur,VP0833,VPA0427,+-,RegPrecise
+Fur,VP0833,VPA0428,+-,RegPrecise
+Fur,VP0833,VPA0429,+-,RegPrecise
+Fur,VP0833,VPA0535,+-,RegPrecise
+Fur,VP0833,VPA0536,+-,RegPrecise
+Fur,VP0833,VPA0537,+-,RegPrecise
+Fur,VP0833,VPA0538,+-,RegPrecise
+Fur,VP0833,VPA0539,+-,RegPrecise
+Fur,VP0833,VPA0657,+-,RegPrecise
+Fur,VP0833,VPA0658,+-,RegPrecise
+Fur,VP0833,VPA0659,+-,RegPrecise
+Fur,VP0833,VPA0660,+-,RegPrecise
+Fur,VP0833,VPA0663,+-,RegPrecise
+Fur,VP0833,VPA0666,+-,RegPrecise
+Fur,VP0833,VPA0882,+-,RegPrecise
+Fur,VP0833,VPA0883,+-,RegPrecise
+Fur,VP0833,VPA0979,+-,RegPrecise
+Fur,VP0833,VPA1434,+-,RegPrecise
+Fur,VP0833,VPA1435,+-,RegPrecise
+Fur,VP0833,VPA1436,+-,RegPrecise
+Fur,VP0833,VPA1437,+-,RegPrecise
+Fur,VP0833,VPA1438,+-,RegPrecise
+Fur,VP0833,VPA1462,+-,RegPrecise
+Fur,VP0833,VPA1463,+-,RegPrecise
+Fur,VP0833,VPA1464,+-,RegPrecise
+Fur,VP0833,VPA1465,+-,RegPrecise
+Fur,VP0833,VPA1466,+-,RegPrecise
+Fur,VP0833,VPA1467,+-,RegPrecise
+Fur,VP0833,VPA1494,+-,RegPrecise
+Fur,VP0833,VPA1495,+-,RegPrecise
+Fur,VP0833,VPA1657,+-,RegPrecise
+Fur,VP0833,VPA1658,+-,RegPrecise
+Fur,VP0833,VPA1659,+-,RegPrecise
+Fur,VP0833,VPA1660,+-,RegPrecise
+Fur,VP0833,VPA1661,+-,RegPrecise
+Fur,VP0833,VPA1662,+-,RegPrecise
+GalR,VP2393,VP2393,-,RegPrecise
+GalR,VP2393,VP2397,-,RegPrecise
+GalR,VP2393,VP2398,-,RegPrecise
+GalR,VP2393,VP2399,-,RegPrecise
+GalR,VP2393,VP2400,-,RegPrecise
+GntR,VP0058,VP0062,-,RegPrecise
+GntR,VP0058,VP0063,-,RegPrecise
+GntR,VP0058,VP0064,-,RegPrecise
+GntR,VP0058,VP0065,-,RegPrecise
+HNS,VP1133,VP0117,-,Xue XF 2022 Biomed Environ Sci 35(9):821-829 doi:10.3967/bes2022.106
+HNS,VP1133,VP0699,-,Xue XF 2022 Biomed Environ Sci 35(9):821-829 doi:10.3967/bes2022.106
+HNS,VP1133,VP1377,-,Xue XF 2022 Biomed Environ Sci 35(9):821-829 doi:10.3967/bes2022.106
+HNS,VP1133,VP1393,-,Wang J 2016 Wei Sheng Wu Xue Bao (Acta Microbiologica Sinica) 56(1):143-149 doi:10.13343/j.cnki.wsxb.20150144
+HNS,VP1133,VP1394,-,Wang J 2016 Wei Sheng Wu Xue Bao (Acta Microbiologica Sinica) 56(1):143-149 doi:10.13343/j.cnki.wsxb.20150144
+HNS,VP1133,VP1395,-,Wang J 2016 Wei Sheng Wu Xue Bao (Acta Microbiologica Sinica) 56(1):143-149 doi:10.13343/j.cnki.wsxb.20150144
+HNS,VP1133,VP1396,-,Wang J 2016 Wei Sheng Wu Xue Bao (Acta Microbiologica Sinica) 56(1):143-149 doi:10.13343/j.cnki.wsxb.20150144
+HNS,VP1133,VP1397,-,Wang J 2016 Wei Sheng Wu Xue Bao (Acta Microbiologica Sinica) 56(1):143-149 doi:10.13343/j.cnki.wsxb.20150144
+HNS,VP1133,VP1398,-,Wang J 2016 Wei Sheng Wu Xue Bao (Acta Microbiologica Sinica) 56(1):143-149 doi:10.13343/j.cnki.wsxb.20150144
+HNS,VP1133,VP1399,-,Wang J 2016 Wei Sheng Wu Xue Bao (Acta Microbiologica Sinica) 56(1):143-149 doi:10.13343/j.cnki.wsxb.20150144
+HNS,VP1133,VP1400,-,Wang J 2016 Wei Sheng Wu Xue Bao (Acta Microbiologica Sinica) 56(1):143-149 doi:10.13343/j.cnki.wsxb.20150144
+HNS,VP1133,VP1401,-,Wang J 2016 Wei Sheng Wu Xue Bao (Acta Microbiologica Sinica) 56(1):143-149 doi:10.13343/j.cnki.wsxb.20150144
+HNS,VP1133,VP1402,-,Wang J 2016 Wei Sheng Wu Xue Bao (Acta Microbiologica Sinica) 56(1):143-149 doi:10.13343/j.cnki.wsxb.20150144
+HNS,VP1133,VP1403,-,Wang J 2016 Wei Sheng Wu Xue Bao (Acta Microbiologica Sinica) 56(1):143-149 doi:10.13343/j.cnki.wsxb.20150144
+HNS,VP1133,VP1404,-,Wang J 2016 Wei Sheng Wu Xue Bao (Acta Microbiologica Sinica) 56(1):143-149 doi:10.13343/j.cnki.wsxb.20150144
+HNS,VP1133,VP1405,-,Wang J 2016 Wei Sheng Wu Xue Bao (Acta Microbiologica Sinica) 56(1):143-149 doi:10.13343/j.cnki.wsxb.20150144
+HNS,VP1133,VP1406,-,Wang J 2016 Wei Sheng Wu Xue Bao (Acta Microbiologica Sinica) 56(1):143-149 doi:10.13343/j.cnki.wsxb.20150144
+HNS,VP1133,VP1688,-,Sun F 2014 Front Microbiol 5:675 doi:10.3389/fmicb.2014.00675
+HNS,VP1133,VP1689,-,Sun F 2014 Front Microbiol 5:675 doi:10.3389/fmicb.2014.00675
+HNS,VP1133,VP1690,-,Sun F 2014 Front Microbiol 5:675 doi:10.3389/fmicb.2014.00675
+HNS,VP1133,VP1691,-,Sun F 2014 Front Microbiol 5:675 doi:10.3389/fmicb.2014.00675
+HNS,VP1133,VP1692,-,Sun F 2014 Front Microbiol 5:675 doi:10.3389/fmicb.2014.00675
+HNS,VP1133,VP1693,-,Sun F 2014 Front Microbiol 5:675 doi:10.3389/fmicb.2014.00675
+HNS,VP1133,VP1694,-,Sun F 2014 Front Microbiol 5:675 doi:10.3389/fmicb.2014.00675
+HNS,VP1133,VP1695,-,Sun F 2014 Front Microbiol 5:675 doi:10.3389/fmicb.2014.00675
+HNS,VP1133,VP1696,-,Sun F 2014 Front Microbiol 5:675 doi:10.3389/fmicb.2014.00675
+HNS,VP1133,VP1697,-,Sun F 2014 Front Microbiol 5:675 doi:10.3389/fmicb.2014.00675
+HNS,VP1133,VP1698,-,Sun F 2014 Front Microbiol 5:675 doi:10.3389/fmicb.2014.00675
+HNS,VP1133,VP1699,-,Sun F 2014 Front Microbiol 5:675 doi:10.3389/fmicb.2014.00675
+HNS,VP1133,VP1700,-,Sun F 2014 Front Microbiol 5:675 doi:10.3389/fmicb.2014.00675
+HNS,VP1133,VP2979,-,Xue XF 2022 Biomed Environ Sci 35(9):821-829 doi:10.3967/bes2022.106
+HNS,VP1133,VPA0198,-,Xue XF 2022 Biomed Environ Sci 35(9):821-829 doi:10.3967/bes2022.106
+HNS,VP1133,VPA1022,-,Sun F 2014 Front Microbiol 5:675 doi:10.3389/fmicb.2014.00675
+HNS,VP1133,VPA1023,-,Sun F 2014 Front Microbiol 5:675 doi:10.3389/fmicb.2014.00675
+HNS,VP1133,VPA1024,-,Sun F 2014 Front Microbiol 5:675 doi:10.3389/fmicb.2014.00675
+HNS,VP1133,VPA1025,-,Sun F 2014 Front Microbiol 5:675 doi:10.3389/fmicb.2014.00675
+HNS,VP1133,VPA1026,-,Sun F 2014 Front Microbiol 5:675 doi:10.3389/fmicb.2014.00675
+HNS,VP1133,VPA1027,-,Sun F 2014 Front Microbiol 5:675 doi:10.3389/fmicb.2014.00675
+HNS,VP1133,VPA1028,-,Sun F 2014 Front Microbiol 5:675 doi:10.3389/fmicb.2014.00675
+HNS,VP1133,VPA1029,-,Sun F 2014 Front Microbiol 5:675 doi:10.3389/fmicb.2014.00675
+HNS,VP1133,VPA1030,-,Sun F 2014 Front Microbiol 5:675 doi:10.3389/fmicb.2014.00675
+HNS,VP1133,VPA1031,-,Sun F 2014 Front Microbiol 5:675 doi:10.3389/fmicb.2014.00675
+HNS,VP1133,VPA1032,-,Sun F 2014 Front Microbiol 5:675 doi:10.3389/fmicb.2014.00675
+HNS,VP1133,VPA1033,-,Sun F 2014 Front Microbiol 5:675 doi:10.3389/fmicb.2014.00675
+HNS,VP1133,VPA1034,-,Sun F 2014 Front Microbiol 5:675 doi:10.3389/fmicb.2014.00675
+HNS,VP1133,VPA1035,-,Sun F 2014 Front Microbiol 5:675 doi:10.3389/fmicb.2014.00675
+HNS,VP1133,VPA1036,-,Sun F 2014 Front Microbiol 5:675 doi:10.3389/fmicb.2014.00675
+HNS,VP1133,VPA1037,-,Sun F 2014 Front Microbiol 5:675 doi:10.3389/fmicb.2014.00675
+HNS,VP1133,VPA1038,-,Sun F 2014 Front Microbiol 5:675 doi:10.3389/fmicb.2014.00675
+HNS,VP1133,VPA1039,-,Sun F 2014 Front Microbiol 5:675 doi:10.3389/fmicb.2014.00675
+HNS,VP1133,VPA1040,-,Sun F 2014 Front Microbiol 5:675 doi:10.3389/fmicb.2014.00675
+HNS,VP1133,VPA1041,-,Sun F 2014 Front Microbiol 5:675 doi:10.3389/fmicb.2014.00675
+HNS,VP1133,VPA1042,-,Sun F 2014 Front Microbiol 5:675 doi:10.3389/fmicb.2014.00675
+HNS,VP1133,VPA1043,-,Sun F 2014 Front Microbiol 5:675 doi:10.3389/fmicb.2014.00675
+HNS,VP1133,VPA1044,-,Sun F 2014 Front Microbiol 5:675 doi:10.3389/fmicb.2014.00675
+HNS,VP1133,VPA1045,-,Sun F 2014 Front Microbiol 5:675 doi:10.3389/fmicb.2014.00675
+HNS,VP1133,VPA1046,-,Sun F 2014 Front Microbiol 5:675 doi:10.3389/fmicb.2014.00675
+HNS,VP1133,VPA1175,-,Xue XF 2022 Biomed Environ Sci 35(9):821-829 doi:10.3967/bes2022.106
+HNS,VP1133,VPA1176,-,Xue XF 2022 Biomed Environ Sci 35(9):821-829 doi:10.3967/bes2022.106
+HNS,VP1133,VPA1314,-,Sun F 2014 Front Microbiol 5:675 doi:10.3389/fmicb.2014.00675
+HNS,VP1133,VPA1332,-,Sun F 2014 Front Microbiol 5:675 doi:10.3389/fmicb.2014.00675
+HNS,VP1133,VPA1348,-,"Pratama A, Ishii E, Kodama T, Iida T, Matsuda S. 2023. J Bacteriol 205(1):e00266-22. doi:10.1128/jb.00266-22"
+HNS,VP1133,VPA1358,-,Sun F 2014 Front Microbiol 5:675 doi:10.3389/fmicb.2014.00675
+HNS,VP1133,VPA1359,-,Sun F 2014 Front Microbiol 5:675 doi:10.3389/fmicb.2014.00675
+HNS,VP1133,VPA1360,-,Sun F 2014 Front Microbiol 5:675 doi:10.3389/fmicb.2014.00675
+HNS,VP1133,VPA1361,-,Sun F 2014 Front Microbiol 5:675 doi:10.3389/fmicb.2014.00675
+HNS,VP1133,VPA1362,-,Sun F 2014 Front Microbiol 5:675 doi:10.3389/fmicb.2014.00675
+HNS,VP1133,VPA1511,-,Xue XF 2022 Biomed Environ Sci 35(9):821-829 doi:10.3967/bes2022.106
+HNS,VP1133,VPA1512,-,Xue XF 2022 Biomed Environ Sci 35(9):821-829 doi:10.3967/bes2022.106
+HNS,VP1133,VPA1513,-,Xue XF 2022 Biomed Environ Sci 35(9):821-829 doi:10.3967/bes2022.106
+HNS,VP1133,VPA1548,-,Wang Y 2018 Can J Microbiol 64:69-74 doi:10.1139/cjm-2017-0315
+HexR,VP1236,VP0239,+-,RegPrecise
+HexR,VP1236,VP0368,+-,RegPrecise
+HexR,VP1236,VP0369,+-,RegPrecise
+HexR,VP1236,VP0370,+-,RegPrecise
+HexR,VP1236,VP0483,+-,RegPrecise
+HexR,VP1236,VP0484,+-,RegPrecise
+HexR,VP1236,VP0497,+-,RegPrecise
+HexR,VP1236,VP0583,+-,RegPrecise
+HexR,VP1236,VP0584,+-,RegPrecise
+HexR,VP1236,VP0671,+-,RegPrecise
+HexR,VP1236,VP0992,+-,RegPrecise
+HexR,VP1236,VP1070,+-,RegPrecise
+HexR,VP1236,VP2046,+-,RegPrecise
+HexR,VP1236,VP2157,+-,RegPrecise
+HexR,VP1236,VP2731,+-,RegPrecise
+HexR,VP1236,VP2761,+-,RegPrecise
+HexR,VP1236,VP2829,+-,RegPrecise
+HexR,VP1236,VPA0921,+-,RegPrecise
+HexR,VP1236,VPA0922,+-,RegPrecise
+HexR,VP1236,VPA0986,+-,RegPrecise
+HexR,VP1236,VPA0987,+-,RegPrecise
+HexR,VP1236,VPA1645,+-,RegPrecise
+HlyU,VP0529,VP1699,+,"Getz LJ, Thomas NA. 2018. J Bacteriol 200(15):e00653-17. doi:10.1128/JB.00653-17"
+HutC,VP1277,VP1273,-,RegPrecise
+HutC,VP1277,VP1274,-,RegPrecise
+HutC,VP1277,VP1275,-,RegPrecise
+HutC,VP1277,VP1276,-,RegPrecise
+HutC,VP1277,VP1277,-,RegPrecise
+HypR,VP1328,VP1327,+-,RegPrecise
+HypR,VP1328,VP1328,+-,RegPrecise
+HypR,VP1328,VP1329,+-,RegPrecise
+HypR,VP1328,VP1330,+-,RegPrecise
+HypR,VP1328,VP1331,+-,RegPrecise
+HypR,VP1328,VP1332,+-,RegPrecise
+HypR,VP1328,VP1333,+-,RegPrecise
+HypR,VP1328,VP1335,+-,RegPrecise
+IscR,VP0595,VP0146,+-,RegPrecise
+IscR,VP0595,VP0595,+-,RegPrecise
+IscR,VP0595,VP0596,+-,RegPrecise
+IscR,VP0595,VP0597,+-,RegPrecise
+IscR,VP0595,VP0598,+-,RegPrecise
+IscR,VP0595,VP0599,+-,RegPrecise
+IscR,VP0595,VP0600,+-,RegPrecise
+IscR,VP0595,VP0601,+-,RegPrecise
+IscR,VP0595,VP0602,+-,RegPrecise
+IscR,VP0595,VP2474,+-,RegPrecise
+KdgR,VPA0076,VPA0076,+-,RegPrecise
+KdgR,VPA0076,VPA0077,+-,RegPrecise
+KdgR,VPA0076,VPA0078,+-,RegPrecise
+KdgR,VPA0076,VPA0079,+-,RegPrecise
+KdgR,VPA0076,VPA0080,+-,RegPrecise
+KdgR,VPA0076,VPA0082,+-,RegPrecise
+KdgR,VPA0076,VPA0083,+-,RegPrecise
+KdgR,VPA0076,VPA0084,+-,RegPrecise
+KdgR,VPA0076,VPA0085,+-,RegPrecise
+KdgR,VPA0076,VPA0086,+-,RegPrecise
+KdgR,VPA0076,VPA0087,+-,RegPrecise
+KdgR,VPA0076,VPA0088,+-,RegPrecise
+LexA,VP2945,VP0094,-,RegPrecise
+LexA,VP2945,VP0157,-,RegPrecise
+LexA,VP2945,VP0518,-,RegPrecise
+LexA,VP2945,VP0648,-,RegPrecise
+LexA,VP2945,VP1051,-,RegPrecise
+LexA,VP2945,VP1052,-,RegPrecise
+LexA,VP2945,VP1264,-,RegPrecise
+LexA,VP2945,VP1428,-,RegPrecise
+LexA,VP2945,VP1865,-,RegPrecise
+LexA,VP2945,VP2034,-,RegPrecise
+LexA,VP2945,VP2035,-,RegPrecise
+LexA,VP2945,VP2036,-,RegPrecise
+LexA,VP2945,VP2100,-,RegPrecise
+LexA,VP2945,VP2149,-,RegPrecise
+LexA,VP2945,VP2342,-,RegPrecise
+LexA,VP2945,VP2379,-,RegPrecise
+LexA,VP2945,VP2549,-,RegPrecise
+LexA,VP2945,VP2550,-,RegPrecise
+LexA,VP2945,VP2712,-,RegPrecise
+LexA,VP2945,VP2945,-,RegPrecise
+LexA,VP2945,VP2946,-,RegPrecise
+LexA,VP2945,VP3013,-,RegPrecise
+LiuR,"VPA1124,VPA0619",VPA0615,-,RegPrecise
+LiuR,"VPA1124,VPA0619",VPA0616,-,RegPrecise
+LiuR,"VPA1124,VPA0619",VPA0617,-,RegPrecise
+LiuR,"VPA1124,VPA0619",VPA0618,-,RegPrecise
+LiuR,"VPA1124,VPA0619",VPA0619,-,RegPrecise
+LiuR,"VPA1124,VPA0619",VPA0620,-,RegPrecise
+LiuR,"VPA1124,VPA0619",VPA0621,-,RegPrecise
+LiuR,"VPA1124,VPA0619",VPA0622,-,RegPrecise
+LiuR,"VPA1124,VPA0619",VPA0623,-,RegPrecise
+LiuR,"VPA1124,VPA0619",VPA0624,-,RegPrecise
+LiuR,"VPA1124,VPA0619",VPA0625,-,RegPrecise
+LiuR,"VPA1124,VPA0619",VPA0626,-,RegPrecise
+LiuR,"VPA1124,VPA0619",VPA0643,-,RegPrecise
+LiuR,"VPA1124,VPA0619",VPA1117,-,RegPrecise
+LiuR,"VPA1124,VPA0619",VPA1118,-,RegPrecise
+LiuR,"VPA1124,VPA0619",VPA1119,-,RegPrecise
+LiuR,"VPA1124,VPA0619",VPA1120,-,RegPrecise
+LiuR,"VPA1124,VPA0619",VPA1121,-,RegPrecise
+LiuR,"VPA1124,VPA0619",VPA1122,-,RegPrecise
+LiuR,"VPA1124,VPA0619",VPA1123,-,RegPrecise
+LiuR,"VPA1124,VPA0619",VPA1124,-,RegPrecise
+LiuR,"VPA1124,VPA0619",VPA1125,-,RegPrecise
+LiuR,"VPA1124,VPA0619",VPA1126,-,RegPrecise
+LiuR,"VPA1124,VPA0619",VPA1127,-,RegPrecise
+LiuR,"VPA1124,VPA0619",VPA1128,-,RegPrecise
+LiuR,"VPA1124,VPA0619",VPA1129,-,RegPrecise
+LiuR,"VPA1124,VPA0619",VPA1148,-,RegPrecise
+LiuR,"VPA1124,VPA0619",VPA1149,-,RegPrecise
+LiuR,"VPA1124,VPA0619",VPA1150,-,RegPrecise
+LiuR,"VPA1124,VPA0619",VPA1151,-,RegPrecise
+LiuR,"VPA1124,VPA0619",VPA1152,-,RegPrecise
+LiuR,"VPA1124,VPA0619",VPA1153,-,RegPrecise
+LiuR,"VPA1124,VPA0619",VPA1155,-,RegPrecise
+LiuR,"VPA1124,VPA0619",VPA1156,-,RegPrecise
+LiuR,"VPA1124,VPA0619",VPA1157,-,RegPrecise
+MetJ,VP2766,VP0379,-,RegPrecise
+MetJ,VP2766,VP0632,-,RegPrecise
+MetJ,VP2766,VP0704,-,RegPrecise
+MetJ,VP2766,VP0705,-,RegPrecise
+MetJ,VP2766,VP0706,-,RegPrecise
+MetJ,VP2766,VP1751,-,RegPrecise
+MetJ,VP2766,VP1974,-,RegPrecise
+MetJ,VP2766,VP1976,-,RegPrecise
+MetJ,VP2766,VP2606,-,RegPrecise
+MetJ,VP2766,VP2717,-,RegPrecise
+MetJ,VP2766,VP2763,-,RegPrecise
+MetJ,VP2766,VP2764,-,RegPrecise
+MetJ,VP2766,VP2765,-,RegPrecise
+MetJ,VP2766,VP2766,-,RegPrecise
+MetJ,VP2766,VP2938,-,RegPrecise
+MetJ,VP2766,VPA1481,-,RegPrecise
+MetJ,VP2766,VPA1482,-,RegPrecise
+MetJ,VP2766,VPA1483,-,RegPrecise
+MetR,VP1976,VP0715,+-,RegPrecise
+MetR,VP1976,VP1974,+-,RegPrecise
+MetR,VP1976,VP1975,+-,RegPrecise
+MetR,VP1976,VP1976,+-,RegPrecise
+MetR,VP1976,VP1991,+-,RegPrecise
+MetR,VP1976,VP1992,+-,RegPrecise
+MetR,VP1976,VP2763,+-,RegPrecise
+NagC,VP0828,VP0497,+-,RegPrecise
+NagC,VP0828,VP0619,+-,RegPrecise
+NagC,VP0828,VP0755,+-,RegPrecise
+NagC,VP0828,VP0793,+-,RegPrecise
+NagC,VP0828,VP0794,+-,RegPrecise
+NagC,VP0828,VP0795,+-,RegPrecise
+NagC,VP0828,VP0802,+-,RegPrecise
+NagC,VP0828,VP0828,+-,RegPrecise
+NagC,VP0828,VP0829,+-,RegPrecise
+NagC,VP0828,VP0831,+-,RegPrecise
+NagC,VP0828,VP1023,+-,RegPrecise
+NagC,VP0828,VP1024,+-,RegPrecise
+NagC,VP0828,VP1028,+-,RegPrecise
+NagC,VP0828,VP1029,+-,RegPrecise
+NagC,VP0828,VP1241,+-,RegPrecise
+NagC,VP0828,VP2046,+-,RegPrecise
+NagC,VP0828,VP2157,+-,RegPrecise
+NagC,VP0828,VP2158,+-,RegPrecise
+NagC,VP0828,VP2561,+-,RegPrecise
+NagC,VP0828,VP2562,+-,RegPrecise
+NagC,VP0828,VP2599,+-,RegPrecise
+NagC,VP0828,VP2600,+-,RegPrecise
+NagC,VP0828,VP2629,+-,RegPrecise
+NagC,VP0828,VP3067,+-,RegPrecise
+NagC,VP0828,VPA0038,+-,RegPrecise
+NagC,VP0828,VPA0055,+-,RegPrecise
+NagC,VP0828,VPA1651,+-,RegPrecise
+NarP,VPA1195,VP0994,+-,RegPrecise
+NarP,VPA1195,VP1923,+-,RegPrecise
+NarP,VPA1195,VP1924,+-,RegPrecise
+NarP,VPA1195,VP1925,+-,RegPrecise
+NarP,VPA1195,VP1926,+-,RegPrecise
+NarP,VPA1195,VP1927,+-,RegPrecise
+NarP,VPA1195,VP1928,+-,RegPrecise
+NarP,VPA1195,VP1929,+-,RegPrecise
+NarP,VPA1195,VP2092,+-,RegPrecise
+NarP,VPA1195,VP2093,+-,RegPrecise
+NarP,VPA1195,VP2094,+-,RegPrecise
+NarP,VPA1195,VP2095,+-,RegPrecise
+NarP,VPA1195,VP2096,+-,RegPrecise
+NarP,VPA1195,VP2121,+-,RegPrecise
+NarP,VPA1195,VP2215,+-,RegPrecise
+NarP,VPA1195,VP2216,+-,RegPrecise
+NarP,VPA1195,VP2217,+-,RegPrecise
+NarP,VPA1195,VP2218,+-,RegPrecise
+NarP,VPA1195,VP2219,+-,RegPrecise
+NarP,VPA1195,VP2220,+-,RegPrecise
+NarP,VPA1195,VP2221,+-,RegPrecise
+NarP,VPA1195,VP2222,+-,RegPrecise
+NarP,VPA1195,VP2223,+-,RegPrecise
+NarP,VPA1195,VP2863,+-,RegPrecise
+NarP,VPA1195,VP2864,+-,RegPrecise
+NarP,VPA1195,VPA0127,+-,RegPrecise
+NarP,VPA1195,VPA0128,+-,RegPrecise
+NarP,VPA1195,VPA0566,+-,RegPrecise
+NarP,VPA1195,VPA0984,+-,RegPrecise
+NarP,VPA1195,VPA0985,+-,RegPrecise
+NarP,VPA1195,VPA0986,+-,RegPrecise
+NarP,VPA1195,VPA0987,+-,RegPrecise
+NarP,VPA1195,VPA1054,+-,RegPrecise
+NarP,VPA1195,VPA1055,+-,RegPrecise
+NarP,VPA1195,VPA1056,+-,RegPrecise
+NarP,VPA1195,VPA1057,+-,RegPrecise
+NarP,VPA1195,VPA1058,+-,RegPrecise
+NarP,VPA1195,VPA1195,+-,RegPrecise
+NarP,VPA1195,VPA1196,+-,RegPrecise
+NarP,VPA1195,VPA1197,+-,RegPrecise
+NarP,VPA1195,VPA1198,+-,RegPrecise
+NarP,VPA1195,VPA1199,+-,RegPrecise
+NarP,VPA1195,VPA1200,+-,RegPrecise
+NarP,VPA1195,VPA1201,+-,RegPrecise
+NmlR,VPA1142,VPA1141,+,RegPrecise
+NorR2,VP1190,VP0023,+-,RegPrecise
+NorR2,VP1190,VP0316,+-,RegPrecise
+NorR2,VP1190,VP0317,+-,RegPrecise
+NorR2,VP1190,VP0318,+-,RegPrecise
+NorR2,VP1190,VP0346,+-,RegPrecise
+NorR2,VP1190,VP0494,+-,RegPrecise
+NorR2,VP1190,VP0495,+-,RegPrecise
+NorR2,VP1190,VP0496,+-,RegPrecise
+NorR2,VP1190,VP1028,+-,RegPrecise
+NorR2,VP1190,VP1134,+-,RegPrecise
+NorR2,VP1190,VP1137,+-,RegPrecise
+NorR2,VP1190,VP1138,+-,RegPrecise
+NorR2,VP1190,VP1139,+-,RegPrecise
+NorR2,VP1190,VP1140,+-,RegPrecise
+NorR2,VP1190,VP1141,+-,RegPrecise
+NorR2,VP1190,VP1142,+-,RegPrecise
+NorR2,VP1190,VP1143,+-,RegPrecise
+NorR2,VP1190,VP1144,+-,RegPrecise
+NorR2,VP1190,VP1188,+-,RegPrecise
+NorR2,VP1190,VP1189,+-,RegPrecise
+NorR2,VP1190,VP1190,+-,RegPrecise
+NorR2,VP1190,VP1741,+-,RegPrecise
+NorR2,VP1190,VP1956,+-,RegPrecise
+NorR2,VP1190,VP1957,+-,RegPrecise
+NorR2,VP1190,VP1958,+-,RegPrecise
+NorR2,VP1190,VP1959,+-,RegPrecise
+NorR2,VP1190,VP1960,+-,RegPrecise
+NorR2,VP1190,VP1961,+-,RegPrecise
+NorR2,VP1190,VP2092,+-,RegPrecise
+NorR2,VP1190,VP2093,+-,RegPrecise
+NorR2,VP1190,VP2094,+-,RegPrecise
+NorR2,VP1190,VP2095,+-,RegPrecise
+NorR2,VP1190,VP2096,+-,RegPrecise
+NorR2,VP1190,VP2453,+-,RegPrecise
+NorR2,VP1190,VP2715,+-,RegPrecise
+NorR2,VP1190,VP2936,+-,RegPrecise
+NorR2,VP1190,VP2937,+-,RegPrecise
+NorR2,VP1190,VP2938,+-,RegPrecise
+NorR2,VP1190,VP3022,+-,RegPrecise
+NorR2,VP1190,VP3023,+-,RegPrecise
+NorR2,VP1190,VP3024,+-,RegPrecise
+NorR2,VP1190,VP3025,+-,RegPrecise
+NorR2,VP1190,VP3026,+-,RegPrecise
+NorR2,VP1190,VP3027,+-,RegPrecise
+NorR2,VP1190,VPA0130,+-,RegPrecise
+NorR2,VP1190,VPA0131,+-,RegPrecise
+NorR2,VP1190,VPA0132,+-,RegPrecise
+NorR2,VP1190,VPA0133,+-,RegPrecise
+NorR2,VP1190,VPA0134,+-,RegPrecise
+NorR2,VP1190,VPA0135,+-,RegPrecise
+NorR2,VP1190,VPA0136,+-,RegPrecise
+NorR2,VP1190,VPA0756,+-,RegPrecise
+NorR2,VP1190,VPA0856,+-,RegPrecise
+NorR2,VP1190,VPA1250,+-,RegPrecise
+NorR2,VP1190,VPA1292,+-,RegPrecise
+NorR2,VP1190,VPA1598,+-,RegPrecise
+NrdR,VP0678,VP1934,-,RegPrecise
+NrdR,VP0678,VP1935,-,RegPrecise
+NrdR,VP0678,VP1936,-,RegPrecise
+NrdR,VP0678,VPA0940,-,RegPrecise
+NrdR,VP0678,VPA0941,-,RegPrecise
+NrtR,VPA0308,VPA0307,-,RegPrecise
+NrtR,VPA0308,VPA0308,-,RegPrecise
+NrtR,VPA0308,VPA0309,-,RegPrecise
+NsrR,VP2808,VP2390,-,RegPrecise
+NsrR,VP2808,VP2808,-,RegPrecise
+NsrR,VP2808,VP2809,-,RegPrecise
+NtrC,VP0118,VP0118,+-,RegPrecise
+NtrC,VP0118,VP0119,+-,RegPrecise
+NtrC,VP0118,VP0121,+-,RegPrecise
+NtrC,VP0118,VP1523,+-,RegPrecise
+NtrC,VP0118,VP2492,+-,RegPrecise
+NtrC,VP0118,VP2493,+-,RegPrecise
+OpaR,VP2516,VP0117,-,"Zhang Y, Qiu Y, Gao H, Sun J, Li X, Zhang M, Xue X, Yang W, Ni B, Hu L, Yin Z, Lu R, Zhou D. 2021. Front Microbiol 12:676436. doi:10.3389/fmicb.2021.676436"
+OpaR,VP2516,VP0699,-,"Zhang Y, Qiu Y, Gao H, Sun J, Li X, Zhang M, Xue X, Yang W, Ni B, Hu L, Yin Z, Lu R, Zhou D. 2021. Front Microbiol 12:676436. doi:10.3389/fmicb.2021.676436"
+OpaR,VP2516,VP1377,+,"Zhang Y, Qiu Y, Gao H, Sun J, Li X, Zhang M, Xue X, Yang W, Ni B, Hu L, Yin Z, Lu R, Zhou D. 2021. Front Microbiol 12:676436. doi:10.3389/fmicb.2021.676436"
+OpaR,VP2516,VP1388,-,"Zhang Y, Gao H, Osei-Adjei G, Zhang Y, Yang W, Yang H, Yin Z, Huang X, Zhou D. 2017. Front Microbiol 8:2005. doi:10.3389/fmicb.2017.02005"
+OpaR,VP2516,VP1389,-,"Zhang Y, Gao H, Osei-Adjei G, Zhang Y, Yang W, Yang H, Yin Z, Huang X, Zhou D. 2017. Front Microbiol 8:2005. doi:10.3389/fmicb.2017.02005"
+OpaR,VP2516,VP1390,-,"Zhang Y, Gao H, Osei-Adjei G, Zhang Y, Yang W, Yang H, Yin Z, Huang X, Zhou D. 2017. Front Microbiol 8:2005. doi:10.3389/fmicb.2017.02005"
+OpaR,VP2516,VP1400,-,"Zhang Y, Gao H, Osei-Adjei G, Zhang Y, Yang W, Yang H, Yin Z, Huang X, Zhou D. 2017. Front Microbiol 8:2005. doi:10.3389/fmicb.2017.02005"
+OpaR,VP2516,VP1401,-,"Zhang Y, Gao H, Osei-Adjei G, Zhang Y, Yang W, Yang H, Yin Z, Huang X, Zhou D. 2017. Front Microbiol 8:2005. doi:10.3389/fmicb.2017.02005"
+OpaR,VP2516,VP1402,-,"Zhang Y, Gao H, Osei-Adjei G, Zhang Y, Yang W, Yang H, Yin Z, Huang X, Zhou D. 2017. Front Microbiol 8:2005. doi:10.3389/fmicb.2017.02005"
+OpaR,VP2516,VP1403,-,"Zhang Y, Gao H, Osei-Adjei G, Zhang Y, Yang W, Yang H, Yin Z, Huang X, Zhou D. 2017. Front Microbiol 8:2005. doi:10.3389/fmicb.2017.02005"
+OpaR,VP2516,VP1404,-,"Zhang Y, Gao H, Osei-Adjei G, Zhang Y, Yang W, Yang H, Yin Z, Huang X, Zhou D. 2017. Front Microbiol 8:2005. doi:10.3389/fmicb.2017.02005"
+OpaR,VP2516,VP1405,-,"Zhang Y, Gao H, Osei-Adjei G, Zhang Y, Yang W, Yang H, Yin Z, Huang X, Zhou D. 2017. Front Microbiol 8:2005. doi:10.3389/fmicb.2017.02005"
+OpaR,VP2516,VP1406,-,"Zhang Y, Gao H, Osei-Adjei G, Zhang Y, Yang W, Yang H, Yin Z, Huang X, Zhou D. 2017. Front Microbiol 8:2005. doi:10.3389/fmicb.2017.02005"
+OpaR,VP2516,VP1407,-,"Zhang Y, Gao H, Osei-Adjei G, Zhang Y, Yang W, Yang H, Yin Z, Huang X, Zhou D. 2017. Front Microbiol 8:2005. doi:10.3389/fmicb.2017.02005"
+OpaR,VP2516,VP1408,-,"Zhang Y, Gao H, Osei-Adjei G, Zhang Y, Yang W, Yang H, Yin Z, Huang X, Zhou D. 2017. Front Microbiol 8:2005. doi:10.3389/fmicb.2017.02005"
+OpaR,VP2516,VP1409,-,"Zhang Y, Gao H, Osei-Adjei G, Zhang Y, Yang W, Yang H, Yin Z, Huang X, Zhou D. 2017. Front Microbiol 8:2005. doi:10.3389/fmicb.2017.02005"
+OpaR,VP2516,VP1688,-,"Zhang Y, Hu L, Qiu Y, Osei-Adjei G, Tang H, Zhang Y, Zhang R, Sheng X, Xu S, Yang W, Yang H, Yin Z, Yang R, Huang X, Zhou D. 2019. Environ Microbiol 21(3):1054-1067. doi:10.1111/1462-2920.14524"
+OpaR,VP2516,VP1689,-,"Zhang Y, Hu L, Qiu Y, Osei-Adjei G, Tang H, Zhang Y, Zhang R, Sheng X, Xu S, Yang W, Yang H, Yin Z, Yang R, Huang X, Zhou D. 2019. Environ Microbiol 21(3):1054-1067. doi:10.1111/1462-2920.14524"
+OpaR,VP2516,VP1690,-,"Zhang Y, Hu L, Qiu Y, Osei-Adjei G, Tang H, Zhang Y, Zhang R, Sheng X, Xu S, Yang W, Yang H, Yin Z, Yang R, Huang X, Zhou D. 2019. Environ Microbiol 21(3):1054-1067. doi:10.1111/1462-2920.14524"
+OpaR,VP2516,VP1691,-,"Zhang Y, Hu L, Qiu Y, Osei-Adjei G, Tang H, Zhang Y, Zhang R, Sheng X, Xu S, Yang W, Yang H, Yin Z, Yang R, Huang X, Zhou D. 2019. Environ Microbiol 21(3):1054-1067. doi:10.1111/1462-2920.14524"
+OpaR,VP2516,VP1692,-,"Zhang Y, Hu L, Qiu Y, Osei-Adjei G, Tang H, Zhang Y, Zhang R, Sheng X, Xu S, Yang W, Yang H, Yin Z, Yang R, Huang X, Zhou D. 2019. Environ Microbiol 21(3):1054-1067. doi:10.1111/1462-2920.14524"
+OpaR,VP2516,VP1693,-,"Zhang Y, Hu L, Qiu Y, Osei-Adjei G, Tang H, Zhang Y, Zhang R, Sheng X, Xu S, Yang W, Yang H, Yin Z, Yang R, Huang X, Zhou D. 2019. Environ Microbiol 21(3):1054-1067. doi:10.1111/1462-2920.14524"
+OpaR,VP2516,VP1694,-,"Zhang Y, Hu L, Qiu Y, Osei-Adjei G, Tang H, Zhang Y, Zhang R, Sheng X, Xu S, Yang W, Yang H, Yin Z, Yang R, Huang X, Zhou D. 2019. Environ Microbiol 21(3):1054-1067. doi:10.1111/1462-2920.14524"
+OpaR,VP2516,VP1695,-,"Zhang Y, Hu L, Qiu Y, Osei-Adjei G, Tang H, Zhang Y, Zhang R, Sheng X, Xu S, Yang W, Yang H, Yin Z, Yang R, Huang X, Zhou D. 2019. Environ Microbiol 21(3):1054-1067. doi:10.1111/1462-2920.14524"
+OpaR,VP2516,VP1696,-,"Zhang Y, Hu L, Qiu Y, Osei-Adjei G, Tang H, Zhang Y, Zhang R, Sheng X, Xu S, Yang W, Yang H, Yin Z, Yang R, Huang X, Zhou D. 2019. Environ Microbiol 21(3):1054-1067. doi:10.1111/1462-2920.14524"
+OpaR,VP2516,VP1697,-,"Zhang Y, Hu L, Qiu Y, Osei-Adjei G, Tang H, Zhang Y, Zhang R, Sheng X, Xu S, Yang W, Yang H, Yin Z, Yang R, Huang X, Zhou D. 2019. Environ Microbiol 21(3):1054-1067. doi:10.1111/1462-2920.14524"
+OpaR,VP2516,VP1698,-,"Zhang Y, Hu L, Qiu Y, Osei-Adjei G, Tang H, Zhang Y, Zhang R, Sheng X, Xu S, Yang W, Yang H, Yin Z, Yang R, Huang X, Zhou D. 2019. Environ Microbiol 21(3):1054-1067. doi:10.1111/1462-2920.14524"
+OpaR,VP2516,VP1699,-,"Zhang Y, Hu L, Qiu Y, Osei-Adjei G, Tang H, Zhang Y, Zhang R, Sheng X, Xu S, Yang W, Yang H, Yin Z, Yang R, Huang X, Zhou D. 2019. Environ Microbiol 21(3):1054-1067. doi:10.1111/1462-2920.14524"
+OpaR,VP2516,VP1700,-,"Zhang Y, Hu L, Qiu Y, Osei-Adjei G, Tang H, Zhang Y, Zhang R, Sheng X, Xu S, Yang W, Yang H, Yin Z, Yang R, Huang X, Zhou D. 2019. Environ Microbiol 21(3):1054-1067. doi:10.1111/1462-2920.14524"
+OpaR,VP2516,VP2979,+,"Zhang Y, Qiu Y, Gao H, Sun J, Li X, Zhang M, Xue X, Yang W, Ni B, Hu L, Yin Z, Lu R, Zhou D. 2021. Front Microbiol 12:676436. doi:10.3389/fmicb.2021.676436"
+OpaR,VP2516,VPA0198,-,"Zhang Y, Qiu Y, Gao H, Sun J, Li X, Zhang M, Xue X, Yang W, Ni B, Hu L, Yin Z, Lu R, Zhou D. 2021. Front Microbiol 12:676436. doi:10.3389/fmicb.2021.676436"
+OpaR,VP2516,VPA0606,-,"Zhang Y, Xue X, Sun F, Li X, Zhang M, Wu Q, Zhang T, Luo X, Lu R. 2023. Front Microbiol 14:1123524. doi:10.3389/fmicb.2023.1123524"
+OpaR,VP2516,VPA0607,-,"Zhang Y, Xue X, Sun F, Li X, Zhang M, Wu Q, Zhang T, Luo X, Lu R. 2023. Front Microbiol 14:1123524. doi:10.3389/fmicb.2023.1123524"
+OpaR,VP2516,VPA1024,+,"Wang L, Zhou D, Mao P, Zhang Y, Hou J, Hu Y, Li J, Hou S, Yang R, Wang R, Qiu J. 2013. PLoS ONE 8(8):e73363. doi:10.1371/journal.pone.0073363"
+OpaR,VP2516,VPA1025,+,"Wang L, Zhou D, Mao P, Zhang Y, Hou J, Hu Y, Li J, Hou S, Yang R, Wang R, Qiu J. 2013. PLoS ONE 8(8):e73363. doi:10.1371/journal.pone.0073363"
+OpaR,VP2516,VPA1026,+,"Wang L, Zhou D, Mao P, Zhang Y, Hou J, Hu Y, Li J, Hou S, Yang R, Wang R, Qiu J. 2013. PLoS ONE 8(8):e73363. doi:10.1371/journal.pone.0073363"
+OpaR,VP2516,VPA1027,+,"Wang L, Zhou D, Mao P, Zhang Y, Hou J, Hu Y, Li J, Hou S, Yang R, Wang R, Qiu J. 2013. PLoS ONE 8(8):e73363. doi:10.1371/journal.pone.0073363"
+OpaR,VP2516,VPA1028,+,"Wang L, Zhou D, Mao P, Zhang Y, Hou J, Hu Y, Li J, Hou S, Yang R, Wang R, Qiu J. 2013. PLoS ONE 8(8):e73363. doi:10.1371/journal.pone.0073363"
+OpaR,VP2516,VPA1029,+,"Wang L, Zhou D, Mao P, Zhang Y, Hou J, Hu Y, Li J, Hou S, Yang R, Wang R, Qiu J. 2013. PLoS ONE 8(8):e73363. doi:10.1371/journal.pone.0073363"
+OpaR,VP2516,VPA1030,+,"Wang L, Zhou D, Mao P, Zhang Y, Hou J, Hu Y, Li J, Hou S, Yang R, Wang R, Qiu J. 2013. PLoS ONE 8(8):e73363. doi:10.1371/journal.pone.0073363"
+OpaR,VP2516,VPA1031,+,"Wang L, Zhou D, Mao P, Zhang Y, Hou J, Hu Y, Li J, Hou S, Yang R, Wang R, Qiu J. 2013. PLoS ONE 8(8):e73363. doi:10.1371/journal.pone.0073363"
+OpaR,VP2516,VPA1032,+,"Wang L, Zhou D, Mao P, Zhang Y, Hou J, Hu Y, Li J, Hou S, Yang R, Wang R, Qiu J. 2013. PLoS ONE 8(8):e73363. doi:10.1371/journal.pone.0073363"
+OpaR,VP2516,VPA1033,+,"Wang L, Zhou D, Mao P, Zhang Y, Hou J, Hu Y, Li J, Hou S, Yang R, Wang R, Qiu J. 2013. PLoS ONE 8(8):e73363. doi:10.1371/journal.pone.0073363"
+OpaR,VP2516,VPA1034,+,"Wang L, Zhou D, Mao P, Zhang Y, Hou J, Hu Y, Li J, Hou S, Yang R, Wang R, Qiu J. 2013. PLoS ONE 8(8):e73363. doi:10.1371/journal.pone.0073363"
+OpaR,VP2516,VPA1035,+,"Wang L, Zhou D, Mao P, Zhang Y, Hou J, Hu Y, Li J, Hou S, Yang R, Wang R, Qiu J. 2013. PLoS ONE 8(8):e73363. doi:10.1371/journal.pone.0073363"
+OpaR,VP2516,VPA1036,+,"Wang L, Zhou D, Mao P, Zhang Y, Hou J, Hu Y, Li J, Hou S, Yang R, Wang R, Qiu J. 2013. PLoS ONE 8(8):e73363. doi:10.1371/journal.pone.0073363"
+OpaR,VP2516,VPA1037,+,"Wang L, Zhou D, Mao P, Zhang Y, Hou J, Hu Y, Li J, Hou S, Yang R, Wang R, Qiu J. 2013. PLoS ONE 8(8):e73363. doi:10.1371/journal.pone.0073363"
+OpaR,VP2516,VPA1038,+,"Wang L, Zhou D, Mao P, Zhang Y, Hou J, Hu Y, Li J, Hou S, Yang R, Wang R, Qiu J. 2013. PLoS ONE 8(8):e73363. doi:10.1371/journal.pone.0073363"
+OpaR,VP2516,VPA1039,+,"Wang L, Zhou D, Mao P, Zhang Y, Hou J, Hu Y, Li J, Hou S, Yang R, Wang R, Qiu J. 2013. PLoS ONE 8(8):e73363. doi:10.1371/journal.pone.0073363"
+OpaR,VP2516,VPA1040,+,"Wang L, Zhou D, Mao P, Zhang Y, Hou J, Hu Y, Li J, Hou S, Yang R, Wang R, Qiu J. 2013. PLoS ONE 8(8):e73363. doi:10.1371/journal.pone.0073363"
+OpaR,VP2516,VPA1041,+,"Wang L, Zhou D, Mao P, Zhang Y, Hou J, Hu Y, Li J, Hou S, Yang R, Wang R, Qiu J. 2013. PLoS ONE 8(8):e73363. doi:10.1371/journal.pone.0073363"
+OpaR,VP2516,VPA1042,+,"Wang L, Zhou D, Mao P, Zhang Y, Hou J, Hu Y, Li J, Hou S, Yang R, Wang R, Qiu J. 2013. PLoS ONE 8(8):e73363. doi:10.1371/journal.pone.0073363"
+OpaR,VP2516,VPA1043,+,"Wang L, Zhou D, Mao P, Zhang Y, Hou J, Hu Y, Li J, Hou S, Yang R, Wang R, Qiu J. 2013. PLoS ONE 8(8):e73363. doi:10.1371/journal.pone.0073363"
+OpaR,VP2516,VPA1044,+,"Wang L, Zhou D, Mao P, Zhang Y, Hou J, Hu Y, Li J, Hou S, Yang R, Wang R, Qiu J. 2013. PLoS ONE 8(8):e73363. doi:10.1371/journal.pone.0073363"
+OpaR,VP2516,VPA1045,+,"Wang L, Zhou D, Mao P, Zhang Y, Hou J, Hu Y, Li J, Hou S, Yang R, Wang R, Qiu J. 2013. PLoS ONE 8(8):e73363. doi:10.1371/journal.pone.0073363"
+OpaR,VP2516,VPA1046,+,"Wang L, Zhou D, Mao P, Zhang Y, Hou J, Hu Y, Li J, Hou S, Yang R, Wang R, Qiu J. 2013. PLoS ONE 8(8):e73363. doi:10.1371/journal.pone.0073363"
+OpaR,VP2516,VPA1176,-,"Zhang Y, Qiu Y, Gao H, Sun J, Li X, Zhang M, Xue X, Yang W, Ni B, Hu L, Yin Z, Lu R, Zhou D. 2021. Front Microbiol 12:676436. doi:10.3389/fmicb.2021.676436"
+OpaR,VP2516,VPA1403,-,"Zhang M, Xue X, Li X, Wu Q, Zhang T, Yang W, Hu L, Zhou D, Lu R, Zhang Y. 2023. Front Microbiol 14:1079653. doi:10.3389/fmicb.2023.1079653"
+OpaR,VP2516,VPA1511,-,"Zhang Y, Qiu Y, Gao H, Sun J, Li X, Zhang M, Xue X, Yang W, Ni B, Hu L, Yin Z, Lu R, Zhou D. 2021. Front Microbiol 12:676436. doi:10.3389/fmicb.2021.676436"
+OpaR,VP2516,VPA1512,-,"Zhang Y, Qiu Y, Gao H, Sun J, Li X, Zhang M, Xue X, Yang W, Ni B, Hu L, Yin Z, Lu R, Zhou D. 2021. Front Microbiol 12:676436. doi:10.3389/fmicb.2021.676436"
+OpaR,VP2516,VPA1513,-,"Zhang Y, Qiu Y, Gao H, Sun J, Li X, Zhang M, Xue X, Yang W, Ni B, Hu L, Yin Z, Lu R, Zhou D. 2021. Front Microbiol 12:676436. doi:10.3389/fmicb.2021.676436"
+PdhR,VP2520,VP2517,-,RegPrecise
+PdhR,VP2520,VP2518,-,RegPrecise
+PdhR,VP2520,VP2519,-,RegPrecise
+PdhR,VP2520,VP2520,-,RegPrecise
+PdxW,VPA1237,VPA1238,,RegPrecise
+PhnR,VPA0240,VPA0233,-,RegPrecise
+PhnR,VPA0240,VPA0234,-,RegPrecise
+PhnR,VPA0240,VPA0235,-,RegPrecise
+PhnR,VPA0240,VPA0236,-,RegPrecise
+PhnR,VPA0240,VPA0238,-,RegPrecise
+PhnR,VPA0240,VPA0239,-,RegPrecise
+PhnR,VPA0240,VPA0240,-,RegPrecise
+PhnR,VPA0240,VPA0241,-,RegPrecise
+PhnR,VPA0240,VPA0349,-,RegPrecise
+PhnR,VPA0240,VPA0350,-,RegPrecise
+PhnR,VPA0240,VPA0351,-,RegPrecise
+PhnR,VPA0240,VPA0352,-,RegPrecise
+PhnR,VPA0240,VPA0353,-,RegPrecise
+PhnR,VPA0240,VPA0354,-,RegPrecise
+PhnR,VPA0240,VPA0355,-,RegPrecise
+PhrR,VPA1472,VP1119,-,RegPrecise
+PhrR,VPA1472,VP1120,-,RegPrecise
+PhrR,VPA1472,VP1121,-,RegPrecise
+PhrR,VPA1472,VP1122,-,RegPrecise
+PhrR,VPA1472,VP1123,-,RegPrecise
+PhrR,VPA1472,VP1124,-,RegPrecise
+PhrR,VPA1472,VP1125,-,RegPrecise
+PhrR,VPA1472,VP1126,-,RegPrecise
+PhrR,VPA1472,VPA1470,-,RegPrecise
+PhrR,VPA1472,VPA1471,-,RegPrecise
+PhrR,VPA1472,VPA1472,-,RegPrecise
+PhrR,VPA1472,VPA1473,-,RegPrecise
+PhsR,VP1202,VP1197,+,RegPrecise
+PhsR,VP1202,VP1198,+,RegPrecise
+PhsR,VP1202,VP1199,+,RegPrecise
+PhsR,VP1202,VP1200,+,RegPrecise
+PhsR,VP1202,VP1201,+,RegPrecise
+PhsR,VP1202,VP1202,+,RegPrecise
+PrpR,VP1649,VP1644,-,RegPrecise
+PrpR,VP1649,VP1645,-,RegPrecise
+PrpR,VP1649,VP1646,-,RegPrecise
+PrpR,VP1649,VP1647,-,RegPrecise
+PrpR,VP1649,VP1648,-,RegPrecise
+PrpR,VP1649,VP1649,-,RegPrecise
+PsrA,VP1229,VP0029,-,RegPrecise
+PsrA,VP1229,VP0030,-,RegPrecise
+PsrA,VP1229,VP0583,-,RegPrecise
+PsrA,VP1229,VP0870,-,RegPrecise
+PsrA,VP1229,VP1229,-,RegPrecise
+PsrA,VP1229,VP1230,-,RegPrecise
+PsrA,VP1229,VP2151,-,RegPrecise
+PsrA,VP1229,VP2208,-,RegPrecise
+PsrA,VP1229,VP2209,-,RegPrecise
+PurR,VP1030,VP0156,-,RegPrecise
+PurR,VP1030,VP0617,-,RegPrecise
+PurR,VP1030,VP0666,-,RegPrecise
+PurR,VP1030,VP0715,-,RegPrecise
+PurR,VP1030,VP0879,-,RegPrecise
+PurR,VP1030,VP1128,-,RegPrecise
+PurR,VP1030,VP1132,-,RegPrecise
+PurR,VP1030,VP1263,-,RegPrecise
+PurR,VP1030,VP1297,-,RegPrecise
+PurR,VP1030,VP2185,-,RegPrecise
+PurR,VP1030,VP2186,-,RegPrecise
+PurR,VP1030,VP2284,-,RegPrecise
+PurR,VP1030,VP2285,-,RegPrecise
+PurR,VP1030,VP2286,-,RegPrecise
+PurR,VP1030,VP2896,-,RegPrecise
+PurR,VP1030,VP2897,-,RegPrecise
+PurR,VP1030,VP2898,-,RegPrecise
+PurR,VP1030,VP3036,-,RegPrecise
+PurR,VP1030,VP3037,-,RegPrecise
+PurR,VP1030,VPA0834,-,RegPrecise
+QsvR,VPA0606,VP1688,+,"Zhang Y, Hu L, Qiu Y, Osei-Adjei G, Tang H, Zhang Y, Zhang R, Sheng X, Xu S, Yang W, Yang H, Yin Z, Yang R, Huang X, Zhou D. 2019. Environ Microbiol 21(3):1054-1067. doi:10.1111/1462-2920.14524"
+QsvR,VPA0606,VP1689,+,"Zhang Y, Hu L, Qiu Y, Osei-Adjei G, Tang H, Zhang Y, Zhang R, Sheng X, Xu S, Yang W, Yang H, Yin Z, Yang R, Huang X, Zhou D. 2019. Environ Microbiol 21(3):1054-1067. doi:10.1111/1462-2920.14524"
+QsvR,VPA0606,VP1690,+,"Zhang Y, Hu L, Qiu Y, Osei-Adjei G, Tang H, Zhang Y, Zhang R, Sheng X, Xu S, Yang W, Yang H, Yin Z, Yang R, Huang X, Zhou D. 2019. Environ Microbiol 21(3):1054-1067. doi:10.1111/1462-2920.14524"
+QsvR,VPA0606,VP1691,+,"Zhang Y, Hu L, Qiu Y, Osei-Adjei G, Tang H, Zhang Y, Zhang R, Sheng X, Xu S, Yang W, Yang H, Yin Z, Yang R, Huang X, Zhou D. 2019. Environ Microbiol 21(3):1054-1067. doi:10.1111/1462-2920.14524"
+QsvR,VPA0606,VP1692,+,"Zhang Y, Hu L, Qiu Y, Osei-Adjei G, Tang H, Zhang Y, Zhang R, Sheng X, Xu S, Yang W, Yang H, Yin Z, Yang R, Huang X, Zhou D. 2019. Environ Microbiol 21(3):1054-1067. doi:10.1111/1462-2920.14524"
+QsvR,VPA0606,VP1693,+,"Zhang Y, Hu L, Qiu Y, Osei-Adjei G, Tang H, Zhang Y, Zhang R, Sheng X, Xu S, Yang W, Yang H, Yin Z, Yang R, Huang X, Zhou D. 2019. Environ Microbiol 21(3):1054-1067. doi:10.1111/1462-2920.14524"
+QsvR,VPA0606,VP1694,+,"Zhang Y, Hu L, Qiu Y, Osei-Adjei G, Tang H, Zhang Y, Zhang R, Sheng X, Xu S, Yang W, Yang H, Yin Z, Yang R, Huang X, Zhou D. 2019. Environ Microbiol 21(3):1054-1067. doi:10.1111/1462-2920.14524"
+QsvR,VPA0606,VP1695,+,"Zhang Y, Hu L, Qiu Y, Osei-Adjei G, Tang H, Zhang Y, Zhang R, Sheng X, Xu S, Yang W, Yang H, Yin Z, Yang R, Huang X, Zhou D. 2019. Environ Microbiol 21(3):1054-1067. doi:10.1111/1462-2920.14524"
+QsvR,VPA0606,VP1696,+,"Zhang Y, Hu L, Qiu Y, Osei-Adjei G, Tang H, Zhang Y, Zhang R, Sheng X, Xu S, Yang W, Yang H, Yin Z, Yang R, Huang X, Zhou D. 2019. Environ Microbiol 21(3):1054-1067. doi:10.1111/1462-2920.14524"
+QsvR,VPA0606,VP1697,+,"Zhang Y, Hu L, Qiu Y, Osei-Adjei G, Tang H, Zhang Y, Zhang R, Sheng X, Xu S, Yang W, Yang H, Yin Z, Yang R, Huang X, Zhou D. 2019. Environ Microbiol 21(3):1054-1067. doi:10.1111/1462-2920.14524"
+QsvR,VPA0606,VP1698,+,"Zhang Y, Hu L, Qiu Y, Osei-Adjei G, Tang H, Zhang Y, Zhang R, Sheng X, Xu S, Yang W, Yang H, Yin Z, Yang R, Huang X, Zhou D. 2019. Environ Microbiol 21(3):1054-1067. doi:10.1111/1462-2920.14524"
+QsvR,VPA0606,VP1699,+,"Zhang Y, Hu L, Qiu Y, Osei-Adjei G, Tang H, Zhang Y, Zhang R, Sheng X, Xu S, Yang W, Yang H, Yin Z, Yang R, Huang X, Zhou D. 2019. Environ Microbiol 21(3):1054-1067. doi:10.1111/1462-2920.14524"
+QsvR,VPA0606,VP1700,+,"Zhang Y, Hu L, Qiu Y, Osei-Adjei G, Tang H, Zhang Y, Zhang R, Sheng X, Xu S, Yang W, Yang H, Yin Z, Yang R, Huang X, Zhou D. 2019. Environ Microbiol 21(3):1054-1067. doi:10.1111/1462-2920.14524"
+QsvR,VPA0606,VP2516,+,"Zhang Y, Hu L, Qiu Y, Osei-Adjei G, Tang H, Zhang Y, Zhang R, Sheng X, Xu S, Yang W, Yang H, Yin Z, Yang R, Huang X, Zhou D. 2019. Environ Microbiol 21(3):1054-1067. doi:10.1111/1462-2920.14524"
+QsvR,VPA0606,VP2762,-,"Zhang Y, Hu L, Qiu Y, Osei-Adjei G, Tang H, Zhang Y, Zhang R, Sheng X, Xu S, Yang W, Yang H, Yin Z, Yang R, Huang X, Zhou D. 2019. Environ Microbiol 21(3):1054-1067. doi:10.1111/1462-2920.14524"
+QsvR,VPA0606,VPA0607,-,"Zhang Y, Xue X, Sun F, Li X, Zhang M, Wu Q, Zhang T, Luo X, Lu R. 2023. Front Microbiol 14:1123524. doi:10.3389/fmicb.2023.1123524"
+QsvR,VPA0606,VPA1024,+,"Qiu Y, Hu L, Yang W, Yin Z, Zhou D, Yang H, Zhang Y. 2020. Microb Pathog 149:104579. doi:10.1016/j.micpath.2020.104579"
+QsvR,VPA0606,VPA1025,+,"Qiu Y, Hu L, Yang W, Yin Z, Zhou D, Yang H, Zhang Y. 2020. Microb Pathog 149:104579. doi:10.1016/j.micpath.2020.104579"
+QsvR,VPA0606,VPA1026,+,"Qiu Y, Hu L, Yang W, Yin Z, Zhou D, Yang H, Zhang Y. 2020. Microb Pathog 149:104579. doi:10.1016/j.micpath.2020.104579"
+QsvR,VPA0606,VPA1027,+,"Qiu Y, Hu L, Yang W, Yin Z, Zhou D, Yang H, Zhang Y. 2020. Microb Pathog 149:104579. doi:10.1016/j.micpath.2020.104579"
+QsvR,VPA0606,VPA1028,+,"Qiu Y, Hu L, Yang W, Yin Z, Zhou D, Yang H, Zhang Y. 2020. Microb Pathog 149:104579. doi:10.1016/j.micpath.2020.104579"
+QsvR,VPA0606,VPA1029,+,"Qiu Y, Hu L, Yang W, Yin Z, Zhou D, Yang H, Zhang Y. 2020. Microb Pathog 149:104579. doi:10.1016/j.micpath.2020.104579"
+QsvR,VPA0606,VPA1030,+,"Qiu Y, Hu L, Yang W, Yin Z, Zhou D, Yang H, Zhang Y. 2020. Microb Pathog 149:104579. doi:10.1016/j.micpath.2020.104579"
+QsvR,VPA0606,VPA1031,+,"Qiu Y, Hu L, Yang W, Yin Z, Zhou D, Yang H, Zhang Y. 2020. Microb Pathog 149:104579. doi:10.1016/j.micpath.2020.104579"
+QsvR,VPA0606,VPA1032,+,"Qiu Y, Hu L, Yang W, Yin Z, Zhou D, Yang H, Zhang Y. 2020. Microb Pathog 149:104579. doi:10.1016/j.micpath.2020.104579"
+QsvR,VPA0606,VPA1033,+,"Qiu Y, Hu L, Yang W, Yin Z, Zhou D, Yang H, Zhang Y. 2020. Microb Pathog 149:104579. doi:10.1016/j.micpath.2020.104579"
+QsvR,VPA0606,VPA1034,+,"Qiu Y, Hu L, Yang W, Yin Z, Zhou D, Yang H, Zhang Y. 2020. Microb Pathog 149:104579. doi:10.1016/j.micpath.2020.104579"
+QsvR,VPA0606,VPA1035,+,"Qiu Y, Hu L, Yang W, Yin Z, Zhou D, Yang H, Zhang Y. 2020. Microb Pathog 149:104579. doi:10.1016/j.micpath.2020.104579"
+QsvR,VPA0606,VPA1036,+,"Qiu Y, Hu L, Yang W, Yin Z, Zhou D, Yang H, Zhang Y. 2020. Microb Pathog 149:104579. doi:10.1016/j.micpath.2020.104579"
+QsvR,VPA0606,VPA1037,+,"Qiu Y, Hu L, Yang W, Yin Z, Zhou D, Yang H, Zhang Y. 2020. Microb Pathog 149:104579. doi:10.1016/j.micpath.2020.104579"
+QsvR,VPA0606,VPA1038,+,"Qiu Y, Hu L, Yang W, Yin Z, Zhou D, Yang H, Zhang Y. 2020. Microb Pathog 149:104579. doi:10.1016/j.micpath.2020.104579"
+QsvR,VPA0606,VPA1039,+,"Qiu Y, Hu L, Yang W, Yin Z, Zhou D, Yang H, Zhang Y. 2020. Microb Pathog 149:104579. doi:10.1016/j.micpath.2020.104579"
+QsvR,VPA0606,VPA1040,+,"Qiu Y, Hu L, Yang W, Yin Z, Zhou D, Yang H, Zhang Y. 2020. Microb Pathog 149:104579. doi:10.1016/j.micpath.2020.104579"
+QsvR,VPA0606,VPA1041,+,"Qiu Y, Hu L, Yang W, Yin Z, Zhou D, Yang H, Zhang Y. 2020. Microb Pathog 149:104579. doi:10.1016/j.micpath.2020.104579"
+QsvR,VPA0606,VPA1042,+,"Qiu Y, Hu L, Yang W, Yin Z, Zhou D, Yang H, Zhang Y. 2020. Microb Pathog 149:104579. doi:10.1016/j.micpath.2020.104579"
+QsvR,VPA0606,VPA1043,+,"Qiu Y, Hu L, Yang W, Yin Z, Zhou D, Yang H, Zhang Y. 2020. Microb Pathog 149:104579. doi:10.1016/j.micpath.2020.104579"
+QsvR,VPA0606,VPA1044,+,"Qiu Y, Hu L, Yang W, Yin Z, Zhou D, Yang H, Zhang Y. 2020. Microb Pathog 149:104579. doi:10.1016/j.micpath.2020.104579"
+QsvR,VPA0606,VPA1045,+,"Qiu Y, Hu L, Yang W, Yin Z, Zhou D, Yang H, Zhang Y. 2020. Microb Pathog 149:104579. doi:10.1016/j.micpath.2020.104579"
+QsvR,VPA0606,VPA1046,+,"Qiu Y, Hu L, Yang W, Yin Z, Zhou D, Yang H, Zhang Y. 2020. Microb Pathog 149:104579. doi:10.1016/j.micpath.2020.104579"
+QsvR,VPA0606,VPA1314,+,"Zhang Y, Hu L, Qiu Y, Osei-Adjei G, Tang H, Zhang Y, Zhang R, Sheng X, Xu S, Yang W, Yang H, Yin Z, Yang R, Huang X, Zhou D. 2019. Environ Microbiol 21(3):1054-1067. doi:10.1111/1462-2920.14524"
+QsvR,VPA0606,VPA1332,+,"Zhang Y, Hu L, Qiu Y, Osei-Adjei G, Tang H, Zhang Y, Zhang R, Sheng X, Xu S, Yang W, Yang H, Yin Z, Yang R, Huang X, Zhou D. 2019. Environ Microbiol 21(3):1054-1067. doi:10.1111/1462-2920.14524"
+QsvR,VPA0606,VPA1333,+,"Zhang Y, Hu L, Qiu Y, Osei-Adjei G, Tang H, Zhang Y, Zhang R, Sheng X, Xu S, Yang W, Yang H, Yin Z, Yang R, Huang X, Zhou D. 2019. Environ Microbiol 21(3):1054-1067. doi:10.1111/1462-2920.14524"
+QsvR,VPA0606,VPA1358,+,"Zhang Y, Hu L, Qiu Y, Osei-Adjei G, Tang H, Zhang Y, Zhang R, Sheng X, Xu S, Yang W, Yang H, Yin Z, Yang R, Huang X, Zhou D. 2019. Environ Microbiol 21(3):1054-1067. doi:10.1111/1462-2920.14524"
+QsvR,VPA0606,VPA1359,+,"Zhang Y, Hu L, Qiu Y, Osei-Adjei G, Tang H, Zhang Y, Zhang R, Sheng X, Xu S, Yang W, Yang H, Yin Z, Yang R, Huang X, Zhou D. 2019. Environ Microbiol 21(3):1054-1067. doi:10.1111/1462-2920.14524"
+QsvR,VPA0606,VPA1360,+,"Zhang Y, Hu L, Qiu Y, Osei-Adjei G, Tang H, Zhang Y, Zhang R, Sheng X, Xu S, Yang W, Yang H, Yin Z, Yang R, Huang X, Zhou D. 2019. Environ Microbiol 21(3):1054-1067. doi:10.1111/1462-2920.14524"
+QsvR,VPA0606,VPA1361,+,"Zhang Y, Hu L, Qiu Y, Osei-Adjei G, Tang H, Zhang Y, Zhang R, Sheng X, Xu S, Yang W, Yang H, Yin Z, Yang R, Huang X, Zhou D. 2019. Environ Microbiol 21(3):1054-1067. doi:10.1111/1462-2920.14524"
+QsvR,VPA0606,VPA1362,+,"Zhang Y, Hu L, Qiu Y, Osei-Adjei G, Tang H, Zhang Y, Zhang R, Sheng X, Xu S, Yang W, Yang H, Yin Z, Yang R, Huang X, Zhou D. 2019. Environ Microbiol 21(3):1054-1067. doi:10.1111/1462-2920.14524"
+RbsR,VPA1082,VPA1082,-,RegPrecise
+RbsR,VPA1082,VPA1083,-,RegPrecise
+RbsR,VPA1082,VPA1084,-,RegPrecise
+RbsR,VPA1082,VPA1085,-,RegPrecise
+RbsR,VPA1082,VPA1086,-,RegPrecise
+RbsR,VPA1082,VPA1087,-,RegPrecise
+RpoN,VP2670,VP0121,+,Gu D 2022 Front Microbiol 13:1025960 doi:10.3389/fmicb.2022.1025960
+RpoN,VP2670,VP0768,+,Gu D 2022 Front Microbiol 13:1025960 doi:10.3389/fmicb.2022.1025960
+RpoN,VP2670,VP0769,+,Gu D 2022 Front Microbiol 13:1025960 doi:10.3389/fmicb.2022.1025960
+RpoN,VP2670,VP0775,+,Gu D 2022 Front Microbiol 13:1025960 doi:10.3389/fmicb.2022.1025960
+RpoN,VP2670,VP0776,+,Gu D 2022 Front Microbiol 13:1025960 doi:10.3389/fmicb.2022.1025960
+RpoN,VP2670,VP0777,+,Gu D 2022 Front Microbiol 13:1025960 doi:10.3389/fmicb.2022.1025960
+RpoN,VP2670,VP0778,+,Gu D 2022 Front Microbiol 13:1025960 doi:10.3389/fmicb.2022.1025960
+RpoN,VP2670,VP0788,+,Gu D 2022 Front Microbiol 13:1025960 doi:10.3389/fmicb.2022.1025960
+RpoN,VP2670,VP1173,+,Gu D 2022 Front Microbiol 13:1025960 doi:10.3389/fmicb.2022.1025960
+RpoN,VP2670,VP1174,+,Gu D 2022 Front Microbiol 13:1025960 doi:10.3389/fmicb.2022.1025960
+RpoN,VP2670,VP1175,+,Gu D 2022 Front Microbiol 13:1025960 doi:10.3389/fmicb.2022.1025960
+RpoN,VP2670,VP1393,+,Gu D 2022 Front Microbiol 13:1025960 doi:10.3389/fmicb.2022.1025960
+RpoN,VP2670,VP1499,+,Gu D 2022 Front Microbiol 13:1025960 doi:10.3389/fmicb.2022.1025960
+RpoN,VP2670,VP1501,+,Gu D 2022 Front Microbiol 13:1025960 doi:10.3389/fmicb.2022.1025960
+RpoN,VP2670,VP1508,+,Gu D 2022 Front Microbiol 13:1025960 doi:10.3389/fmicb.2022.1025960
+RpoN,VP2670,VP1509,+,Gu D 2022 Front Microbiol 13:1025960 doi:10.3389/fmicb.2022.1025960
+RpoN,VP2670,VP2162,+,Gu D 2022 Front Microbiol 13:1025960 doi:10.3389/fmicb.2022.1025960
+RpoN,VP2670,VP2244,+,Gu D 2022 Front Microbiol 13:1025960 doi:10.3389/fmicb.2022.1025960
+RpoN,VP2670,VP2245,+,Gu D 2022 Front Microbiol 13:1025960 doi:10.3389/fmicb.2022.1025960
+RpoN,VP2670,VP2246,+,Gu D 2022 Front Microbiol 13:1025960 doi:10.3389/fmicb.2022.1025960
+RpoN,VP2670,VP2247,+,Gu D 2022 Front Microbiol 13:1025960 doi:10.3389/fmicb.2022.1025960
+RpoN,VP2670,VP2248,+,Gu D 2022 Front Microbiol 13:1025960 doi:10.3389/fmicb.2022.1025960
+RpoN,VP2670,VP2249,+,Gu D 2022 Front Microbiol 13:1025960 doi:10.3389/fmicb.2022.1025960
+RpoN,VP2670,VP2250,+,Gu D 2022 Front Microbiol 13:1025960 doi:10.3389/fmicb.2022.1025960
+RpoN,VP2670,VPA0188,+,Gu D 2022 Front Microbiol 13:1025960 doi:10.3389/fmicb.2022.1025960
+RpoN,VP2670,VPA0264,+,Gu D 2022 Front Microbiol 13:1025960 doi:10.3389/fmicb.2022.1025960
+RpoN,VP2670,VPA0265,+,Gu D 2022 Front Microbiol 13:1025960 doi:10.3389/fmicb.2022.1025960
+RpoN,VP2670,VPA0266,+,Gu D 2022 Front Microbiol 13:1025960 doi:10.3389/fmicb.2022.1025960
+RpoN,VP2670,VPA0267,+,Gu D 2022 Front Microbiol 13:1025960 doi:10.3389/fmicb.2022.1025960
+RpoN,VP2670,VPA0268,+,Gu D 2022 Front Microbiol 13:1025960 doi:10.3389/fmicb.2022.1025960
+RpoN,VP2670,VPA0269,+,Gu D 2022 Front Microbiol 13:1025960 doi:10.3389/fmicb.2022.1025960
+RpoN,VP2670,VPA0270,+,Gu D 2022 Front Microbiol 13:1025960 doi:10.3389/fmicb.2022.1025960
+RpoN,VP2670,VPA0271,+,Gu D 2022 Front Microbiol 13:1025960 doi:10.3389/fmicb.2022.1025960
+RpoN,VP2670,VPA0272,+,Gu D 2022 Front Microbiol 13:1025960 doi:10.3389/fmicb.2022.1025960
+RpoN,VP2670,VPA0273,+,Gu D 2022 Front Microbiol 13:1025960 doi:10.3389/fmicb.2022.1025960
+RpoN,VP2670,VPA0274,+,Gu D 2022 Front Microbiol 13:1025960 doi:10.3389/fmicb.2022.1025960
+RpoN,VP2670,VPA0275,+,Gu D 2022 Front Microbiol 13:1025960 doi:10.3389/fmicb.2022.1025960
+RpoN,VP2670,VPA1027,+,Gu D 2022 Front Microbiol 13:1025960 doi:10.3389/fmicb.2022.1025960
+RpoN,VP2670,VPA1044,+,Gu D 2022 Front Microbiol 13:1025960 doi:10.3389/fmicb.2022.1025960
+RpoN,VP2670,VPA1548,+,Gu D 2022 Front Microbiol 13:1025960 doi:10.3389/fmicb.2022.1025960
+SoxR,VPA0335,VPA0333,+-,RegPrecise
+SoxR,VPA0335,VPA0335,+-,RegPrecise
+SoxR,VPA0335,VPA0391,+-,RegPrecise
+SoxR,VPA0335,VPA1685,+-,RegPrecise
+SoxR,VPA0335,VPA1738,+-,RegPrecise
+ToxR,VP0820,VP1400,-,"Zhang Y, Gao H, Osei-Adjei G, Zhang Y, Yang W, Yang H, Yin Z, Huang X, Zhou D. 2017. Front Microbiol 8:2005. doi:10.3389/fmicb.2017.02005"
+ToxR,VP0820,VP1401,-,"Zhang Y, Gao H, Osei-Adjei G, Zhang Y, Yang W, Yang H, Yin Z, Huang X, Zhou D. 2017. Front Microbiol 8:2005. doi:10.3389/fmicb.2017.02005"
+ToxR,VP0820,VP1402,-,"Zhang Y, Gao H, Osei-Adjei G, Zhang Y, Yang W, Yang H, Yin Z, Huang X, Zhou D. 2017. Front Microbiol 8:2005. doi:10.3389/fmicb.2017.02005"
+ToxR,VP0820,VP1403,-,"Zhang Y, Gao H, Osei-Adjei G, Zhang Y, Yang W, Yang H, Yin Z, Huang X, Zhou D. 2017. Front Microbiol 8:2005. doi:10.3389/fmicb.2017.02005"
+ToxR,VP0820,VP1404,-,"Zhang Y, Gao H, Osei-Adjei G, Zhang Y, Yang W, Yang H, Yin Z, Huang X, Zhou D. 2017. Front Microbiol 8:2005. doi:10.3389/fmicb.2017.02005"
+ToxR,VP0820,VP1405,-,"Zhang Y, Gao H, Osei-Adjei G, Zhang Y, Yang W, Yang H, Yin Z, Huang X, Zhou D. 2017. Front Microbiol 8:2005. doi:10.3389/fmicb.2017.02005"
+ToxR,VP0820,VP1406,-,"Zhang Y, Gao H, Osei-Adjei G, Zhang Y, Yang W, Yang H, Yin Z, Huang X, Zhou D. 2017. Front Microbiol 8:2005. doi:10.3389/fmicb.2017.02005"
+ToxR,VP0820,VP1407,-,"Zhang Y, Gao H, Osei-Adjei G, Zhang Y, Yang W, Yang H, Yin Z, Huang X, Zhou D. 2017. Front Microbiol 8:2005. doi:10.3389/fmicb.2017.02005"
+ToxR,VP0820,VP1408,-,"Zhang Y, Gao H, Osei-Adjei G, Zhang Y, Yang W, Yang H, Yin Z, Huang X, Zhou D. 2017. Front Microbiol 8:2005. doi:10.3389/fmicb.2017.02005"
+ToxR,VP0820,VP1409,-,"Zhang Y, Gao H, Osei-Adjei G, Zhang Y, Yang W, Yang H, Yin Z, Huang X, Zhou D. 2017. Front Microbiol 8:2005. doi:10.3389/fmicb.2017.02005"
+ToxR,VP0820,VP1656,-,"Zhang Y, Hu L, Osei-Adjei G, Zhang Y, Yang W, Yin Z, Lu R, Sheng X, Yang R, Huang X, Zhou D. 2018. Front Cell Infect Microbiol 8:291. doi:10.3389/fcimb.2018.00291"
+ToxR,VP0820,VP1657,-,"Zhang Y, Hu L, Osei-Adjei G, Zhang Y, Yang W, Yin Z, Lu R, Sheng X, Yang R, Huang X, Zhou D. 2018. Front Cell Infect Microbiol 8:291. doi:10.3389/fcimb.2018.00291"
+ToxR,VP0820,VP1658,-,"Zhang Y, Hu L, Osei-Adjei G, Zhang Y, Yang W, Yin Z, Lu R, Sheng X, Yang R, Huang X, Zhou D. 2018. Front Cell Infect Microbiol 8:291. doi:10.3389/fcimb.2018.00291"
+ToxR,VP0820,VP1659,-,"Zhang Y, Hu L, Osei-Adjei G, Zhang Y, Yang W, Yin Z, Lu R, Sheng X, Yang R, Huang X, Zhou D. 2018. Front Cell Infect Microbiol 8:291. doi:10.3389/fcimb.2018.00291"
+ToxR,VP0820,VP1660,-,"Zhang Y, Hu L, Osei-Adjei G, Zhang Y, Yang W, Yin Z, Lu R, Sheng X, Yang R, Huang X, Zhou D. 2018. Front Cell Infect Microbiol 8:291. doi:10.3389/fcimb.2018.00291"
+ToxR,VP0820,VP1661,-,"Zhang Y, Hu L, Osei-Adjei G, Zhang Y, Yang W, Yin Z, Lu R, Sheng X, Yang R, Huang X, Zhou D. 2018. Front Cell Infect Microbiol 8:291. doi:10.3389/fcimb.2018.00291"
+ToxR,VP0820,VP1662,-,"Zhang Y, Hu L, Osei-Adjei G, Zhang Y, Yang W, Yin Z, Lu R, Sheng X, Yang R, Huang X, Zhou D. 2018. Front Cell Infect Microbiol 8:291. doi:10.3389/fcimb.2018.00291"
+ToxR,VP0820,VP1663,-,"Zhang Y, Hu L, Osei-Adjei G, Zhang Y, Yang W, Yin Z, Lu R, Sheng X, Yang R, Huang X, Zhou D. 2018. Front Cell Infect Microbiol 8:291. doi:10.3389/fcimb.2018.00291"
+ToxR,VP0820,VP1664,-,"Zhang Y, Hu L, Osei-Adjei G, Zhang Y, Yang W, Yin Z, Lu R, Sheng X, Yang R, Huang X, Zhou D. 2018. Front Cell Infect Microbiol 8:291. doi:10.3389/fcimb.2018.00291"
+ToxR,VP0820,VP1665,-,"Zhang Y, Hu L, Osei-Adjei G, Zhang Y, Yang W, Yin Z, Lu R, Sheng X, Yang R, Huang X, Zhou D. 2018. Front Cell Infect Microbiol 8:291. doi:10.3389/fcimb.2018.00291"
+ToxR,VP0820,VP1666,-,"Zhang Y, Hu L, Osei-Adjei G, Zhang Y, Yang W, Yin Z, Lu R, Sheng X, Yang R, Huang X, Zhou D. 2018. Front Cell Infect Microbiol 8:291. doi:10.3389/fcimb.2018.00291"
+ToxR,VP0820,VP1667,-,"Zhang Y, Hu L, Osei-Adjei G, Zhang Y, Yang W, Yin Z, Lu R, Sheng X, Yang R, Huang X, Zhou D. 2018. Front Cell Infect Microbiol 8:291. doi:10.3389/fcimb.2018.00291"
+ToxR,VP0820,VP1686,-,"Zhang Y, Hu L, Osei-Adjei G, Zhang Y, Yang W, Yin Z, Lu R, Sheng X, Yang R, Huang X, Zhou D. 2018. Front Cell Infect Microbiol 8:291. doi:10.3389/fcimb.2018.00291"
+ToxR,VP0820,VP1687,-,"Zhang Y, Hu L, Osei-Adjei G, Zhang Y, Yang W, Yin Z, Lu R, Sheng X, Yang R, Huang X, Zhou D. 2018. Front Cell Infect Microbiol 8:291. doi:10.3389/fcimb.2018.00291"
+ToxR,VP0820,VPA1314,+,"Zhang Y, Hu L, Osei-Adjei G, Zhang Y, Yang W, Yin Z, Lu R, Sheng X, Yang R, Huang X, Zhou D. 2018. Front Cell Infect Microbiol 8:291. doi:10.3389/fcimb.2018.00291"
+ToxR,VP0820,VPA1332,+,"Zhang Y, Hu L, Osei-Adjei G, Zhang Y, Yang W, Yin Z, Lu R, Sheng X, Yang R, Huang X, Zhou D. 2018. Front Cell Infect Microbiol 8:291. doi:10.3389/fcimb.2018.00291"
+ToxR,VP0820,VPA1333,+,"Zhang Y, Hu L, Osei-Adjei G, Zhang Y, Yang W, Yin Z, Lu R, Sheng X, Yang R, Huang X, Zhou D. 2018. Front Cell Infect Microbiol 8:291. doi:10.3389/fcimb.2018.00291"
+ToxR,VP0820,VPA1348,+,"Pratama A, Ishii E, Kodama T, Iida T, Matsuda S. 2023. J Bacteriol 205(1):e00266-22. doi:10.1128/jb.00266-22"
+TreR,VP0709,VP0710,-,RegPrecise
+TreR,VP0709,VP0711,-,RegPrecise
+TrpR,VP0553,VP1956,-,RegPrecise
+TrpR,VP0553,VP1957,-,RegPrecise
+TrpR,VP0553,VP1958,-,RegPrecise
+TrpR,VP0553,VP1959,-,RegPrecise
+TrpR,VP0553,VP1960,-,RegPrecise
+TrpR,VP0553,VP1961,-,RegPrecise
+TrpR,VP0553,VP2337,-,RegPrecise
+TrpR,VP0553,VPA0585,-,RegPrecise
+TtrR,VP2009,VP2009,,RegPrecise
+TtrR,VP2009,VP2010,,RegPrecise
+TtrR,VP2009,VP2011,,RegPrecise
+TyrR,VP1869,VP0546,+-,RegPrecise
+TyrR,VP1869,VP0547,+-,RegPrecise
+TyrR,VP1869,VP1184,+-,RegPrecise
+TyrR,VP1869,VP1349,+-,RegPrecise
+TyrR,VP1869,VP1350,+-,RegPrecise
+TyrR,VP1869,VP1351,+-,RegPrecise
+TyrR,VP1869,VP1352,+-,RegPrecise
+TyrR,VP1869,VP1426,+-,RegPrecise
+TyrR,VP1869,VPA0575,+-,RegPrecise
+TyrR,VP1869,VPA0576,+-,RegPrecise
+TyrR,VP1869,VPA0577,+-,RegPrecise
+TyrR,VP1869,VPA1185,+-,RegPrecise
+UxuR,VPA1701,VPA1700,-,RegPrecise
+UxuR,VPA1701,VPA1701,-,RegPrecise
+UxuR,VPA1701,VPA1702,-,RegPrecise
+UxuR,VPA1701,VPA1703,-,RegPrecise
+UxuR,VPA1701,VPA1704,-,RegPrecise
+UxuR,VPA1701,VPA1705,-,RegPrecise
+UxuR,VPA1701,VPA1706,-,RegPrecise
+UxuR,VPA1701,VPA1707,-,RegPrecise
+UxuR,VPA1701,VPA1708,-,RegPrecise
+UxuR,VPA1701,VPA1709,-,RegPrecise
+VP2396,VP2396,VP2394,-,RegPrecise
+VP2396,VP2396,VP2395,-,RegPrecise
+VP2396,VP2396,VP2396,-,RegPrecise
+VPA0034,VPA0034,VPA0032,,RegPrecise
+VPA0034,VPA0034,VPA0033,,RegPrecise
+VPA0034,VPA0034,VPA0034,,RegPrecise
+VPA0115,VPA0115,VPA0116,+,RegPrecise
+VPA0115,VPA0115,VPA0117,+,RegPrecise
+VPA0115,VPA0115,VPA0229,+,RegPrecise
+VPA0115,VPA0115,VPA0230,+,RegPrecise
+VPA0115,VPA0115,VPA0231,+,RegPrecise
+VPA0115,VPA0115,VPA0232,+,RegPrecise
+VPA0118,VPA0118,VPA0119,,RegPrecise
+VPA1365,VPA1365,VPA1332,+,"Yin W, Wan M, Zhang Y, Meng H, Pan Z, Jiao X, Gu D. 2025. Appl Environ Microbiol 91(4):e02201-24. doi:10.1128/aem.02201-24"
+VPA1365,VPA1365,VPA1333,+,"Yin W, Wan M, Zhang Y, Meng H, Pan Z, Jiao X, Gu D. 2025. Appl Environ Microbiol 91(4):e02201-24. doi:10.1128/aem.02201-24"
+VltR,VPA0251,VP1699,+,"Zhang C, Wang Y, Wang C, Lu J, Yin H, Shi Y, Zhao Z. 2025. mBio 16(12):e02944-25. doi:10.1128/mbio.02944-25"
+VltR,VPA0251,VP1700,+,"Zhang C, Wang Y, Wang C, Lu J, Yin H, Shi Y, Zhao Z. 2025. mBio 16(12):e02944-25. doi:10.1128/mbio.02944-25"
+VtrA,VPA1332,VPA1348,+,"Kodama T, Gotoh K, Hiyoshi H, Morita M, Izutsu K, Akeda Y, Park KS, Cantarelli VV, Dryselius R, Iida T, Honda T. 2010. PLoS ONE 5(1):e8678. doi:10.1371/journal.pone.0008678 | Okada R, Matsuda S, Iida T. 2017. PLoS ONE 12(11):e0187846. doi:10.1371/journal.pone.0187846 | Pratama A, Ishii E, Kodama T, Iida T, Matsuda S. 2023. J Bacteriol 205(1):e00266-22. doi:10.1128/jb.00266-22"
+YdcR,"VPA1136,VP1896",VP1894,,RegPrecise
+YdcR,"VPA1136,VP1896",VP3052,,RegPrecise
+YdcR,"VPA1136,VP1896",VPA1137,,RegPrecise
+YdcR,"VPA1136,VP1896",VPA1138,,RegPrecise
+ZntR,VP2894,VP0959,+,RegPrecise
+Zur,VP2729,VP0299,-,RegPrecise
+Zur,VP2729,VP0300,-,RegPrecise
+Zur,VP2729,VP0301,-,RegPrecise
+Zur,VP2729,VP0302,-,RegPrecise
+Zur,VP2729,VP0303,-,RegPrecise
+Zur,VP2729,VP0851,-,RegPrecise
+Zur,VP2729,VP0852,-,RegPrecise
+Zur,VP2729,VP0853,-,RegPrecise
+Zur,VP2729,VP1921,-,RegPrecise
+Zur,VP2729,VP2330,-,RegPrecise
+Zur,VP2729,VP2331,-,RegPrecise
+Zur,VP2729,VPA1306,-,RegPrecise
+Zur,VP2729,VPA1307,-,RegPrecise
+Zur,VP2729,VPA1308,-,RegPrecise
