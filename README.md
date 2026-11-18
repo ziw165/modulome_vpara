@@ -57,11 +57,15 @@ independent of each other. Stages 9 and 10 depend on everything above them.
 ## Software
 
 The decomposition uses PyModulon and the OptICA implementation of iModulonMiner. Motif work uses
-the MEME Suite (MEME, Tomtom, FIMO) and genome presence uses BLAST+ TBLASTN. Versions are stated in
-the notebook that calls each tool, and the paper's Materials and Methods gives every parameter.
+the MEME Suite (MEME, Tomtom, FIMO) and genome presence uses BLAST+ TBLASTN. Each tool's version is
+stated in the notebook that uses its output, and the paper's Materials and Methods gives every
+parameter.
 
-PyModulon is required by stages 2, 3 and 5 and is not a pure-Python dependency chain; the other
-stages need only pandas, numpy, scipy and matplotlib.
+The MEME Suite and BLAST+ do not have to be installed. Their output is in `data/`, one file per
+component under `data/motifs/` and one table per query for genome presence, and stages 6, 7 and 8
+read and check those without invoking the tools again. PyModulon is imported by stages 3 and 5
+and is not a pure-Python dependency chain; every other stage needs only pandas, numpy, scipy and
+matplotlib.
 
 ## Citing
 
