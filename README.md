@@ -14,7 +14,7 @@ The decomposition is browsable at iModulonDB. [TODO: deposit and accession]
 ```
 data/           every input and output table the notebooks read or check against
 notebooks/      one notebook per pipeline stage, then one per figure
-figures/        the five figures of the paper, as notebook 9 writes them
+figures/        the five figures of the paper and its two supplementary figures
 supplementary/  the four supplementary tables, as notebook 10 writes them
 ```
 
@@ -33,7 +33,7 @@ decomposition, and the curated tables, so every notebook runs against files in t
 | 6 | `6_motif_discovery.ipynb` | de novo motifs and their match to published matrices |
 | 7 | `7_promoter_scan.ipynb` | the σ⁵⁴ and σ²⁸ promoter scores and their leave-one-out check |
 | 8 | `8_genome_presence.ipynb` | presence of each system across complete RefSeq genomes |
-| 9 | `9_figures.ipynb` | the five figures of the paper |
+| 9 | `9_figures.ipynb` | the five figures of the paper and the two supplementary figures |
 | 10 | `10_supplementary_tables.ipynb` | the supplementary tables |
 
 Stages 1 to 5 run in order. Stages 6, 7 and 8 each depend only on stages 1 to 4 and are
