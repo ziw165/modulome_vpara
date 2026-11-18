@@ -12,7 +12,7 @@ The decomposition is browsable at iModulonDB. [TODO: deposit and accession]
 ## Layout
 
 ```
-data/           every input and output table the notebooks read or check against
+data/           every input and output table of the pipeline, with the curation evidence
 notebooks/      one notebook per pipeline stage, then one per figure
 figures/        the five figures of the paper and its two supplementary figures
 supplementary/  the four supplementary tables and the matrix workbook, as notebook 10 writes them
