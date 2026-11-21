@@ -64,7 +64,7 @@ iModulon,name,comparator,decomposition,orthologue_pairs,best_match,best_match_na
 62,ScrO,E. coli,e_coli-precise1k,1861,42,Biotin,8,0.2003,0,0.25,False
 63,SG_4,E. coli,e_coli-precise1k,1861,169,NrdR,7,0.1117,0,0.25,False
 64,Acetate,E. coli,e_coli-precise1k,1861,198,Acetate,7,0.1687,1,0.25,False
-65,Peroxide Stress,E. coli,e_coli-precise1k,1861,3,OxyR,38,0.3307,3,0.25,False
+65,Peroxide Stress,E. coli,e_coli-precise1k,1861,3,OxyR,38,0.3307,3,0.25,True
 66,UC-4,E. coli,e_coli-precise1k,1861,16,Ferric Citrate,7,0.3304,1,0.25,False
 67,UC-5,E. coli,e_coli-precise1k,1861,45,Resistance,58,0.2276,11,0.25,False
 68,UC-6,E. coli,e_coli-precise1k,1861,38,EvgA,15,0.2171,2,0.25,False
@@ -119,8 +119,8 @@ iModulon,name,comparator,decomposition,orthologue_pairs,best_match,best_match_na
 46,LiuR,V. natriegens,v_natriegens-precise148,3273,5,LiuR,47,0.5525,21,0.25,True
 47,Mannitol,V. natriegens,v_natriegens-precise148,3273,16,Cellobiose,14,0.2322,10,0.25,False
 48,Lateral Flagella,V. natriegens,v_natriegens-precise148,3273,55,Flagellar-2,20,0.091,0,0.25,False
-49,Tct,V. natriegens,v_natriegens-precise148,3273,7,TTT,3,0.4272,3,0.25,False
-50,DctPQM,V. natriegens,v_natriegens-precise148,3273,38,TRAP,3,0.367,3,0.25,False
+49,Tct,V. natriegens,v_natriegens-precise148,3273,7,TTT,3,0.4272,3,0.25,True
+50,DctPQM,V. natriegens,v_natriegens-precise148,3273,38,TRAP,3,0.367,3,0.25,True
 51,ArgR,V. natriegens,v_natriegens-precise148,3273,13,ArgR,16,0.5819,13,0.25,True
 52,T6SS2,V. natriegens,v_natriegens-precise148,3273,37,HapR,34,0.1755,1,0.25,False
 53,T3SS1,V. natriegens,v_natriegens-precise148,3273,44,CSP,5,0.0824,0,0.25,False
