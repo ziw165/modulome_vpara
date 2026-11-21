@@ -14,12 +14,14 @@ The decomposition is browsable at iModulonDB. [TODO: deposit and accession]
 ```
 data/           every input and output table of the pipeline, with the curation evidence
 notebooks/      one notebook per pipeline stage, then one per figure
-figures/        the five figures of the paper and its two supplementary figures
-supplementary/  the four supplementary tables and the matrix workbook, as notebook 10 writes them
+figures/        the six figures of the paper and its two supplementary figures
+supplementary/  the four supplementary tables and the three data sets, as notebook 10 writes them
 ```
 
 Nothing here needs to be downloaded. `data/` holds the expression matrix at each stage, the
 decomposition, and the curated tables, so every notebook runs against files in this repository.
+Where a step used another laboratory's deposit or a tool whose terms keep it out of this
+repository, `data/` carries the result of that step and `NOTICE` names the source.
 
 ## The pipeline, in order
 
@@ -33,7 +35,7 @@ decomposition, and the curated tables, so every notebook runs against files in t
 | 6 | `6_motif_discovery.ipynb` | de novo motifs and their match to published matrices |
 | 7 | `7_promoter_scan.ipynb` | the σ⁵⁴ and σ²⁸ promoter scores and their leave-one-out check |
 | 8 | `8_genome_presence.ipynb` | presence of each system across complete RefSeq genomes |
-| 9 | `9_figures.ipynb` | the five figures of the paper and the two supplementary figures |
+| 9 | `9_figures.ipynb` | the six figures of the paper and the two supplementary figures |
 | 10 | `10_supplementary_tables.ipynb` | the supplementary tables |
 
 Stages 1 to 5 run in order. Stages 6, 7 and 8 each depend only on stages 1 to 4 and are
@@ -53,6 +55,7 @@ independent of each other. Stages 9 and 10 depend on everything above them.
 | variance reconstructed | 61.6% |
 | gene membership | D'Agostino *K*² cut-off 700, with six components at a cut-off of their own |
 | curated TRN | 955 interactions over 62 regulators |
+| conserved in another organism's decomposition | 40 of the 71 |
 
 ## Software
 

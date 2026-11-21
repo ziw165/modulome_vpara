@@ -1,0 +1,9 @@
+locus_tag,gene,start,end,strand,weight_over_threshold,member,membership,orthologue_here
+b1296,puuP,1357802,1359187,-,1.7461,True,in E. coli only,
+b4742,ymjE,1359177,1359341,-,2.1728,True,in E. coli only,
+b1297,puuA,1359490,1360908,-,2.227,True,in both,VP1781
+b1298,puuD,1361120,1361884,+,2.0696,True,in both,VP1779
+b1299,puuR,1361911,1362468,+,1.5291,True,in both,VP1778
+b1300,puuC,1362743,1364230,+,2.4148,True,in both,"VP1776, VP1777"
+b1301,puuB,1364232,1365512,+,2.3727,True,in both,VP1775
+b1302,puuE,1365550,1366815,+,2.1974,True,in both,VP1771

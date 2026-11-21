@@ -1,0 +1,5 @@
+ecoli_component,ecoli_name,ecoli_genes,ecoli_genes_with_orthologue,best_here,best_here_name,abs_r,conserved,next_best_ecoli,next_best_ecoli_name,next_best_abs_r
+1,Translation,53,53,39,Ribosome,0.7579,True,79,Isc System,0.1136
+145,ppGpp,70,58,45,RNA Modification,0.4367,True,10,Nucleotide Stress,0.1568
+51,RpoS,122,28,4,LCD,0.2906,True,94,NtrC-1,0.112
+181,GadX,9,1,67,UC-5,0.0847,False,,,
