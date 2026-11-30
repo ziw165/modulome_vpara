@@ -78,12 +78,13 @@ TXSScan 1.1.4
     secretion systems in bacterial genomes. Sci Rep 6:23080.
     https://doi.org/10.1038/srep23080
 
-Two decompositions of other organisms
+Three decompositions of other organisms
     The cross-species comparison compares this decomposition with PRECISE-1K for Escherichia coli
     and natPRECISE148 for Vibrio natriegens, both computed by other laboratories and served by
-    iModulonDB. Neither deposit's gene-weight matrix, threshold table or component annotation is
+    iModulonDB, and with the decomposition of Vibrio vulnificus that Lee et al. 2023 publish with
+    their paper. No deposit's gene-weight matrix, threshold table or component annotation is
     redistributed here. What is deposited is the comparison:
-    data/crossspecies_matches.csv gives, for each of the 71 iModulons and each of the two
+    data/crossspecies_matches.csv gives, for each of the 71 iModulons and each of the three
     decompositions, the identifier and name of the best-matching component there, the absolute
     correlation between the two gene-weight vectors over the orthologue pairs, how many members
     carry an orthologue, the cut-off applied and whether the pair passes it;
@@ -91,21 +92,28 @@ Two decompositions of other organisms
     growth-stress trade-off; data/crossspecies_putrescine_locus_ecoli.csv gives the E. coli
     putrescine locus gene by gene, as one panel draws it. A component identifier and the name its
     authors gave it are facts about a published decomposition and not the decomposition. A reader
-    fetches either deposit from iModulonDB by the name the tables give.
+    fetches the first two from iModulonDB by the name the tables give, and the third from the
+    supplementary material of the paper below. For Vibrio vulnificus the name in the tables is the
+    function its authors publish, because their components are identified by number.
     Lamoureux CR, Decker KT, Sastry AV, Rychel K, Gao Y, McConn JL, Zielinski DC, Palsson BO. 2023.
     A multi-scale expression and regulation knowledge base for Escherichia coli. Nucleic Acids Res
     51:10176-10193.
     Shin J, Zielinski DC, Palsson BO. 2024. Deciphering nutritional stress responses via
     knowledge-enriched transcriptomics for microbial engineering. Metab Eng 84:34-47.
     Catoiu EA, Krishnan J, Li G, et al. 2025. iModulonDB 2.0. Nucleic Acids Res 53:D99-D106.
+    Lee H, Im H, Hwang SH, Ko D, Choi SH. 2023. Two novel genes identified by large-scale
+    transcriptomic analysis are essential for biofilm and rugose colony development of Vibrio
+    vulnificus. PLoS Pathog 19:e1011064.
 
-Reference proteomes of the two comparator organisms
+Reference proteomes of the three comparator organisms
     Orthologues are reciprocal best hits between the RIMD 2210633 proteome and each comparator's,
-    the latter carrying those decompositions' own gene identifiers, E. coli b numbers and
-    V. natriegens PN96 locus tags. The proteome sequences are not redistributed.
-    data/crossspecies_orthologues_ecoli.csv and data/crossspecies_orthologues_vnatriegens.csv hold
-    the pairs: the two identifiers, percent identity, alignment length, E value, bit score and
-    query coverage. NCBI places no restrictions on the use or distribution of its sequence records.
+    the latter carrying those decompositions' own gene identifiers, E. coli b numbers,
+    V. natriegens PN96 locus tags and V. vulnificus VVMO6 locus tags. The proteome sequences are
+    not redistributed. data/crossspecies_orthologues_ecoli.csv,
+    data/crossspecies_orthologues_vnatriegens.csv and
+    data/crossspecies_orthologues_vvulnificus.csv hold the pairs: the two identifiers, percent
+    identity, alignment length, E value, bit score and query coverage. NCBI places no restrictions
+    on the use or distribution of its sequence records.
 
 Position weight matrices
     The four matches the paper reports are to CollecTF EXPREG_000008b0 (Fur, V. cholerae) and

@@ -141,3 +141,74 @@ iModulon,name,comparator,decomposition,orthologue_pairs,best_match,best_match_na
 68,UC-6,V. natriegens,v_natriegens-precise148,3273,28,Fur-2,15,0.1277,3,0.25,False
 69,SG_5,V. natriegens,v_natriegens-precise148,3273,7,TTT,3,0.0642,0,0.25,False
 70,TonB3,V. natriegens,v_natriegens-precise148,3273,32,TonB,7,0.3149,7,0.25,True
+0,EnvZ,V. vulnificus,v_vulnificus-lee2023,3194,iModulon-14,Peptide transport,15,0.0901,10,0.25,False
+1,Quinone Reductase,V. vulnificus,v_vulnificus-lee2023,3194,iModulon-24,Oxidative stress response,12,0.1402,5,0.25,False
+2,PhrR,V. vulnificus,v_vulnificus-lee2023,3194,iModulon-40,Related to biofilm formation,17,0.489,15,0.25,True
+3,FadR,V. vulnificus,v_vulnificus-lee2023,3194,iModulon-03,Fatty acid metabolism,23,0.494,10,0.25,True
+4,LCD,V. vulnificus,v_vulnificus-lee2023,3194,iModulon-27,Various signal transductions,66,0.4039,81,0.25,True
+5,Catabolic State,V. vulnificus,v_vulnificus-lee2023,3194,iModulon-55,Various metabolisms,50,0.4634,24,0.25,True
+6,Zur,V. vulnificus,v_vulnificus-lee2023,3194,iModulon-38,Nitrogen assimilation,18,0.1497,13,0.25,False
+7,CueR,V. vulnificus,v_vulnificus-lee2023,3194,iModulon-30,Copper resistance,18,0.4675,13,0.25,True
+8,EPS,V. vulnificus,v_vulnificus-lee2023,3194,iModulon-57,Biofilm formation,14,0.4776,14,0.25,True
+9,Peptide Catabolism,V. vulnificus,v_vulnificus-lee2023,3194,iModulon-27,Various signal transductions,66,0.0827,0,0.25,False
+10,Calcium Response,V. vulnificus,v_vulnificus-lee2023,3194,iModulon-11,Membrane constitution and modification,24,0.3101,6,0.25,True
+11,ΔaphA,V. vulnificus,v_vulnificus-lee2023,3194,iModulon-61,"Tryptophan, leucine, and glutamate biosynthesis",13,0.0982,8,0.25,False
+12,SG_1,V. vulnificus,v_vulnificus-lee2023,3194,iModulon-57,Biofilm formation,14,0.0514,0,0.25,False
+13,Fru-family PTS,V. vulnificus,v_vulnificus-lee2023,3194,iModulon-23,PTS transport,8,0.4044,5,0.25,True
+14,Osmolyte,V. vulnificus,v_vulnificus-lee2023,3194,iModulon-44,Glycine betaine biosynthesis,9,0.2637,6,0.25,True
+15,RbsR,V. vulnificus,v_vulnificus-lee2023,3194,iModulon-28,Glycerol utilization,12,0.1604,8,0.25,False
+16,Anaerobic,V. vulnificus,v_vulnificus-lee2023,3194,iModulon-63,Various stress responses,47,0.5981,53,0.25,True
+17,FDH,V. vulnificus,v_vulnificus-lee2023,3194,iModulon-09,Formate oxidation,12,0.5928,11,0.25,True
+18,UC-1,V. vulnificus,v_vulnificus-lee2023,3194,iModulon-42,Oxidative stress response,33,0.0648,4,0.25,False
+19,Heat Shock,V. vulnificus,v_vulnificus-lee2023,3194,iModulon-19,Molecular chaperone,44,0.6695,34,0.25,True
+20,Nitrogen,V. vulnificus,v_vulnificus-lee2023,3194,iModulon-38,Nitrogen assimilation,18,0.4064,11,0.25,True
+21,AA & FA Catabolism,V. vulnificus,v_vulnificus-lee2023,3194,iModulon-53,Amino acid metabolism,28,0.4753,40,0.25,True
+22,UC-2,V. vulnificus,v_vulnificus-lee2023,3194,iModulon-62,Unknown,11,0.2582,11,0.25,True
+23,SpeF-PotE,V. vulnificus,v_vulnificus-lee2023,3194,iModulon-14,Peptide transport,15,0.1345,3,0.25,False
+24,PurR,V. vulnificus,v_vulnificus-lee2023,3194,iModulon-56,Purine biosynthesis,16,0.4153,26,0.25,True
+25,Maltose,V. vulnificus,v_vulnificus-lee2023,3194,iModulon-46,Maltose utilization,13,0.3165,8,0.25,True
+26,VpaI-7,V. vulnificus,v_vulnificus-lee2023,3194,iModulon-52,Glycerol-3-phosphate uptake,20,0.209,13,0.25,False
+27,Exported Proteins,V. vulnificus,v_vulnificus-lee2023,3194,iModulon-12,Membrane constitution and modification,60,0.4828,22,0.25,True
+28,Fur,V. vulnificus,v_vulnificus-lee2023,3194,iModulon-37,Iron homeostasis,69,0.7942,56,0.25,True
+29,Polar Flagella,V. vulnificus,v_vulnificus-lee2023,3194,iModulon-45,Flagellar assembly,18,0.4901,29,0.25,True
+30,Glycerol,V. vulnificus,v_vulnificus-lee2023,3194,iModulon-28,Glycerol utilization,12,0.4418,5,0.25,True
+31,Phage f237-1,V. vulnificus,v_vulnificus-lee2023,3194,iModulon-32,Accounts for nsrR knockout,8,0.0605,1,0.25,False
+32,ToxR,V. vulnificus,v_vulnificus-lee2023,3194,iModulon-14,Peptide transport,15,0.1029,13,0.25,False
+33,Cyo,V. vulnificus,v_vulnificus-lee2023,3194,iModulon-22,Lactate utilization,5,0.1093,2,0.25,False
+34,Sugar & Nucleotide,V. vulnificus,v_vulnificus-lee2023,3194,iModulon-55,Various metabolisms,50,0.2796,41,0.25,True
+35,OhrR,V. vulnificus,v_vulnificus-lee2023,3194,iModulon-20,Hypochlorous acid stress response,30,0.1118,4,0.25,False
+36,TCA-ETC,V. vulnificus,v_vulnificus-lee2023,3194,iModulon-50,Electron transfer from cytochrome c to oxygen,4,0.3537,24,0.25,True
+37,T6SS1,V. vulnificus,v_vulnificus-lee2023,3194,iModulon-12,Membrane constitution and modification,60,0.0752,0,0.25,False
+38,GntR,V. vulnificus,v_vulnificus-lee2023,3194,iModulon-14,Peptide transport,15,0.0681,5,0.25,False
+39,Ribosome,V. vulnificus,v_vulnificus-lee2023,3194,iModulon-59,Ribosomal proteins,46,0.6414,47,0.25,True
+40,Putrescine,V. vulnificus,v_vulnificus-lee2023,3194,iModulon-07,Arginine biosynthesis,10,0.0723,1,0.25,False
+41,Phage f237-2,V. vulnificus,v_vulnificus-lee2023,3194,iModulon-69,Unknown,19,0.0631,4,0.25,False
+42,Vibrioferrin,V. vulnificus,v_vulnificus-lee2023,3194,iModulon-04,Iron homeostasis,16,0.2054,5,0.25,False
+43,Envelope Stress,V. vulnificus,v_vulnificus-lee2023,3194,iModulon-02,RpoE stress response,22,0.2511,9,0.25,True
+44,Sulfate,V. vulnificus,v_vulnificus-lee2023,3194,iModulon-15,Sulfate assimilation and cysteine biosynthesis,18,0.5968,12,0.25,True
+45,RNA Modification,V. vulnificus,v_vulnificus-lee2023,3194,iModulon-13,Translation machinery,29,0.523,38,0.25,True
+46,LiuR,V. vulnificus,v_vulnificus-lee2023,3194,iModulon-53,Amino acid metabolism,28,0.173,2,0.25,False
+47,Mannitol,V. vulnificus,v_vulnificus-lee2023,3194,iModulon-28,Glycerol utilization,12,0.1502,12,0.25,False
+48,Lateral Flagella,V. vulnificus,v_vulnificus-lee2023,3194,iModulon-45,Flagellar assembly,18,0.0783,1,0.25,False
+49,Tct,V. vulnificus,v_vulnificus-lee2023,3194,iModulon-45,Flagellar assembly,18,0.086,3,0.25,False
+50,DctPQM,V. vulnificus,v_vulnificus-lee2023,3194,iModulon-18,Chemotaxis,22,0.228,3,0.25,False
+51,ArgR,V. vulnificus,v_vulnificus-lee2023,3194,iModulon-07,Arginine biosynthesis,10,0.6353,12,0.25,True
+52,T6SS2,V. vulnificus,v_vulnificus-lee2023,3194,iModulon-34,Accounts for smcR knockout,37,0.1459,19,0.25,False
+53,T3SS1,V. vulnificus,v_vulnificus-lee2023,3194,iModulon-70,Prophage,8,0.0947,0,0.25,False
+54,NarP,V. vulnificus,v_vulnificus-lee2023,3194,iModulon-36,Nitrate and nitrite respiration,12,0.5949,11,0.25,True
+55,FliA,V. vulnificus,v_vulnificus-lee2023,3194,iModulon-60,Flagellin and chemotaxis,15,0.3904,17,0.25,True
+56,T3SS2,V. vulnificus,v_vulnificus-lee2023,3194,iModulon-28,Glycerol utilization,12,0.0802,1,0.25,False
+57,UC-3,V. vulnificus,v_vulnificus-lee2023,3194,iModulon-08,Galactose utilization,7,0.0721,9,0.25,False
+58,K-antigen CPS,V. vulnificus,v_vulnificus-lee2023,3194,iModulon-16,Transfer RNA and ribosomal proteins,63,0.0972,0,0.25,False
+59,UC-7,V. vulnificus,v_vulnificus-lee2023,3194,iModulon-58,Unknown,4,0.2697,6,0.25,True
+60,SG_2,V. vulnificus,v_vulnificus-lee2023,3194,iModulon-72,Histidine biosynthesis,5,0.0614,0,0.25,False
+61,SG_3,V. vulnificus,v_vulnificus-lee2023,3194,iModulon-35,Multidrug efflux,8,0.0496,0,0.25,False
+62,ScrO,V. vulnificus,v_vulnificus-lee2023,3194,iModulon-13,Translation machinery,29,0.0848,3,0.25,False
+63,SG_4,V. vulnificus,v_vulnificus-lee2023,3194,iModulon-21,Transfer RNA,6,0.0607,0,0.25,False
+64,Acetate,V. vulnificus,v_vulnificus-lee2023,3194,iModulon-64,Central carbon metabolism,21,0.339,5,0.25,True
+65,Peroxide Stress,V. vulnificus,v_vulnificus-lee2023,3194,iModulon-42,Oxidative stress response,33,0.2632,4,0.25,True
+66,UC-4,V. vulnificus,v_vulnificus-lee2023,3194,iModulon-06,Iron homeostasis,12,0.1335,2,0.25,False
+67,UC-5,V. vulnificus,v_vulnificus-lee2023,3194,iModulon-25,Unknown,43,0.2384,15,0.25,False
+68,UC-6,V. vulnificus,v_vulnificus-lee2023,3194,iModulon-06,Iron homeostasis,12,0.0678,0,0.25,False
+69,SG_5,V. vulnificus,v_vulnificus-lee2023,3194,iModulon-16,Transfer RNA and ribosomal proteins,63,0.0651,0,0.25,False
+70,TonB3,V. vulnificus,v_vulnificus-lee2023,3194,iModulon-61,"Tryptophan, leucine, and glutamate biosynthesis",13,0.2253,7,0.25,False
