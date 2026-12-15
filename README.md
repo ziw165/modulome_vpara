@@ -15,7 +15,7 @@ https://imodulondb.org/v_parahaemolyticus/vparahaemolyticus.
 ```
 data/           every input and output table of the pipeline, with the curation evidence
 notebooks/      one notebook per pipeline stage, then one per figure
-figures/        the six figures of the paper and its two supplementary figures
+figures/        the six figures of the paper and its three supplementary figures
 supplementary/  the four supplementary tables and the three data sets, as notebook 10 writes them
 ```
 
@@ -36,7 +36,7 @@ repository, `data/` carries the result of that step and `NOTICE` names the sourc
 | 6 | `6_motif_discovery.ipynb` | de novo motifs and their match to published matrices |
 | 7 | `7_promoter_scan.ipynb` | the σ⁵⁴ and σ²⁸ promoter scores and their leave-one-out check |
 | 8 | `8_genome_presence.ipynb` | presence of each system across complete RefSeq genomes |
-| 9 | `9_figures.ipynb` | the six figures of the paper and the two supplementary figures |
+| 9 | `9_figures.ipynb` | the six figures of the paper and the three supplementary figures |
 | 10 | `10_supplementary_tables.ipynb` | the supplementary tables |
 
 Stages 1 to 5 run in order. Stages 6, 7 and 8 each depend only on stages 1 to 4 and are
