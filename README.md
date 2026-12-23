@@ -7,9 +7,6 @@ Independent component analysis of 280 publicly available RNA-seq profiles, drawn
 projects and covering 4,570 genes, returns 71 independently modulated gene sets (iModulons) that
 reconstruct 61.6% of the variance in the compendium.
 
-The decomposition is deposited as an iModulonDB-format dataset at
-https://imodulondb.org/v_parahaemolyticus/vparahaemolyticus.
-
 ## Layout
 
 ```
